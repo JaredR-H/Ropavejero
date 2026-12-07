@@ -8,6 +8,11 @@ public enum SfxId
     UIHover = 0,
     UIClick = 1,
     UIBack = 2,
+    DialogueBlip = 3,
+    DialogueNext = 4,
+    DialogueOpen = 5,
+    TutorialSuccess = 6,
+    ReactionSlowMo = 7,
     LogoImpact = 10,
     MenuWhoosh = 11,
     PressStart = 12,
@@ -47,6 +52,7 @@ public enum SfxId
     PuzzleWrong = 66,
     PuzzleSolved = 67,
     GateBlocked = 69,
+    SequenceNote = 70,
 
     // Trampas
     ArrowFire = 80,

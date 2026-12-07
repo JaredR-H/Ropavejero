@@ -1,0 +1,2794 @@
+fileFormatVersion: 2
+guid: f48a8017416e0054682d99feddd658a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 876176658163663221
+    second: keys_light01_0
+  - first:
+      213: 3041776712018276464
+    second: keys_light01_1
+  - first:
+      213: 4219960218686919772
+    second: keys_light01_2
+  - first:
+      213: 7760938332613249021
+    second: keys_light01_3
+  - first:
+      213: 6553567751011966688
+    second: keys_light01_4
+  - first:
+      213: -1845601686276436231
+    second: keys_light01_5
+  - first:
+      213: 1693571702500680562
+    second: keys_light01_6
+  - first:
+      213: 4535526035631787980
+    second: keys_light01_7
+  - first:
+      213: 5382653644008165957
+    second: keys_light01_8
+  - first:
+      213: 5900073007301470470
+    second: keys_light01_9
+  - first:
+      213: 1307935728800986532
+    second: keys_light01_10
+  - first:
+      213: 2203336064572437774
+    second: keys_light01_11
+  - first:
+      213: -8725883796663461094
+    second: keys_light01_12
+  - first:
+      213: -3107624661184077472
+    second: keys_light01_13
+  - first:
+      213: 998176214466898159
+    second: keys_light01_14
+  - first:
+      213: 5477320043165779557
+    second: keys_light01_15
+  - first:
+      213: 183989746206248603
+    second: keys_light01_16
+  - first:
+      213: -6036226012345212687
+    second: keys_light01_17
+  - first:
+      213: 7092705787210227134
+    second: keys_light01_18
+  - first:
+      213: -1367105269208024232
+    second: keys_light01_19
+  - first:
+      213: -1317366221892844339
+    second: keys_light01_20
+  - first:
+      213: 2178090057298714897
+    second: keys_light01_21
+  - first:
+      213: 6926317514037825210
+    second: keys_light01_22
+  - first:
+      213: -6556793796404091805
+    second: keys_light01_23
+  - first:
+      213: 2882659828216782057
+    second: keys_light01_24
+  - first:
+      213: -6455057507271795423
+    second: keys_light01_25
+  - first:
+      213: -1875259194044217075
+    second: keys_light01_26
+  - first:
+      213: -286546765046956469
+    second: keys_light01_27
+  - first:
+      213: -5743491726067472867
+    second: keys_light01_28
+  - first:
+      213: 4902536926861375805
+    second: keys_light01_29
+  - first:
+      213: -8076424729765554470
+    second: keys_light01_30
+  - first:
+      213: -2522492170675984634
+    second: keys_light01_31
+  - first:
+      213: -7884629578002315732
+    second: keys_light01_32
+  - first:
+      213: -1349906423064263466
+    second: keys_light01_33
+  - first:
+      213: 9184244820281244372
+    second: keys_light01_34
+  - first:
+      213: -3579853585843548726
+    second: keys_light01_35
+  - first:
+      213: 994340217594816564
+    second: keys_light01_36
+  - first:
+      213: 2361781059917961041
+    second: keys_light01_37
+  - first:
+      213: 1634669535468653465
+    second: keys_light01_38
+  - first:
+      213: -9136443987783539500
+    second: keys_light01_39
+  - first:
+      213: -8408590045045209723
+    second: keys_light01_40
+  - first:
+      213: 3289208233417180613
+    second: keys_light01_41
+  - first:
+      213: -2051232791165006335
+    second: keys_light01_42
+  - first:
+      213: -3661807110474589097
+    second: keys_light01_43
+  - first:
+      213: -2038487168037886580
+    second: keys_light01_44
+  - first:
+      213: 1123064055646959300
+    second: keys_light01_45
+  - first:
+      213: 516577429418015904
+    second: keys_light01_46
+  - first:
+      213: -3550219930279775194
+    second: keys_light01_47
+  - first:
+      213: -24098117724861254
+    second: keys_light01_48
+  - first:
+      213: -6039606355919255876
+    second: keys_light01_49
+  - first:
+      213: -1697626206924314136
+    second: keys_light01_50
+  - first:
+      213: 7348251140982975045
+    second: keys_light01_51
+  - first:
+      213: -3740355212659974235
+    second: keys_light01_52
+  - first:
+      213: -2030226446046679963
+    second: keys_light01_53
+  - first:
+      213: -264100651776206372
+    second: keys_light01_54
+  - first:
+      213: -250023121872789666
+    second: keys_light01_55
+  - first:
+      213: 1187994829464924237
+    second: keys_light01_56
+  - first:
+      213: -7473735332746683866
+    second: keys_light01_57
+  - first:
+      213: -6432513089159952520
+    second: keys_light01_58
+  - first:
+      213: -6463886309915078072
+    second: keys_light01_59
+  - first:
+      213: 2700041143613897437
+    second: keys_light01_60
+  - first:
+      213: 7324447940784222016
+    second: keys_light01_61
+  - first:
+      213: -5808442736805448560
+    second: keys_light01_62
+  - first:
+      213: 648887326234017086
+    second: keys_light01_63
+  - first:
+      213: -3384158913663076278
+    second: keys_light01_64
+  - first:
+      213: -4307396407654253064
+    second: keys_light01_65
+  - first:
+      213: 5554130224641906665
+    second: keys_light01_66
+  - first:
+      213: -3124311258706003300
+    second: keys_light01_67
+  - first:
+      213: 7941503355788068040
+    second: keys_light01_68
+  - first:
+      213: -7246613730841368694
+    second: keys_light01_69
+  - first:
+      213: -2614402255333517069
+    second: keys_light01_70
+  - first:
+      213: 5293142605973542820
+    second: keys_light01_71
+  - first:
+      213: -7542989545880988259
+    second: keys_light01_72
+  - first:
+      213: -2981524196543974139
+    second: keys_light01_73
+  - first:
+      213: 7762102243451483107
+    second: keys_light01_74
+  - first:
+      213: -4759378601347885433
+    second: keys_light01_75
+  - first:
+      213: -6136108181086670141
+    second: keys_light01_76
+  - first:
+      213: -7657573208390009399
+    second: keys_light01_77
+  - first:
+      213: -8745162481026690816
+    second: keys_light01_78
+  - first:
+      213: 6195961535031865493
+    second: keys_light01_79
+  - first:
+      213: -6870286789110927447
+    second: keys_light01_80
+  - first:
+      213: 2650453867300857571
+    second: keys_light01_81
+  - first:
+      213: 7878255241408236182
+    second: keys_light01_82
+  - first:
+      213: -2929921332454816259
+    second: keys_light01_83
+  - first:
+      213: 2289086969070174762
+    second: keys_light01_84
+  - first:
+      213: 7152435403942561436
+    second: keys_light01_85
+  - first:
+      213: 1275458509670562287
+    second: keys_light01_86
+  - first:
+      213: 84401968937091078
+    second: keys_light01_87
+  - first:
+      213: 7519213407877058030
+    second: keys_light01_88
+  - first:
+      213: -7573155810534069344
+    second: keys_light01_89
+  - first:
+      213: 5489259098767029165
+    second: keys_light01_90
+  - first:
+      213: 6313269166574295402
+    second: keys_light01_91
+  - first:
+      213: -8000457372669791141
+    second: keys_light01_92
+  - first:
+      213: -1897521350357800446
+    second: keys_light01_93
+  - first:
+      213: 1446487571772076320
+    second: keys_light01_94
+  - first:
+      213: 1766236828201594506
+    second: keys_light01_95
+  - first:
+      213: -8711128703519179071
+    second: keys_light01_96
+  - first:
+      213: -2349516072862626057
+    second: keys_light01_97
+  - first:
+      213: 501491877007628315
+    second: keys_light01_98
+  - first:
+      213: 621007873195363444
+    second: keys_light01_99
+  - first:
+      213: 5328224642547048873
+    second: keys_light01_100
+  - first:
+      213: -7911291209909257572
+    second: keys_light01_101
+  - first:
+      213: 9120710362445633492
+    second: keys_light01_102
+  - first:
+      213: -3996757694713666071
+    second: keys_light01_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: keys_light01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 39
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5718556470ec82c00800000000000000
+      internalID: 876176658163663221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_1
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070b7e5bdcf863a20800000000000000
+      internalID: 3041776712018276464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_2
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c541d19e57f409a30800000000000000
+      internalID: 4219960218686919772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_3
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df700275b4464bb60800000000000000
+      internalID: 7760938332613249021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_4
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee1682b523f2fa50800000000000000
+      internalID: 6553567751011966688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_5
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe81a47b0b1366e0800000000000000
+      internalID: -1845601686276436231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_6
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273e4319d76c08710800000000000000
+      internalID: 1693571702500680562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_7
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf4e5f26ec61fe30800000000000000
+      internalID: 4535526035631787980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_8
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542911088f603ba40800000000000000
+      internalID: 5382653644008165957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_9
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6092315e32541e150800000000000000
+      internalID: 5900073007301470470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_10
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a579389d98b62210800000000000000
+      internalID: 1307935728800986532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_11
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05b5a91a72d39e10800000000000000
+      internalID: 2203336064572437774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_12
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 383
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b998c2bee67e680800000000000000
+      internalID: -8725883796663461094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_13
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 287
+        width: 97
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06121e6e5df7fd4d0800000000000000
+      internalID: -3107624661184077472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 335
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe82b8e7afb3add00800000000000000
+      internalID: 998176214466898159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_15
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 335
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56606062f89530c40800000000000000
+      internalID: 5477320043165779557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 335
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e00f803b9ad8200800000000000000
+      internalID: 183989746206248603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_17
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 335
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0e03e4c640b3ca0800000000000000
+      internalID: -6036226012345212687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_18
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 335
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdd50fa55a5e6260800000000000000
+      internalID: 7092705787210227134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_19
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 335
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b7a4a3001170de0800000000000000
+      internalID: -1367105269208024232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_20
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 335
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc48af0a666c7bde0800000000000000
+      internalID: -1317366221892844339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_21
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 335
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111a91afd512a3e10800000000000000
+      internalID: 2178090057298714897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_22
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 335
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe8ac1f4193f1060800000000000000
+      internalID: 6926317514037825210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_23
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 335
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36469d318c69105a0800000000000000
+      internalID: -6556793796404091805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_24
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 335
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec562d37d3410820800000000000000
+      internalID: 2882659828216782057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPACE
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 335
+        width: 146
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d9852c5670b66a0800000000000000
+      internalID: -6455057507271795423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d098535d2bdb9f5e0800000000000000
+      internalID: -1875259194044217075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_27
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4eb6d14c3bf50cf0800000000000000
+      internalID: -286546765046956469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_28
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d166a5994b40b40b0800000000000000
+      internalID: -5743491726067472867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_29
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39bec73c5f490440800000000000000
+      internalID: 4902536926861375805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_30
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6d42fbf76caef80800000000000000
+      internalID: -8076424729765554470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_31
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607672a4cbe4efcd0800000000000000
+      internalID: -2522492170675984634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_32
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2642a16c2b249290800000000000000
+      internalID: -7884629578002315732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_33
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d48c35a24b244de0800000000000000
+      internalID: -1349906423064263466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_34
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dab51bf00ef47f70800000000000000
+      internalID: 9184244820281244372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_35
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd03eb612ec15ec0800000000000000
+      internalID: -3579853585843548726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_36
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438af9fd82b9ccd00800000000000000
+      internalID: 994340217594816564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_37
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157d7a95c5bb6c020800000000000000
+      internalID: 2361781059917961041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_38
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b03ca18438fa610800000000000000
+      internalID: 1634669535468653465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_39
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 287
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4a8ed9994d43180800000000000000
+      internalID: -9136443987783539500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 239
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585c13797efae4b80800000000000000
+      internalID: -8408590045045209723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WASD
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 192
+        width: 134
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c50f19167d95ad20800000000000000
+      internalID: 3289208233417180613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_43
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c992885d5ae2dc0800000000000000
+      internalID: -3661807110474589097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_44
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85e8e598b6d5b3e0800000000000000
+      internalID: -2038487168037886580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_45
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6b8d0fecce59f00800000000000000
+      internalID: 1123064055646959300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_46
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acf1736f604b2700800000000000000
+      internalID: 516577429418015904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_47
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624792588c51bbec0800000000000000
+      internalID: -3550219930279775194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_48
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc014db3e26aaff0800000000000000
+      internalID: -24098117724861254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_49
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6cd3cb4020f2ca0800000000000000
+      internalID: -6039606355919255876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_50
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9e1ee85f1d078e0800000000000000
+      internalID: -1697626206924314136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_51
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a26a2ea7b3af560800000000000000
+      internalID: 7348251140982975045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_52
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af1f9750c6971cc0800000000000000
+      internalID: -3740355212659974235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_53
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ca8cdcdcf23d3e0800000000000000
+      internalID: -2030226446046679963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_54
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 239
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd91ee14bd9b55cf0800000000000000
+      internalID: -264100651776206372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f532b9b4db78cf0800000000000000
+      internalID: -250023121872789666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_58
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87702932d6f1bb6a0800000000000000
+      internalID: -6432513089159952520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_59
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8425005f5a9ab46a0800000000000000
+      internalID: -6463886309915078072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_60
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddabb0c5d19787520800000000000000
+      internalID: 2700041143613897437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_61
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fe846789aa5a560800000000000000
+      internalID: 7324447940784222016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_62
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0947386fa14446fa0800000000000000
+      internalID: -5808442736805448560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_63
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d7e63d59f410900800000000000000
+      internalID: 648887326234017086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_64
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48f3a7e56d0901d0800000000000000
+      internalID: -3384158913663076278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_65
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd79fee9cd0934c0800000000000000
+      internalID: -4307396407654253064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_66
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e79a04230c341d40800000000000000
+      internalID: 5554130224641906665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_67
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a3319a67734a4d0800000000000000
+      internalID: -3124311258706003300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_68
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c40258e933e53e60800000000000000
+      internalID: 7941503355788068040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_69
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 191
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a876bbcb43bde6b90800000000000000
+      internalID: -7246613730841368694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f89dde1007c7bbd0800000000000000
+      internalID: -2614402255333517069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_71
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7d986e725057940800000000000000
+      internalID: 5293142605973542820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_72
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d955745f8fae15790800000000000000
+      internalID: -7542989545880988259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_73
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505b3cf3a8f7f96d0800000000000000
+      internalID: -2981524196543974139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_74
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e330337dd688bb60800000000000000
+      internalID: 7762102243451483107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_75
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786501bd06a43fdb0800000000000000
+      internalID: -4759378601347885433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_76
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2f5faae1a28daa0800000000000000
+      internalID: -6136108181086670141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_77
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd7d501db5dab590800000000000000
+      internalID: -7657573208390009399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_78
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001945fae01f2a680800000000000000
+      internalID: -8745162481026690816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_79
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590fe81403a7cf550800000000000000
+      internalID: 6195961535031865493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_80
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afebfdc096d7a0a0800000000000000
+      internalID: -6870286789110927447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_81
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e62706efbd48c420800000000000000
+      internalID: 2650453867300857571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_82
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a4ff9b66f255d60800000000000000
+      internalID: 7878255241408236182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_83
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5013f4214d657d0800000000000000
+      internalID: -2929921332454816259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_84
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 143
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a224763687874cf10800000000000000
+      internalID: 2289086969070174762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 95
+        width: 66
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c968ceaca1e824360800000000000000
+      internalID: 7152435403942561436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_86
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 95
+        width: 67
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9b9a2c1c653b110800000000000000
+      internalID: 1275458509670562287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_87
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 95
+        width: 67
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600c6d0c42bdb2100800000000000000
+      internalID: 84401968937091078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_88
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 95
+        width: 67
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedcdd681cc995860800000000000000
+      internalID: 7519213407877058030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_89
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 95
+        width: 67
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab6e642aeeb6e690800000000000000
+      internalID: -7573155810534069344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_90
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 95
+        width: 184
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3f6162114cd2c40800000000000000
+      internalID: 5489259098767029165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_91
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 95
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69561d9bdc3d9750800000000000000
+      internalID: 6313269166574295402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_92
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 79
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54bc55686aa8f090800000000000000
+      internalID: -8000457372669791141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_93
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 47
+        width: 80
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a2436a266aaa5e0800000000000000
+      internalID: -1897521350357800446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_94
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 47
+        width: 80
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021fd7f58c4f21410800000000000000
+      internalID: 1446487571772076320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_95
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 47
+        width: 232
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e2b2e890fe28810800000000000000
+      internalID: 1766236828201594506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_96
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 47
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ceb702099adb1780800000000000000
+      internalID: -8711128703519179071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_97
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 47
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fec3fa7497d46fd0800000000000000
+      internalID: -2349516072862626057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_98
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 47
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1898c28438a5f600800000000000000
+      internalID: 501491877007628315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_99
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 519
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cc784de534e9800800000000000000
+      internalID: 621007873195363444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_100
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 0
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1ef7e0518a1f940800000000000000
+      internalID: 5328224642547048873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_101
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 0
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a30b67f82753290800000000000000
+      internalID: -7911291209909257572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_102
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 0
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7dbc440c5439e70800000000000000
+      internalID: 9120710362445633492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keys_light01_103
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 0
+        width: 97
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e568496d0aa888c0800000000000000
+      internalID: -3996757694713666071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d8117e7b9703c9e409d9fca41fdfd390
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPACE: -6455057507271795423
+      WASD: 3289208233417180613
+      keys_light01_0: 876176658163663221
+      keys_light01_1: 3041776712018276464
+      keys_light01_10: 1307935728800986532
+      keys_light01_100: 5328224642547048873
+      keys_light01_101: -7911291209909257572
+      keys_light01_102: 9120710362445633492
+      keys_light01_103: -3996757694713666071
+      keys_light01_11: 2203336064572437774
+      keys_light01_12: -8725883796663461094
+      keys_light01_13: -3107624661184077472
+      keys_light01_14: 998176214466898159
+      keys_light01_15: 5477320043165779557
+      keys_light01_16: 183989746206248603
+      keys_light01_17: -6036226012345212687
+      keys_light01_18: 7092705787210227134
+      keys_light01_19: -1367105269208024232
+      keys_light01_2: 4219960218686919772
+      keys_light01_20: -1317366221892844339
+      keys_light01_21: 2178090057298714897
+      keys_light01_22: 6926317514037825210
+      keys_light01_23: -6556793796404091805
+      keys_light01_24: 2882659828216782057
+      keys_light01_26: -1875259194044217075
+      keys_light01_27: -286546765046956469
+      keys_light01_28: -5743491726067472867
+      keys_light01_29: 4902536926861375805
+      keys_light01_3: 7760938332613249021
+      keys_light01_30: -8076424729765554470
+      keys_light01_31: -2522492170675984634
+      keys_light01_32: -7884629578002315732
+      keys_light01_33: -1349906423064263466
+      keys_light01_34: 9184244820281244372
+      keys_light01_35: -3579853585843548726
+      keys_light01_36: 994340217594816564
+      keys_light01_37: 2361781059917961041
+      keys_light01_38: 1634669535468653465
+      keys_light01_39: -9136443987783539500
+      keys_light01_4: 6553567751011966688
+      keys_light01_40: -8408590045045209723
+      keys_light01_42: -2051232791165006335
+      keys_light01_43: -3661807110474589097
+      keys_light01_44: -2038487168037886580
+      keys_light01_45: 1123064055646959300
+      keys_light01_46: 516577429418015904
+      keys_light01_47: -3550219930279775194
+      keys_light01_48: -24098117724861254
+      keys_light01_49: -6039606355919255876
+      keys_light01_5: -1845601686276436231
+      keys_light01_50: -1697626206924314136
+      keys_light01_51: 7348251140982975045
+      keys_light01_52: -3740355212659974235
+      keys_light01_53: -2030226446046679963
+      keys_light01_54: -264100651776206372
+      keys_light01_55: -250023121872789666
+      keys_light01_56: 1187994829464924237
+      keys_light01_57: -7473735332746683866
+      keys_light01_58: -6432513089159952520
+      keys_light01_59: -6463886309915078072
+      keys_light01_6: 1693571702500680562
+      keys_light01_60: 2700041143613897437
+      keys_light01_61: 7324447940784222016
+      keys_light01_62: -5808442736805448560
+      keys_light01_63: 648887326234017086
+      keys_light01_64: -3384158913663076278
+      keys_light01_65: -4307396407654253064
+      keys_light01_66: 5554130224641906665
+      keys_light01_67: -3124311258706003300
+      keys_light01_68: 7941503355788068040
+      keys_light01_69: -7246613730841368694
+      keys_light01_7: 4535526035631787980
+      keys_light01_70: -2614402255333517069
+      keys_light01_71: 5293142605973542820
+      keys_light01_72: -7542989545880988259
+      keys_light01_73: -2981524196543974139
+      keys_light01_74: 7762102243451483107
+      keys_light01_75: -4759378601347885433
+      keys_light01_76: -6136108181086670141
+      keys_light01_77: -7657573208390009399
+      keys_light01_78: -8745162481026690816
+      keys_light01_79: 6195961535031865493
+      keys_light01_8: 5382653644008165957
+      keys_light01_80: -6870286789110927447
+      keys_light01_81: 2650453867300857571
+      keys_light01_82: 7878255241408236182
+      keys_light01_83: -2929921332454816259
+      keys_light01_84: 2289086969070174762
+      keys_light01_85: 7152435403942561436
+      keys_light01_86: 1275458509670562287
+      keys_light01_87: 84401968937091078
+      keys_light01_88: 7519213407877058030
+      keys_light01_89: -7573155810534069344
+      keys_light01_9: 5900073007301470470
+      keys_light01_90: 5489259098767029165
+      keys_light01_91: 6313269166574295402
+      keys_light01_92: -8000457372669791141
+      keys_light01_93: -1897521350357800446
+      keys_light01_94: 1446487571772076320
+      keys_light01_95: 1766236828201594506
+      keys_light01_96: -8711128703519179071
+      keys_light01_97: -2349516072862626057
+      keys_light01_98: 501491877007628315
+      keys_light01_99: 621007873195363444
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

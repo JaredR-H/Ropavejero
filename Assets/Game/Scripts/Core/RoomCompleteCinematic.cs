@@ -4,13 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// Mini cinematicas con barras negras y zoom. Dos usos:
-///  - Sala COMPLETADA: golpe -> barras -> zoom a la puerta mas cercana (o la unica salida) -> se ve como se abre ->
-///    la camara se abre y se abren las demas -> las trampas desaparecen con un puff -> se sigue jugando.
-///  - Enfoque (por ejemplo, la reja de un GatedPuzzle): barras -> zoom a la reja -> se abre -> se sigue jugando.
-/// La camara nunca se sale de la sala. Si no hay una en la escena, todo pasa al instante como antes.
-/// Va en la escena Game (un objeto vacio). La camara y las barras se buscan / crean solas.
-[DefaultExecutionOrder(1000)]   // despues de GameFeel: durante la cinematica la camara la mueve este script
+[DefaultExecutionOrder(1000)]
 public class RoomCompleteCinematic : MonoBehaviour
 {
     public static RoomCompleteCinematic Instance { get; private set; }
@@ -148,9 +142,103 @@ public class RoomCompleteCinematic : MonoBehaviour
         Finish(resumeGame ? GameManager.Instance : null);
     }
 
+    /// Mueve el enfoque puesto (BeginFocus) hacia otro punto. Para recorrer varios objetos (la secuencia de botones).
+    public Coroutine MoveFocus(Vector3 point, float zoom, float time)
+    {
+        if (!running || !driveCamera || clampRoom == null || live) return null;
+        return StartCoroutine(MoveFocusRoutine(point, zoom, time));
+    }
+
+    IEnumerator MoveFocusRoutine(Vector3 point, float zoom, float time)
+    {
+        Vector3 fromPos = camPos;
+        float fromSize = camSize;
+        float targetSize = baseSize * zoom;
+        Vector3 roomPos = RoomCamPos(clampRoom);
+        Vector3 wanted = Vector3.Lerp(roomPos, new Vector3(point.x, point.y, roomPos.z), focusAmount);
+        Vector3 targetPos = CameraBounds.Clamp(wanted, targetSize, cam.aspect, clampRoom);
+        yield return Animate(Mathf.Max(0.01f, time), k =>
+        {
+            float e = ease.Evaluate(k);
+            camPos = Vector3.Lerp(fromPos, targetPos, e);
+            camSize = Mathf.Lerp(fromSize, targetSize, e);
+        });
+    }
+
+    // ---------- Enfoque "en vivo": barras + zoom siguiendo algo, SIN detener el juego (camara lenta del tutorial) ----------
+    bool live;
+    Transform liveTarget;
+    float liveZoom = 1f;
+
+    public bool IsLive => live;
+
+    /// Barras negras y zoom que sigue a 'target' mientras el juego corre. Termina con EndLiveFocus.
+    public bool BeginLiveFocus(Transform target, float zoom)
+    {
+        if (running || cam == null) return false;
+        var gm = GameManager.Instance;
+        if (gm == null || gm.CurrentRoom == null) return false;
+        running = true;
+        live = true;
+        liveTarget = target;
+        liveZoom = Mathf.Clamp(zoom, 0.2f, 1f);
+        clampRoom = gm.CurrentRoom;
+        camPos = cam.transform.position;
+        camSize = cam.orthographicSize;
+        baseSize = camSize;
+        driveCamera = true;
+        StartCoroutine(Animate(barsInTime, k => bars = Mathf.Max(bars, k)));
+        return true;
+    }
+
+    public void EndLiveFocus()
+    {
+        if (!live) return;
+        live = false;
+        liveTarget = null;
+        if (cam == null || !isActiveAndEnabled)
+        {
+            running = false;
+            driveCamera = false;
+            clampRoom = null;
+            return;
+        }
+        StartCoroutine(EndLiveRoutine());
+    }
+
+    IEnumerator EndLiveRoutine()
+    {
+        Room room = clampRoom;
+        if (room != null) yield return ReturnToRoom(room, returnTime, true, null);
+        Finish(null);
+    }
+
+    void UpdateLive()
+    {
+        var gm = GameManager.Instance;
+        if (gm != null && gm.CurrentRoom != clampRoom)
+        {
+            // Cambio de sala a mitad: se quita al instante
+            live = false;
+            liveTarget = null;
+            Finish(null);
+            return;
+        }
+        if (liveTarget == null || clampRoom == null) return;
+        float k = 1f - Mathf.Exp(-8f * Time.unscaledDeltaTime);
+        float targetSize = baseSize * liveZoom;
+        Vector3 roomPos = RoomCamPos(clampRoom);
+        Vector3 p = liveTarget.position;
+        Vector3 wanted = Vector3.Lerp(roomPos, new Vector3(p.x, p.y, roomPos.z), focusAmount);
+        camPos = Vector3.Lerp(camPos, CameraBounds.Clamp(wanted, targetSize, cam.aspect, clampRoom), k);
+        camSize = Mathf.Lerp(camSize, targetSize, k);
+    }
+
     /// Quita el enfoque al instante, sin devolver el control (por ejemplo, con la pantalla en negro antes de la victoria).
     public void EndFocusImmediate()
     {
+        live = false;
+        liveTarget = null;
         StopAllCoroutines();
         holdRoutine = null;
         if (Time.timeScale == 0f) Time.timeScale = 1f;
@@ -369,7 +457,7 @@ public class RoomCompleteCinematic : MonoBehaviour
     Vector3 RoomCamPos(Room room)
     {
         Vector3 p = room.CameraPosition;
-        return new Vector3(p.x, p.y, cam.transform.position.z);
+        return new Vector3(p.x, p.y, cam != null ? cam.transform.position.z : -10f);
     }
 
     static RoomDoor Nearest(List<RoomDoor> doors, Vector3 point)
@@ -402,6 +490,8 @@ public class RoomCompleteCinematic : MonoBehaviour
                 cam.transform.position = CameraBounds.Clamp(cam.transform.position, cam.orthographicSize, cam.aspect, gm.CurrentRoom);
             return;
         }
+        if (!driveCamera) return;
+        if (live) UpdateLive();
         if (!driveCamera) return;
 
         // GameFeel ya puso la camara en su base + shake: se conserva el shake encima de nuestra posicion

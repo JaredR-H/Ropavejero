@@ -78,6 +78,11 @@ public abstract class Enemy : MonoBehaviour, IHittable, IResettable
     protected Collider2D body;
     protected int health;
     protected bool defeated;
+    public bool IsDefeated => defeated;
+
+    /// Aviso para el tutorial: un enemigo empieza a preparar su ataque (se ve venir).
+    public static event System.Action<Enemy> AnyWindup;
+    protected void RaiseWindup() => AnyWindup?.Invoke(this);
     protected float wakeTimer;
     protected float stunTimer;
     protected Vector2 knockVelocity;

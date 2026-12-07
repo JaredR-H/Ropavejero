@@ -47,23 +47,23 @@ public class PlayerController : MonoBehaviour
     [SerializeField] float knockbackDecay = 28f;
 
     [Header("Visual")]
-    [SerializeField] Transform visual;              // hijo "Visual": es lo que sube al saltar
+    [SerializeField] Transform visual;
     [SerializeField] SpriteRenderer visualRenderer;
-    [SerializeField] Transform shadow;              // hijo "Shadow": se queda en el suelo
+    [SerializeField] Transform shadow;
     [Tooltip("Opcional: JuiceAnimator (squash & stretch y balanceo). Si esta vacio se busca en los hijos.")]
     [SerializeField] JuiceAnimator juice;
 
     [Header("Sprites estaticos (solo se usan si NO hay Animator)")]
     [SerializeField] Sprite spriteFront;
     [SerializeField] Sprite spriteBack;
-    [SerializeField] Sprite spriteSide;             // dibujado mirando a la DERECHA (se voltea con flipX)
+    [SerializeField] Sprite spriteSide;
 
     Rigidbody2D rb;
     PlayerAim aim;
     Vector2 moveInput;
     Vector2 knockVelocity;
-    Vector2 moveVelocity;        // velocidad de caminar suavizada
-    bool held;                   // atrapado (por ejemplo, en el saco del Ropavejero)
+    Vector2 moveVelocity;
+    bool held;
     Vector2 heldPosition;
     bool inputBeforeHold = true;
     Vector2 dashDir;
@@ -78,6 +78,8 @@ public class PlayerController : MonoBehaviour
     public FacingDirection Facing { get; private set; } = FacingDirection.Down;
     public bool IsAirborne { get; private set; }
     public bool IsDashing { get; private set; }
+    /// Aviso para el tutorial: el jugador acaba de hacer dash.
+    public static event System.Action AnyDash;
     public bool IsHeld => held;
     public bool IsInvulnerable => IsDashing && dashIsInvulnerable;
     public JuiceAnimator Juice => juice;
@@ -218,6 +220,14 @@ public class PlayerController : MonoBehaviour
     }
 
     // ---------- Dash ----------
+    /// Tutorial: deja el dash listo para usarse YA (corta un dash en curso y quita la espera).
+    /// En camara lenta la espera del dash duraria muchisimo en tiempo real.
+    public void ReadyDash()
+    {
+        if (IsDashing) EndDash(false);
+        dashCooldownTimer = 0f;
+    }
+
     void TryDash()
     {
         if (IsDashing || dashCooldownTimer > 0f) return;
@@ -230,6 +240,7 @@ public class PlayerController : MonoBehaviour
         if (dashTrail != null) dashTrail.emitting = true;
         if (dashDustScale > 0f) Vfx.Play(VfxKind.Dust, rb.position + feetOffset, -dashDir, dashDustScale);
         Sfx.Play(SfxId.Dash, rb.position);
+        AnyDash?.Invoke();
         if (juice != null) juice.Play("Dash", dashDir);     // estiramiento pronunciado en la direccion del dash
     }
 

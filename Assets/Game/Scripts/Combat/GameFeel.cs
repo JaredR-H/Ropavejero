@@ -58,6 +58,9 @@ public class GameFeel : MonoBehaviour
 
     float hitStopUntil;
     float slowUntil;
+    float heldScale = 1f;           // camara lenta "sostenida" (tutorial): dura hasta ClearHeldSlowMo
+    float heldZoom = 1f;
+    Transform heldFocus;
     float slowScale = 1f;
     bool frozen;
     bool controllingTime;
@@ -147,9 +150,35 @@ public class GameFeel : MonoBehaviour
         frozen = true;     // el tiempo se queda quieto hasta que el jugador reaparezca
     }
 
+    // ---------- Tutorial: camara lenta y zoom que se quedan hasta que los quites ----------
+    /// Camara lenta sostenida (0.05 = casi congelado). Solo actua mientras se juega.
+    public void SetHeldSlowMo(float scale) => heldScale = Mathf.Clamp(scale, 0.02f, 1f);
+    public void ClearHeldSlowMo() => heldScale = 1f;
+    public float HeldSlowMo => heldScale;
+
+    /// Zoom sostenido hacia un objetivo (1 = normal, 1.5 = 50% mas cerca). Se mantiene dentro de la sala.
+    public void SetHeldZoom(Transform focus, float zoom)
+    {
+        heldFocus = focus;
+        heldZoom = Mathf.Max(1f, zoom);
+        zoomFocus = focus;
+        zoomTarget = heldZoom;
+    }
+
+    public void ClearHeldZoom()
+    {
+        heldFocus = null;
+        heldZoom = 1f;
+        zoomFocus = null;
+        zoomTarget = 1f;
+    }
+
     /// Fin de la muerte: tiempo normal y el zoom vuelve solo.
     public void Release()
     {
+        heldScale = 1f;
+        heldFocus = null;
+        heldZoom = 1f;
         frozen = false;
         hitStopUntil = 0f;
         slowUntil = 0f;
@@ -181,7 +210,12 @@ public class GameFeel : MonoBehaviour
         }
         else if (now < slowUntil)
         {
-            ApplyScale(slowScale);
+            ApplyScale(Mathf.Min(slowScale, heldScale));
+            controllingTime = true;
+        }
+        else if (heldScale < 0.999f)
+        {
+            ApplyScale(heldScale);
             controllingTime = true;
         }
         else if (controllingTime)

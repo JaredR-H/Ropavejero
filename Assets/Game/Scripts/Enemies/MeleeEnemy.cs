@@ -119,6 +119,7 @@ public class MeleeEnemy : Enemy
     void BeginCharge()
     {
         state = State.Charging;
+        RaiseWindup();
         stateTimer = chargeTime;
         aimDir = DirectionToPlayer();
 

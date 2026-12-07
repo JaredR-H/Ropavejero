@@ -5,6 +5,9 @@ using UnityEngine.SceneManagement;
 
 public enum GameState { Playing, Dead, Transition, GameOver, Win }
 
+/// Al empezar, MapLoader elige un mapa prefab al azar y lo crea. Solo esta activa la sala donde estas.
+/// Al cruzar una puerta: el juego se congela, la camara se desliza a la sala vecina (estilo Binding of Isaac)
+/// y se reanuda. Hay que recoger todos los objetos del mapa para abrir la(s) puerta(s) FinalExit.
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
@@ -24,6 +27,12 @@ public class GameManager : MonoBehaviour
     [SerializeField] float roomMusicFade = 1.5f;
     [Tooltip("Al acabarse el tiempo: segundos que tarda en apagarse la musica (junto con el fundido a negro).")]
     [SerializeField] float timeUpMusicFade = 0.8f;
+
+    [Header("Tutorial")]
+    [Tooltip("Marcalo SOLO en la escena del Tutorial: si se acaba el tiempo no hay Game Over, se repite la sala.")]
+    [SerializeField] bool tutorialMode = false;
+    [SerializeField] string tutorialTimeUpMessage = "¡Se acabó el tiempo! Inténtalo otra vez.";
+    public bool TutorialMode => tutorialMode;
     [SerializeField] IrisTransition iris;          // opcional: solo se usa al empezar la partida
     [Tooltip("Opcional: dirige la camara (shake, zoom), el hitstop, la camara lenta y el congelado al morir. Sin el, el juego funciona sin esos efectos.")]
     [SerializeField] GameFeel gameFeel;
@@ -547,6 +556,13 @@ public class GameManager : MonoBehaviour
     {
         if (gameFeel != null) gameFeel.Release();
 
+        // Tutorial: sin castigo, se repite la sala con un fundido
+        if (tutorialMode)
+        {
+            TutorialTimeUp();
+            return;
+        }
+
         bool toCheckpoint = false;
         // Con el jefe: se vuelve a la sala segura mientras queden reintentos; sin reintentos, a empezar de cero
         if (currentRoom != null && currentRoom.IsBossRoom)
@@ -590,6 +606,28 @@ public class GameManager : MonoBehaviour
         if (currentRoom != null && currentRoom.gameObject.activeSelf == paused)
             currentRoom.gameObject.SetActive(!paused);
         if (paused && AudioManager.Instance != null) AudioManager.Instance.StopAllSfx();
+    }
+
+    void TutorialTimeUp()
+    {
+        State = GameState.Transition;
+        player.InputEnabled = false;
+        Sfx.Play(SfxId.TimeUp);
+        ScreenFader f = Fader;
+        System.Action reset = () =>
+        {
+            ResetRoomAndRespawn(true, false);
+            State = GameState.Transition;
+            player.InputEnabled = false;
+            if (!string.IsNullOrEmpty(tutorialTimeUpMessage)) ui.ShowMessage(tutorialTimeUpMessage, 3f);
+        };
+        if (f == null)
+        {
+            reset();
+            BeginPlaying();
+            return;
+        }
+        f.FadeOutThen(onBlack: reset, fadeBackIn: true, onVisible: BeginPlaying);
     }
 
     void GameOverWithFade()

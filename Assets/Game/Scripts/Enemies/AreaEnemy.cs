@@ -80,6 +80,7 @@ public class AreaEnemy : Enemy
     {
         if (state == State.Fuse) return;
         state = State.Fuse;
+        RaiseWindup();
         if (sr != null && chargingSprite != null) sr.sprite = chargingSprite;
         Sfx.Play(SfxId.FuseHiss, transform.position);
         if (juice != null) juice.Play("Charge", Vector2.zero, fuseTime, chargeIntensity);   // dura lo que la mecha

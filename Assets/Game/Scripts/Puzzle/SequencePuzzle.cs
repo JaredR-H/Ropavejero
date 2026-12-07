@@ -21,6 +21,23 @@ public class SequencePuzzle : RoomPuzzle
     [Tooltip("Espera tras un error antes de volver a mostrar la secuencia.")]
     [SerializeField] float replayDelay = 1f;
 
+    [Header("Mostrar la secuencia")]
+    [Tooltip("La PRIMERA vez la camara va de boton en boton con barras negras (el tiempo de la sala no corre). " +
+             "Las siguientes veces solo se iluminan, con sonido y estrellas.")]
+    [SerializeField] bool cinematicFirstShow = true;
+    [Tooltip("Zoom de la cinematica (0.5 = el doble de cerca).")]
+    [SerializeField, Range(0.3f, 1f)] float cinematicZoom = 0.6f;
+    [Tooltip("Segundos que tarda la camara en ir de un boton al siguiente.")]
+    [SerializeField] float cinematicMoveTime = 0.35f;
+    [Tooltip("Sonido de cada nota de la secuencia (sube de tono en cada boton).")]
+    [SerializeField] SfxId noteSound = SfxId.SequenceNote;
+    [Tooltip("Cuantos semitonos sube cada nota (2 = un tono entero, como una escala).")]
+    [SerializeField] float semitonesPerStep = 2f;
+    [Tooltip("Estrellitas sobre cada boton al iluminarse (0 = sin estrellas).")]
+    [SerializeField] float starsScale = 1f;
+
+    bool firstShowDone;
+
     readonly List<int> sequence = new List<int>();
     int round;
     int inputIndex;
@@ -97,18 +114,39 @@ public class SequencePuzzle : RoomPuzzle
         SetAllInteractable(false);
         yield return new WaitForSeconds(delay);
 
+        // La primera vez: cinematica de boton en boton (el juego y el reloj de la sala se detienen)
+        var cinematic = RoomCompleteCinematic.Instance;
+        bool cine = cinematicFirstShow && !firstShowDone && cinematic != null &&
+                    cinematic.BeginFocus(buttons[sequence[0]].transform.position, cinematicZoom, 0f, 0f);
+        if (cine) yield return new WaitForSecondsRealtime(0.45f);
+
         for (int i = 0; i < round; i++)
         {
             PuzzleButton b = buttons[sequence[i]];
-            b.Light(true);
-            yield return new WaitForSeconds(showStepTime);
+            if (cine && i > 0) yield return cinematic.MoveFocus(b.transform.position, cinematicZoom, cinematicMoveTime);
+            ShowNote(b, i);
+            yield return new WaitForSecondsRealtime(showStepTime);
             b.Light(false);
-            yield return new WaitForSeconds(stepGap);
+            yield return new WaitForSecondsRealtime(stepGap);
+        }
+
+        if (cine)
+        {
+            firstShowDone = true;
+            yield return cinematic.EndFocus(true);
         }
 
         inputIndex = 0;
         showing = false;
         SetAllInteractable(true);
+    }
+
+    // Ilumina el boton con su nota (cada una mas aguda) y estrellitas
+    void ShowNote(PuzzleButton b, int index)
+    {
+        b.Light(true);
+        Sfx.Play(noteSound, b.transform.position, 1f, Mathf.Pow(2f, index * semitonesPerStep / 12f));
+        if (starsScale > 0f) Vfx.Play(VfxKind.Stars, b.transform.position, Vector2.up, starsScale);
     }
 
     void SetAllInteractable(bool value)
@@ -124,6 +162,7 @@ public class SequencePuzzle : RoomPuzzle
         int index = System.Array.IndexOf(buttons, pressed);
         if (index == sequence[inputIndex])
         {
+            Sfx.Play(noteSound, pressed.transform.position, 0.8f, Mathf.Pow(2f, inputIndex * semitonesPerStep / 12f));
             inputIndex++;
             if (inputIndex >= round)
             {

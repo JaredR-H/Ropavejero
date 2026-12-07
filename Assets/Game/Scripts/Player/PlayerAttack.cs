@@ -26,6 +26,8 @@ public class PlayerAttack : MonoBehaviour
     [Tooltip("Marcado: el arma solo aparece (y solo se puede atacar) donde la sala lo permite (Room > Weapon Rule). " +
              "Desmarcado: el arma esta siempre.")]
     [SerializeField] bool weaponDependsOnRoom = true;
+    [Tooltip("Marcado: el jugador ya tiene el arma (juego normal). Desmarcalo en el Tutorial: la consigue con un WeaponPickup.")]
+    [SerializeField] bool startWithWeapon = true;
 
     [Header("Ataque cargado: carga")]
     [Tooltip("Barra de bloques. Si esta vacio, el ataque cargado siempre esta disponible.")]
@@ -93,6 +95,19 @@ public class PlayerAttack : MonoBehaviour
     /// Esconde el arma pase lo que pase (por ejemplo, atrapado en el saco).
     public bool ForceHidden { get; set; }
 
+    /// True si el jugador ya tiene el arma.
+    public bool HasWeapon { get; private set; } = true;
+    /// Aviso: el jugador acaba de conseguir el arma (lo usa el icono del HUD).
+    public static event System.Action WeaponUnlocked;
+
+    /// Le da el arma al jugador (WeaponPickup). instant = sin la animacion de aparecer.
+    public void UnlockWeapon()
+    {
+        if (HasWeapon) return;
+        HasWeapon = true;                         // el arma aparece con su animacion en el siguiente frame
+        WeaponUnlocked?.Invoke();
+    }
+
     /// true si ahora mismo el jugador tiene el arma en la mano.
     public bool WeaponAllowed => weaponAllowed;
 
@@ -105,6 +120,7 @@ public class PlayerAttack : MonoBehaviour
 
     void Awake()
     {
+        HasWeapon = startWithWeapon;
         controller = GetComponent<PlayerController>();
         playerAnimator = GetComponent<PlayerAnimator>();
         aim = GetComponent<PlayerAim>();
@@ -190,7 +206,7 @@ public class PlayerAttack : MonoBehaviour
     // ---------- Arma segun la sala ----------
     bool RoomAllowsWeapon()
     {
-        if (ForceHidden) return false;
+        if (ForceHidden || !HasWeapon) return false;
         if (!weaponDependsOnRoom) return true;
         var gm = GameManager.Instance;
         if (gm == null || gm.CurrentRoom == null) return true;
@@ -211,6 +227,10 @@ public class PlayerAttack : MonoBehaviour
     }
 
     // ---------- Golpe normal ----------
+    /// Avisos para el tutorial: golpe normal y golpe cargado.
+    public static event System.Action AnyAttack;
+    public static event System.Action AnyChargedAttack;
+
     IEnumerator NormalAttackRoutine()
     {
         mode = Mode.Normal;
@@ -226,6 +246,7 @@ public class PlayerAttack : MonoBehaviour
 
         if (playerAnimator != null) playerAnimator.PlayAttack();
         if (weapon != null) weapon.Swing(windUp, activeTime);
+        AnyAttack?.Invoke();
         StartCoroutine(SoundAfter(SfxId.Swing, windUp));            // el "fiuu" justo cuando el baston baja
 
         yield return new WaitForSeconds(windUp);
@@ -353,6 +374,7 @@ public class PlayerAttack : MonoBehaviour
         PlaceHitbox(origin, dir, distance, hitboxScale);
 
         if (weapon != null) weapon.SwingCharged(chargedWindUp + chargedActiveTime, weaponScale);
+        AnyChargedAttack?.Invoke();
         StartCoroutine(SoundAfter(SfxId.ChargedSwing, chargedWindUp));
 
         yield return new WaitForSeconds(chargedWindUp);

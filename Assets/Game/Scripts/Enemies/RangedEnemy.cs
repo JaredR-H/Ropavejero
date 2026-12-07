@@ -314,6 +314,7 @@ public class RangedEnemy : Enemy
 
     void BeginAim()
     {
+        RaiseWindup();
         state = State.Aiming;
         stateTimer = aimTime;
 
