@@ -81,6 +81,43 @@ public class PlayerHealth : MonoBehaviour
     }
 
     /// Nada le hace dano durante estos segundos (parpadea en blanco).
+    // ---- Defensa (objetos): golpes extra que aguanta antes de morir. Se recargan al entrar a cada sala y al reaparecer ----
+    public int MaxShields { get; private set; }
+    public int Shields { get; private set; }
+    /// Aviso para la UI: cambiaron los escudos (actuales, maximos).
+    public static event System.Action<int, int> ShieldsChanged;
+    [Header("Defensa (objetos)")]
+    [Tooltip("Invulnerabilidad tras perder un escudo, para no perder dos de golpe.")]
+    [SerializeField] float shieldInvulnerability = 1.2f;
+
+    public void SetMaxShields(int value)
+    {
+        int gained = Mathf.Max(0, value - MaxShields);
+        MaxShields = Mathf.Max(0, value);
+        Shields = Mathf.Clamp(Shields + gained, 0, MaxShields);
+        ShieldsChanged?.Invoke(Shields, MaxShields);
+    }
+
+    public void RefillShields()
+    {
+        if (Shields == MaxShields) return;
+        Shields = MaxShields;
+        ShieldsChanged?.Invoke(Shields, MaxShields);
+    }
+
+    bool TryUseShield(Vector2 source, bool hasSource)
+    {
+        if (Shields <= 0) return false;
+        Shields--;
+        ShieldsChanged?.Invoke(Shields, MaxShields);
+        GrantInvulnerability(shieldInvulnerability);
+        Vector2 dir = hasSource ? ((Vector2)transform.position - source).normalized : Vector2.up;
+        Vfx.Play(VfxKind.HitPlayer, (Vector2)transform.position + hitVfxOffset, dir, hitVfxScale * 0.8f);
+        Sfx.Play(SfxId.ShieldBreak, transform.position);
+        if (GameFeel.Instance != null) GameFeel.Instance.AddShake(0.35f, dir);
+        return true;
+    }
+
     public void GrantInvulnerability(float seconds)
     {
         if (seconds <= 0f) return;
@@ -108,6 +145,9 @@ public class PlayerHealth : MonoBehaviour
 
         // En una sala COMPLETADA nada hace dano (aunque quede alguna trampa sin agrupar en un TrapSet)
         if (GameManager.Instance != null && GameManager.Instance.CurrentRoom != null && GameManager.Instance.CurrentRoom.IsCompleted) return;
+
+        // Defensa: un escudo aguanta el golpe
+        if (!force && TryUseShield(source, hasSource)) return;
 
         IsDead = true;
         captured = false;
@@ -145,6 +185,7 @@ public class PlayerHealth : MonoBehaviour
         captured = false;
         invulnerableUntil = 0f;
         GrantInvulnerability(invulnerableSeconds);
+        RefillShields();
         ShowRenderers();
         if (visualRenderer != null) visualRenderer.color = baseColor;
         if (anim != null) anim.SetDead(false);

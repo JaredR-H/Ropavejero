@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: capa_joselito
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: capa_joselito
+  displayName:
+    es: Capa de Garabato
+    en: Garabato Cape
+    pt: Capa de Garabato
+  description:
+    es: La capa de la danza donde la vida le gana a la muerte. Con ella vuelas y
+      la muerte no te alcanza.
+    en: The cape of the dance where life defeats death. With it you fly, and death
+      can't catch you.
+    pt: "A capa da dan\xE7a em que a vida vence a morte. Com ela voc\xEA voa, e a
+      morte n\xE3o te alcan\xE7a."
+  icon: {fileID: -1391306831938373665, guid: f4b4056c58a898b49bf6aa62cec59529, type: 3}
+  rarity: 4
+  mods:
+  - stat: 3
+    amount: 0.3
+  - stat: 4
+    amount: 0.3
+  - stat: 5
+    amount: 0.2
+  inShop: 1
+  inChests: 1
+  priceOverride: 0

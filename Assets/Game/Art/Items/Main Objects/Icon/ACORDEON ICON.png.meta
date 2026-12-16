@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 243c7a7c238d4464ca448045482dfcda
+guid: 70d815f94ead7484ea04512d1f9ab6df
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5994869126555558999
-    second: DNG_FIRE_0
+      213: 6342791616647445794
+    second: ACORDEON ICON_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -139,13 +139,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DNG_FIRE_0
+      name: ACORDEON ICON_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 5
-        width: 26
-        height: 37
+        x: 7
+        y: 93
+        width: 586
+        height: 415
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,8 +154,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9ab13b4aa42fdcca0800000000000000
-      internalID: -5994869126555558999
+      spriteID: 22db89aae5f160850800000000000000
+      internalID: 6342791616647445794
       vertices: []
       indices: 
       edges: []
@@ -174,7 +174,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DNG_FIRE_0: -5994869126555558999
+      ACORDEON ICON_0: 6342791616647445794
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

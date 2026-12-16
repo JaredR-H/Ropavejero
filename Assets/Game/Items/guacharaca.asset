@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: guacharaca
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: guacharaca
+  displayName:
+    es: Guacharaca
+    en: Guacharaca
+    pt: Guacharaca
+  description:
+    es: "Con ritmo, el golpe cargado se llena m\xE1s r\xE1pido."
+    en: With rhythm, your charged hit fills faster.
+    pt: "Com ritmo, o golpe carregado enche mais r\xE1pido."
+  icon: {fileID: 1602640136631899624, guid: 279cefc41856863469ff037e87d6512a, type: 3}
+  rarity: 1
+  mods:
+  - stat: 8
+    amount: 0.3
+  inShop: 1
+  inChests: 1
+  priceOverride: 0

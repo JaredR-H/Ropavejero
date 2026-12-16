@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: arma
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: arma
+  displayName:
+    es: "Bast\xF3n del Ropavejaro"
+    en: The Sack Man's Cane
+    pt: Bengala do Homem do Saco
+  description:
+    es: "Ahora puedes golpear. Mant\xE9n presionado para un golpe cargado."
+    en: Now you can hit. Hold to charge a stronger hit.
+    pt: "Agora voc\xEA pode golpear. Segure para um golpe carregado."
+  icon: {fileID: 3551553146553305300, guid: 619e7c569dabd3c40bf46c25aec967a0, type: 3}
+  rarity: 6
+  mods: []
+  inShop: 0
+  inChests: 0
+  priceOverride: 0

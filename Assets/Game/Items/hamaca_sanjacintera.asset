@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: hamaca_sanjacintera
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: hamaca_sanjacintera
+  displayName:
+    es: Hamaca Sanjacintera
+    en: San Jacinto Hammock
+    pt: Rede de San Jacinto
+  description:
+    es: Un buen descanso entre sala y sala.
+    en: A good rest between rooms.
+    pt: Um bom descanso entre as salas.
+  icon: {fileID: 4107018786703884417, guid: ad09ad5e6592c874a92562ec6a4b925c, type: 3}
+  rarity: 2
+  mods:
+  - stat: 0
+    amount: 1
+  - stat: 6
+    amount: 8
+  inShop: 1
+  inChests: 1
+  priceOverride: 0

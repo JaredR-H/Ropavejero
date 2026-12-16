@@ -42,8 +42,9 @@ GameObject:
   m_Component:
   - component: {fileID: 324656897637086942}
   - component: {fileID: 2224325340078457175}
-  - component: {fileID: 3424319411123948660}
   - component: {fileID: 8977896019661282912}
+  - component: {fileID: 5600965737926489385}
+  - component: {fileID: 353365129755050001}
   m_Layer: 0
   m_Name: Collectible
   m_TagString: Untagged
@@ -113,7 +114,7 @@ SpriteRenderer:
   m_SortingLayerID: -595846255
   m_SortingLayer: 3
   m_SortingOrder: 1
-  m_Sprite: {fileID: -2029273169756337769, guid: 72c76986b760df64b825e8c85e31813e, type: 3}
+  m_Sprite: {fileID: 1126713192351756964, guid: f12598a566493d04399a00fe4ba19bd3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -124,7 +125,43 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &3424319411123948660
+--- !u!58 &8977896019661282912
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4601021131684970512}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: -0.59579104}
+  m_Radius: 2.814395
+--- !u!114 &5600965737926489385
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -138,14 +175,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Collectible
   bobHeight: 0.12
   bobSpeed: 3
-  shadowSprite: {fileID: -2413806693520163455, guid: e6eef1220afc6af4ba118e2ad9479e35, type: 3}
+  shadowSprite: {fileID: 0}
   shadowOffset: {x: 0, y: -0.25}
   shadowSize: {x: 0.7, y: 0.35}
   shadowScaleAtTop: 0.65
   shadowAlphaAtBottom: 0.45
   shadowAlphaAtTop: 0.25
   shadowColor: {r: 0, g: 0, b: 0, a: 1}
-  pickupDuration: 0.35
+  pickupDuration: 0.4
   pickupFlattenCurve:
     serializedVersion: 2
     m_Curve:
@@ -377,7 +414,7 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
-  pickupFlattenAmount: 0.97
+  pickupFlattenAmount: 0.98
   pickupWidthCurve:
     serializedVersion: 2
     m_Curve:
@@ -694,17 +731,17 @@ MonoBehaviour:
       inWeight: 0
       outWeight: 0.33333334
     - serializedVersion: 3
-      time: 0.6002324
-      value: 1.00007
-      inSlope: 0.8863425
-      outSlope: 0.8863425
+      time: 0.6
+      value: 1
+      inSlope: 0.8333333
+      outSlope: 0.8333333
       tangentMode: 0
       weightedMode: 0
       inWeight: 0.33333334
       outWeight: 0.33333334
     - serializedVersion: 3
-      time: 0.999998
-      value: 0.99860597
+      time: 1
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -715,42 +752,26 @@ MonoBehaviour:
     m_PostInfinity: 2
     m_RotationOrder: 4
   pickupFadeStart: 0.65
-  flashMaterial: {fileID: 2100000, guid: 36dc90cc7c3dd424ea1c02538568f051, type: 2}
-  uiIcon: {fileID: -2029273169756337769, guid: 72c76986b760df64b825e8c85e31813e, type: 3}
+  flashMaterial: {fileID: 0}
+  uiIcon: {fileID: 1126713192351756964, guid: f12598a566493d04399a00fe4ba19bd3, type: 3}
   uiBorderColor: {r: 1, g: 1, b: 1, a: 1}
---- !u!58 &8977896019661282912
-CircleCollider2D:
+  relic: {fileID: 11400000, guid: 791824609e015554f8603e2df696651e, type: 2}
+  showReveal: 1
+  showAura: 1
+  auraSize: 2.6
+  auraSpin: 12
+--- !u!114 &353365129755050001
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4601021131684970512}
   m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.59579104}
-  m_Radius: 2.814395
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c3930ea8c0c6ad4599dba4da8b66545, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteFlasher
+  sr: {fileID: 2224325340078457175}
+  flashMaterial: {fileID: 2100000, guid: 36dc90cc7c3dd424ea1c02538568f051, type: 2}
+  fallbackColor: {r: 1, g: 1, b: 1, a: 0.35}

@@ -89,6 +89,10 @@ public class PlayerAttack : MonoBehaviour
 
     // Lo leen los enemigos (y otros IHittable) para saber como pega este golpe
     public int CurrentDamage { get; private set; } = 1;
+    /// Mejoras de objetos: dano extra en cada golpe (normal y cargado).
+    public int BonusDamage { get; set; } = 0;
+    /// Mejoras de objetos: el golpe cargado se llena mas rapido (1.3 = 30% mas rapido).
+    public float ChargeSpeedMultiplier { get; set; } = 1f;
     public float KnockbackMultiplier { get; private set; } = 1f;
     public float HitFeelMultiplier { get; private set; } = 1f;
 
@@ -235,7 +239,7 @@ public class PlayerAttack : MonoBehaviour
     {
         mode = Mode.Normal;
         controller.SpeedMultiplier = moveSpeedWhileAttacking;
-        CurrentDamage = 1;
+        CurrentDamage = 1 + BonusDamage;
         KnockbackMultiplier = 1f;
         HitFeelMultiplier = 1f;
 
@@ -291,7 +295,7 @@ public class PlayerAttack : MonoBehaviour
     void UpdateCharging(bool held)
     {
         bool wasMax = charge >= 1f;
-        charge = Mathf.Min(1f, charge + Time.deltaTime / Mathf.Max(0.05f, maxChargeTime));
+        charge = Mathf.Min(1f, charge + Time.deltaTime * ChargeSpeedMultiplier / Mathf.Max(0.05f, maxChargeTime));
         bool atMax = charge >= 1f;
         if (atMax && !wasMax) Sfx.Play(SfxId.ChargeReady, transform.position);
 
@@ -362,7 +366,7 @@ public class PlayerAttack : MonoBehaviour
         charge = 0f;
 
         // Fuerza segun cuanto se cargo
-        CurrentDamage = Mathf.RoundToInt(Mathf.Lerp(chargedDamage.x, chargedDamage.y, c));
+        CurrentDamage = Mathf.RoundToInt(Mathf.Lerp(chargedDamage.x, chargedDamage.y, c)) + BonusDamage;
         KnockbackMultiplier = chargedKnockbackMultiplier;
         HitFeelMultiplier = chargedFeelMultiplier;
         float hitboxScale = Mathf.Lerp(chargedHitboxScale.x, chargedHitboxScale.y, c);
@@ -400,7 +404,7 @@ public class PlayerAttack : MonoBehaviour
 
     void RestoreAttackStats()
     {
-        CurrentDamage = 1;
+        CurrentDamage = 1 + BonusDamage;
         KnockbackMultiplier = 1f;
         HitFeelMultiplier = 1f;
         if (hitbox != null) hitbox.transform.localScale = baseHitboxScale;

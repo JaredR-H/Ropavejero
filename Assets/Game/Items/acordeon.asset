@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: acordeon
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: acordeon
+  displayName:
+    es: "Acorde\xF3n"
+    en: Accordion
+    pt: "Acorde\xE3o"
+  description:
+    es: "Cada nota es un golpe. Con \xE9l, el Ropavejero te escucha."
+    en: Every note is a hit. With it, the Ropavejero hears you.
+    pt: "Cada nota \xE9 um golpe. Com ele, o Ropavejero te escuta."
+  icon: {fileID: 6342791616647445794, guid: 70d815f94ead7484ea04512d1f9ab6df, type: 3}
+  rarity: 6
+  mods:
+  - stat: 1
+    amount: 1
+  - stat: 8
+    amount: 0.25
+  inShop: 0
+  inChests: 0
+  priceOverride: 0

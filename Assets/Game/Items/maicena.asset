@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: maicena
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: maicena
+  displayName:
+    es: Maicena de Carnaval
+    en: Carnival Cornstarch
+    pt: Amido de Carnaval
+  description:
+    es: Donde cae la maicena, aparecen monedas.
+    en: Where the cornstarch falls, coins appear.
+    pt: Onde cai o amido, aparecem moedas.
+  icon: {fileID: 8822770204508846286, guid: 55482d16afa51454ba8d82fd3e73d4e3, type: 3}
+  rarity: 1
+  mods:
+  - stat: 7
+    amount: 0.25
+  inShop: 1
+  inChests: 1
+  priceOverride: 0

@@ -18,7 +18,12 @@ public class WeaponPickup : MonoBehaviour, IRoomObjective
     [Tooltip("Estrellitas cada cierto tiempo para llamar la atencion (0 = ninguna).")]
     [SerializeField] float sparkleEvery = 1.2f;
 
-    [Header("Al recogerla")]
+    [Header("Animacion de objeto (la misma de los objetos)")]
+    [Tooltip("ItemData del arma (Assets/Game/Items/arma). Si lo asignas y hay ItemReveal en el Canvas, se usa la animacion de objeto " +
+             "(pantalla oscura, silueta, rayos, nombre y descripcion). Vacio = la animacion vieja de abajo.")]
+    [SerializeField] ItemData weaponItem;
+
+    [Header("Animacion vieja (si no hay Weapon Item)")]
     [SerializeField, Range(0.3f, 1f)] float zoom = 0.5f;
     [Tooltip("Cuanto sube flotando sobre la cabeza del jugador.")]
     [SerializeField] float riseHeight = 1.2f;
@@ -71,7 +76,33 @@ public class WeaponPickup : MonoBehaviour, IRoomObjective
         if (player == null) return;
         var gm = GameManager.Instance;
         if (gm != null && gm.State != GameState.Playing) return;
-        StartCoroutine(Collect(player));
+        if (weaponItem != null) StartCoroutine(CollectWithReveal(player));
+        else StartCoroutine(Collect(player));
+    }
+
+    IEnumerator CollectWithReveal(PlayerController player)
+    {
+        collecting = true;
+        Sfx.Play(SfxId.Collect, transform.position);
+        Vector3 pos = visual != null ? visual.transform.position : transform.position;
+        if (visual != null) visual.enabled = false;
+        Vfx.Play(VfxKind.Poof, pos, Vector2.up, 1f);
+
+        // Muestra la animacion (no la agrega al inventario: el arma no es un objeto con mejoras)
+        var hudIcon = FindFirstObjectByType<WeaponHudIcon>();      // vuela hasta el icono del arma del HUD
+        ItemReveal.Present(weaponItem, pos, false, hudIcon != null ? (RectTransform)hudIcon.transform : null);
+        yield return null;
+        while (ItemReveal.Busy) yield return null;
+
+        // Al cerrar: el arma pasa al jugador y aparece el icono del HUD con su pop
+        var attack = player.GetComponent<PlayerAttack>();
+        if (attack != null) attack.UnlockWeapon();
+        Vfx.Play(VfxKind.Stars, player.transform.position, Vector2.up, 1.2f);
+        IsDone = true;
+
+        yield return new WaitForSecondsRealtime(0.3f);
+        if (room != null) room.ObjectiveCompleted(this);
+        collecting = false;
     }
 
     IEnumerator Collect(PlayerController player)

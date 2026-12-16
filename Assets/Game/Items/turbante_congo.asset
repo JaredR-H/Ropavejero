@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: turbante_congo
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: turbante_congo
+  displayName:
+    es: Cayeye
+    en: Cayeye
+    pt: Cayeye
+  description:
+    es: "Guineo verde machacado con queso coste\xF1o. Alimenta como ninguno: nada
+      te tumba."
+    en: 'Mashed green banana with coastal cheese. Nothing fills you up like it: nothing
+      knocks you down.'
+    pt: "Banana verde amassada com queijo coste\xF1o. Alimenta como nenhum outro:
+      nada te derruba."
+  icon: {fileID: 5235207886392358256, guid: 1a6c1df530124d341a98a874a51c17b7, type: 3}
+  rarity: 5
+  mods:
+  - stat: 0
+    amount: 2
+  - stat: 1
+    amount: 1
+  - stat: 2
+    amount: 0.15
+  - stat: 6
+    amount: 10
+  inShop: 1
+  inChests: 1
+  priceOverride: 0

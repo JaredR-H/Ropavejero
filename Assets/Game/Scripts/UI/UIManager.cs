@@ -152,6 +152,8 @@ public class UIManager : MonoBehaviour
     public void AddCollectedItem(Collectible item)
     {
         if (item == null || slots.ContainsKey(item)) return;
+        // Si el objeto principal tiene su ItemData (Relic) y hay fila de inventario, ya sale ahi: no se duplica
+        if (item.Relic != null && InventoryUI.Instance != null) return;
 
         RectTransform container = EnsureItemsContainer();
         CollectedItemSlot slot = itemSlotPrefab != null

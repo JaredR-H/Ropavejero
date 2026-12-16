@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: ponchera_palenquera
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: ponchera_palenquera
+  displayName:
+    es: Ponchera Palenquera
+    en: Palenquera Bowl
+    pt: Bacia Palenquera
+  description:
+    es: "La cargan en la cabeza bajo el sol. Aguanta un golpe m\xE1s en cada sala."
+    en: Carried on the head under the sun. Take one more hit in every room.
+    pt: "Levada na cabe\xE7a sob o sol. Aguente mais um golpe em cada sala."
+  icon: {fileID: 3954546113405162968, guid: 7993f19ec1fd2a442942e83445ab767a, type: 3}
+  rarity: 1
+  mods:
+  - stat: 0
+    amount: 1
+  inShop: 1
+  inChests: 1
+  priceOverride: 0

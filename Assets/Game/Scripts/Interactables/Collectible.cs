@@ -44,6 +44,16 @@ public class Collectible : MonoBehaviour, IResettable
     [Tooltip("Color del borde de su icono en la UI (por ejemplo, otro color para los perks).")]
     [SerializeField] Color uiBorderColor = Color.white;
 
+    [Header("Objeto principal (mejoras)")]
+    [Tooltip("Su ItemData (cayena, sombrero_vueltiao o acordeon). Al recogerlo da sus mejoras. Vacio = sin mejoras.")]
+    [SerializeField] ItemData relic;
+    [Tooltip("Mostrar la animacion grande de objeto al recogerlo (despues de la cinematica de sala, si la hay).")]
+    [SerializeField] bool showReveal = true;
+    [Tooltip("Aura de rayos y brillo detras del objeto (color de su rareza; dorado en los principales).")]
+    [SerializeField] bool showAura = true;
+    [SerializeField] float auraSize = 2.6f;
+    [SerializeField] float auraSpin = 12f;
+
     Vector3 startLocalPos;
     Room room;
     SpriteRenderer spriteRenderer;
@@ -60,6 +70,9 @@ public class Collectible : MonoBehaviour, IResettable
     public bool Collected { get; private set; }
     public bool Banked { get; private set; }
     public Color UiBorderColor => uiBorderColor;
+    public ItemData Relic => relic;
+
+    SpriteRenderer auraRays, auraGlow;
 
     public Sprite UiIcon
     {
@@ -122,6 +135,40 @@ public class Collectible : MonoBehaviour, IResettable
         }
 
         BuildShadow();
+        BuildAura();
+    }
+
+    // Rayos + brillo (los mismos que los objetos de la tienda), hijos del objeto para que floten con el
+    void BuildAura()
+    {
+        if (!showAura || relic == null || spriteRenderer == null) return;
+        Color c = RarityInfo.ColorOf(relic.rarity);
+        auraGlow = MakeAura("Aura Glow", ItemVisuals.Glow, spriteRenderer.sortingOrder - 2, auraSize * 0.9f);
+        auraGlow.color = new Color(c.r, c.g, c.b, 0.45f);
+        auraRays = MakeAura("Aura Rays", ItemVisuals.Rays, spriteRenderer.sortingOrder - 1, auraSize);
+        auraRays.color = new Color(c.r, c.g, c.b, 0.55f);
+    }
+
+    SpriteRenderer MakeAura(string label, Sprite sprite, int order, float size)
+    {
+        var go = new GameObject(label);
+        go.transform.SetParent(transform, false);
+        go.transform.position = spriteRenderer.bounds.center;
+        var r = go.AddComponent<SpriteRenderer>();
+        r.sprite = sprite;
+        r.sharedMaterial = ItemVisuals.Unlit;
+        r.sortingLayerID = spriteRenderer.sortingLayerID;
+        r.sortingOrder = order;
+        Vector3 ls = transform.lossyScale;
+        float k = size / Mathf.Max(0.01f, sprite.bounds.size.x);
+        go.transform.localScale = new Vector3(k / Mathf.Max(0.01f, Mathf.Abs(ls.x)), k / Mathf.Max(0.01f, Mathf.Abs(ls.y)), 1f);
+        return r;
+    }
+
+    void SetAuraAlpha(float k)
+    {
+        if (auraRays != null) { Color c = auraRays.color; c.a = 0.55f * k; auraRays.color = c; }
+        if (auraGlow != null) { Color c = auraGlow.color; c.a = 0.45f * k; auraGlow.color = c; }
     }
 
     void OnEnable()
@@ -154,7 +201,7 @@ public class Collectible : MonoBehaviour, IResettable
         if (spriteRenderer != null)
         {
             shadowRenderer.sortingLayerID = spriteRenderer.sortingLayerID;
-            shadowRenderer.sortingOrder = spriteRenderer.sortingOrder - 1;
+            shadowRenderer.sortingOrder = spriteRenderer.sortingOrder - 3;   // detras del aura
         }
 
         Vector2 size = sprite.bounds.size;
@@ -176,6 +223,13 @@ public class Collectible : MonoBehaviour, IResettable
 
     void Update()
     {
+        if (auraRays != null) auraRays.transform.localRotation = Quaternion.Euler(0f, 0f, Time.time * auraSpin);
+        if (auraGlow != null && !collecting)
+        {
+            Color c = auraGlow.color;
+            c.a = 0.35f + 0.15f * Mathf.Sin(Time.time * 3f);
+            auraGlow.color = c;
+        }
         if (collecting) return;
 
         float s = Mathf.Sin(Time.time * bobSpeed);
@@ -196,6 +250,7 @@ public class Collectible : MonoBehaviour, IResettable
         Sfx.Play(SfxId.Collect, transform.position);
         if (GameManager.Instance != null) GameManager.Instance.OnCollectibleCollected(this);
         if (room != null) room.OnCollectibleTaken();
+        GrantRelic(true);
 
         pickupRoutine = StartCoroutine(PickupRoutine());
     }
@@ -225,6 +280,7 @@ public class Collectible : MonoBehaviour, IResettable
             // Cuando ya es una linea fina, se desvanece: asi no hay un "desaparece de golpe"
             float fade = 1f - Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(pickupFadeStart, 1f, k));
             SetSpriteAlpha(fade);
+            SetAuraAlpha(1f - k);
             yield return null;
         }
 
@@ -241,7 +297,17 @@ public class Collectible : MonoBehaviour, IResettable
         Collected = true;
         Banked = true;
         if (GameManager.Instance != null) GameManager.Instance.OnCollectibleCollected(this);
+        GrantRelic(false);
         gameObject.SetActive(false);
+    }
+
+    // Las mejoras se dan al instante; si mueres antes de salir de la sala, se quitan (ResetState)
+    void GrantRelic(bool reveal)
+    {
+        if (relic == null || PlayerInventory.Instance == null) return;
+        // Primero la animacion (asi su casilla del HUD espera escondida hasta que el objeto llegue volando)
+        if (reveal && showReveal) ItemReveal.Present(relic, transform.position, false);
+        if (!PlayerInventory.Instance.Has(relic)) PlayerInventory.Instance.AddItem(relic);
     }
 
     /// Guarda el objeto como recogido de forma permanente (lo llama Room al salir con vida).
@@ -255,6 +321,7 @@ public class Collectible : MonoBehaviour, IResettable
         if (Banked) return;     // ya esta guardado: se queda recogido
 
         if (Collected && GameManager.Instance != null) GameManager.Instance.OnCollectibleRestored(this);
+        if (Collected && relic != null && PlayerInventory.Instance != null) PlayerInventory.Instance.RemoveItem(relic);
 
         if (pickupRoutine != null) StopCoroutine(pickupRoutine);
         pickupRoutine = null;
@@ -268,6 +335,7 @@ public class Collectible : MonoBehaviour, IResettable
         }
         if (flasher != null) flasher.Cancel();
         SetSpriteAlpha(1f);
+        SetAuraAlpha(1f);
         SetCollidersEnabled(true);
 
         transform.localPosition = startLocalPos;

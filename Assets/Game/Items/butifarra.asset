@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: butifarra
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: butifarra
+  displayName:
+    es: "Butifarra Solede\xF1a"
+    en: Soledad Sausage
+    pt: "Lingui\xE7a de Soledad"
+  description:
+    es: "\xA1Butifarra, butifarra! Te para el tiempo un ratico."
+    en: Butifarra, butifarra! Buys you a little time.
+    pt: "Butifarra, butifarra! Te d\xE1 um tempinho a mais."
+  icon: {fileID: 4983094868719486249, guid: c6fb9478c46f6304895ce3a225d8118b, type: 3}
+  rarity: 0
+  mods:
+  - stat: 6
+    amount: 5
+  inShop: 1
+  inChests: 1
+  priceOverride: 0

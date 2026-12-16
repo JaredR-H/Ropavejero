@@ -93,8 +93,12 @@ public class GameManager : MonoBehaviour
 
     public GameState State { get; private set; } = GameState.Transition;
     public bool IsPlaying => State == GameState.Playing;
+    /// Segundos extra en cada sala con tiempo (objetos).
+    public float RoomTimeBonus { get; set; }
     public int Deaths { get; private set; }
     public Room CurrentRoom => currentRoom;
+    /// Todas las salas del mapa cargado (para el minimapa).
+    public IReadOnlyList<Room> Rooms => allRooms;
 
     ScreenFader Fader => fader != null ? fader : ScreenFader.Instance;
 
@@ -281,7 +285,7 @@ public class GameManager : MonoBehaviour
         SetCameraBase(new Vector3(camPos.x, camPos.y, -10f));
 
         health.Revive(entry);
-        timeLeft = room.TimeLimit;
+        timeLeft = room.TimeLimit + RoomTimeBonus;
 
         if (startPlaying) BeginPlaying();
         else
@@ -461,7 +465,8 @@ public class GameManager : MonoBehaviour
         UpdateRoomMusic(next);
         if (next.Type == RoomType.Safe) lastSafeRoom = next;
         entryPosition = playerEnd;      // aqui reapareces si mueres en esta sala
-        timeLeft = next.TimeLimit;
+        timeLeft = next.TimeLimit + RoomTimeBonus;
+        health.RefillShields();
         RefreshHud();
         BeginPlaying();
     }
@@ -530,7 +535,7 @@ public class GameManager : MonoBehaviour
         currentRoom.ResetRoom();
         ApplyProgress(currentRoom);
         health.Revive(entryPosition, RespawnInvulnerabilityFor(currentRoom));
-        if (resetTimer) timeLeft = currentRoom.TimeLimit;
+        if (resetTimer) timeLeft = currentRoom.TimeLimit + RoomTimeBonus;
         if (begin) BeginPlaying();
         RefreshHud();
     }

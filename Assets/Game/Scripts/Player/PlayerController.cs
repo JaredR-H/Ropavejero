@@ -47,23 +47,23 @@ public class PlayerController : MonoBehaviour
     [SerializeField] float knockbackDecay = 28f;
 
     [Header("Visual")]
-    [SerializeField] Transform visual;
+    [SerializeField] Transform visual;              // hijo "Visual": es lo que sube al saltar
     [SerializeField] SpriteRenderer visualRenderer;
-    [SerializeField] Transform shadow;
+    [SerializeField] Transform shadow;              // hijo "Shadow": se queda en el suelo
     [Tooltip("Opcional: JuiceAnimator (squash & stretch y balanceo). Si esta vacio se busca en los hijos.")]
     [SerializeField] JuiceAnimator juice;
 
     [Header("Sprites estaticos (solo se usan si NO hay Animator)")]
     [SerializeField] Sprite spriteFront;
     [SerializeField] Sprite spriteBack;
-    [SerializeField] Sprite spriteSide;
+    [SerializeField] Sprite spriteSide;             // dibujado mirando a la DERECHA (se voltea con flipX)
 
     Rigidbody2D rb;
     PlayerAim aim;
     Vector2 moveInput;
     Vector2 knockVelocity;
-    Vector2 moveVelocity;
-    bool held;
+    Vector2 moveVelocity;        // velocidad de caminar suavizada
+    bool held;                   // atrapado (por ejemplo, en el saco del Ropavejero)
     Vector2 heldPosition;
     bool inputBeforeHold = true;
     Vector2 dashDir;
@@ -84,6 +84,16 @@ public class PlayerController : MonoBehaviour
     public bool IsInvulnerable => IsDashing && dashIsInvulnerable;
     public JuiceAnimator Juice => juice;
     public float SpeedMultiplier { get; set; } = 1f;
+
+    // ---- Mejoras de objetos (las pone PlayerInventory) ----
+    /// Multiplica la velocidad al caminar (1 = normal).
+    public float StatMoveMultiplier { get; set; } = 1f;
+    /// Multiplica la distancia del dash (1 = normal).
+    public float StatDashDistance { get; set; } = 1f;
+    /// Multiplica la espera entre dashes (0.7 = 30% menos espera).
+    public float StatDashCooldown { get; set; } = 1f;
+    /// Segundos extra de invulnerabilidad al hacer dash (0 = nada).
+    public float StatDashInvulnerability { get; set; } = 0f;
     public Vector2 LastMoveDirection { get; private set; } = Vector2.down;
 
     /// true si el jugador realmente se esta desplazando (no cuenta empujar contra una pared).
@@ -189,13 +199,13 @@ public class PlayerController : MonoBehaviour
 
         if (IsDashing)
         {
-            velocity = dashDir * dashSpeed;
+            velocity = dashDir * dashSpeed * StatDashDistance;
             dashTimeLeft -= Time.fixedDeltaTime;
             if (dashTimeLeft <= 0f) EndDash(dashKeepsMomentum);
         }
         else
         {
-            float speed = moveSpeed * SpeedMultiplier * (IsAirborne ? airSpeedMultiplier : 1f);
+            float speed = moveSpeed * SpeedMultiplier * StatMoveMultiplier * (IsAirborne ? airSpeedMultiplier : 1f);
             Vector2 target = moveInput * speed;
 
             // Acelera y frena con suavidad en vez de cambiar de velocidad de golpe
@@ -235,8 +245,13 @@ public class PlayerController : MonoBehaviour
         Vector2 dir = moveInput.sqrMagnitude > 0.01f ? moveInput : (aim != null ? aim.Direction : FacingVector);
         dashDir = dir.normalized;
         dashTimeLeft = dashDuration;
-        dashCooldownTimer = dashCooldown;
+        dashCooldownTimer = dashCooldown * StatDashCooldown;
         IsDashing = true;
+        if (StatDashInvulnerability > 0f)
+        {
+            var h = GetComponent<PlayerHealth>();
+            if (h != null) h.GrantInvulnerability(dashDuration + StatDashInvulnerability);
+        }
         if (dashTrail != null) dashTrail.emitting = true;
         if (dashDustScale > 0f) Vfx.Play(VfxKind.Dust, rb.position + feetOffset, -dashDir, dashDustScale);
         Sfx.Play(SfxId.Dash, rb.position);

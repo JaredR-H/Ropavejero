@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: careta_monocuco
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: careta_monocuco
+  displayName:
+    es: Careta de Monocuco
+    en: Monocuco Mask
+    pt: "M\xE1scara de Monocuco"
+  description:
+    es: "Nadie sabe qui\xE9n eres. Esquiva m\xE1s seguido y sin miedo."
+    en: Nobody knows who you are. Dodge more often, without fear.
+    pt: "Ningu\xE9m sabe quem voc\xEA \xE9. Esquive mais vezes, sem medo."
+  icon: {fileID: 1910603448210417635, guid: 0c702d76510df7d4d9851e7b9e1f91bd, type: 3}
+  rarity: 2
+  mods:
+  - stat: 4
+    amount: 0.3
+  - stat: 5
+    amount: 0.15
+  inShop: 1
+  inChests: 1
+  priceOverride: 0

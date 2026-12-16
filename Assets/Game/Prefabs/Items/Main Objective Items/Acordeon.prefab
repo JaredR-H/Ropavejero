@@ -113,7 +113,7 @@ SpriteRenderer:
   m_SortingLayerID: -595846255
   m_SortingLayer: 3
   m_SortingOrder: 1
-  m_Sprite: {fileID: -2642726917383525821, guid: bb9a2815c11c6374d943fc7569bd739a, type: 3}
+  m_Sprite: {fileID: 6342791616647445794, guid: 70d815f94ead7484ea04512d1f9ab6df, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -716,8 +716,13 @@ MonoBehaviour:
     m_RotationOrder: 4
   pickupFadeStart: 0.65
   flashMaterial: {fileID: 2100000, guid: 36dc90cc7c3dd424ea1c02538568f051, type: 2}
-  uiIcon: {fileID: -2642726917383525821, guid: bb9a2815c11c6374d943fc7569bd739a, type: 3}
+  uiIcon: {fileID: 6342791616647445794, guid: 70d815f94ead7484ea04512d1f9ab6df, type: 3}
   uiBorderColor: {r: 1, g: 1, b: 1, a: 1}
+  relic: {fileID: 11400000, guid: 573255410e71d9747889e57e1486b214, type: 2}
+  showReveal: 1
+  showAura: 1
+  auraSize: 2.6
+  auraSpin: 12
 --- !u!58 &1227405329738298241
 CircleCollider2D:
   m_ObjectHideFlags: 0

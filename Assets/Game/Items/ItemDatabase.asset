@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f16b3359c07e89b458f15900a9fa0cf4, type: 3}
+  m_Name: ItemDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDatabase
+  items:
+  - {fileID: 11400000, guid: 791824609e015554f8603e2df696651e, type: 2}
+  - {fileID: 11400000, guid: a2e29bd8e918c074e982638c5dad4ba3, type: 2}
+  - {fileID: 11400000, guid: 573255410e71d9747889e57e1486b214, type: 2}
+  - {fileID: 11400000, guid: dddecd08f3f125641bf87551071fc1eb, type: 2}
+  - {fileID: 11400000, guid: bb387c6596132eb47a52e78708c7e2ba, type: 2}
+  - {fileID: 11400000, guid: d0155a42dee7c1b459bbaf5ce1f4dcd2, type: 2}
+  - {fileID: 11400000, guid: fdee0e9d8d32ef94c8828cd3f3988a77, type: 2}
+  - {fileID: 11400000, guid: b1e873508fa190040acdb9c44211e3e6, type: 2}
+  - {fileID: 11400000, guid: f732b13cc5b4bd34dafcf83606c98e61, type: 2}
+  - {fileID: 11400000, guid: 9c18ab5cc5fd88742a039fa8b3e1048c, type: 2}
+  - {fileID: 11400000, guid: 6f08526b7cfd3c141a6b31731e2d7ca5, type: 2}
+  - {fileID: 11400000, guid: a67b24220429fda4985b01a4805c5708, type: 2}
+  - {fileID: 11400000, guid: fffeba7318a990c498f73947be7dbd21, type: 2}
+  - {fileID: 11400000, guid: f09c78a660a43b64283d889c218f9368, type: 2}
+  - {fileID: 11400000, guid: 35f03f57dc68ddb49b55e3643bc8298a, type: 2}
+  - {fileID: 11400000, guid: f45947c2fd00158498c877e3db7737d9, type: 2}
+  - {fileID: 11400000, guid: 8956f846627aac04e88ae0b539c6ba1e, type: 2}
+  - {fileID: 11400000, guid: dedd902eae8c94845a559a090c5ecb6f, type: 2}
+  - {fileID: 11400000, guid: d748959c55a57dd4d9274402543536bd, type: 2}
+  - {fileID: 11400000, guid: e95b36acb69e69f409e66acdf5cd23ca, type: 2}
+  - {fileID: 11400000, guid: 55bcc412e3e60af439cf6ce539074fab, type: 2}
+  - {fileID: 11400000, guid: d33908ffe6b5fc44683b40ce92fd3421, type: 2}
+  chestWeights:
+  - 60
+  - 27
+  - 10
+  - 2.6
+  - 0.35
+  - 0.05
+  shopWeights:
+  - 40
+  - 32
+  - 18
+  - 8
+  - 1.7
+  - 0.3
+  prices: 0f0000001e000000370000005a00000096000000fa000000
+  statIcons:
+  - {fileID: -7496223623026444779, guid: fba63c103bb903043a44f9956c9a60fe, type: 3}
+  - {fileID: 6073034394842081545, guid: 2cb1a442919d2284e8146470ca063611, type: 3}
+  - {fileID: 835269891081070510, guid: 5710102c31ca8304e902cd53c47c79c6, type: 3}
+  - {fileID: 6155352861827376939, guid: f7704a8d25077c74ca525a343771ea27, type: 3}
+  - {fileID: -8371457186597962494, guid: b8b60001510603847962eba93c3e4aec, type: 3}
+  - {fileID: 361735624504481150, guid: 1d94ff28296401f46bf76f7910b35dae, type: 3}
+  - {fileID: 6010771924167199617, guid: 99ebf99b997d4da48a64db08776ae8b9, type: 3}
+  - {fileID: 1931936487555098069, guid: 94a545dc3056b274c9325e3601945247, type: 3}
+  - {fileID: -7101398723390335022, guid: 144232de83e2f844bbc07374bcf621dc, type: 3}

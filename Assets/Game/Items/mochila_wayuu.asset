@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: mochila_wayuu
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: mochila_wayuu
+  displayName:
+    es: Mochila Wayuu
+    en: Wayuu Bag
+    pt: Bolsa Wayuu
+  description:
+    es: Tejida en La Guajira. Cabe todo lo que brilla.
+    en: Woven in La Guajira. Everything shiny fits inside.
+    pt: Tecida em La Guajira. Cabe tudo que brilha.
+  icon: {fileID: 8440811156897144449, guid: 3d3828b32634bb049a6ca7ea328286eb, type: 3}
+  rarity: 1
+  mods:
+  - stat: 7
+    amount: 0.2
+  - stat: 2
+    amount: 0.05
+  inShop: 1
+  inChests: 1
+  priceOverride: 0

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 24a7573978d253346b1f5fc494590e5d
+guid: 0e3852d836ea8a74e839145611d24765
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 703982383240564695
-    second: DNG_TORCH_0
+      213: 8269486119992475697
+    second: "BAST\xD3N MARIMONDA_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -139,13 +139,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DNG_TORCH_0
+      name: "BAST\xD3N MARIMONDA_0"
       rect:
         serializedVersion: 2
-        x: 2
-        y: 0
-        width: 43
-        height: 42
+        x: 22
+        y: 2
+        width: 212
+        height: 249
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,8 +154,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7dfcf296f3c05c900800000000000000
-      internalID: 703982383240564695
+      spriteID: 130cc2100dd13c270800000000000000
+      internalID: 8269486119992475697
       vertices: []
       indices: 
       edges: []
@@ -174,7 +174,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DNG_TORCH_0: 703982383240564695
+      "BAST\xD3N MARIMONDA_0": 8269486119992475697
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

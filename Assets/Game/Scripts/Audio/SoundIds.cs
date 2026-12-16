@@ -86,6 +86,18 @@ public enum SfxId
     TimeUp = 121,
     SackDrop = 122,
     SackFall = 123,
+
+    // Objetos, monedas, cofres y tienda
+    CoinPickup = 130,
+    CoinBurst = 131,
+    ChestOpen = 132,
+    ItemRevealSmall = 133,
+    ItemRevealBig = 134,
+    ItemAbsorb = 135,
+    ShopBuy = 136,
+    ShopDenied = 137,
+    ShieldBreak = 138,
+    ItemNear = 139,
 }
 
 /// Musicas (cada una con su clip en el SoundLibrary).

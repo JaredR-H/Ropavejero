@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f534cba01f34cf34f874e4addc598454, type: 3}
+  m_Name: corona_reina
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: corona_reina
+  displayName:
+    es: Corona de la Reina del Carnaval
+    en: Carnival Queen's Crown
+    pt: Coroa da Rainha do Carnaval
+  description:
+    es: Quien la lleva, manda. Y cobra.
+    en: Whoever wears it, rules. And gets paid.
+    pt: Quem a usa, manda. E recebe.
+  icon: {fileID: 6901125994864294299, guid: 11fe337d089f13e428bdd72c623ca9bf, type: 3}
+  rarity: 4
+  mods:
+  - stat: 0
+    amount: 2
+  - stat: 7
+    amount: 0.5
+  inShop: 1
+  inChests: 1
+  priceOverride: 0
