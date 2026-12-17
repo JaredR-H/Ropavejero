@@ -13464,7 +13464,7 @@ MonoBehaviour:
   walkInDistance: 1.6
   bossRetries: 2
   gateHintCooldown: 2
-  debugStartRoom: 1
+  debugStartRoom: 0
   debugRoomName: 
   debugGiveAllItems: 0
   debugOnlyInEditor: 1
