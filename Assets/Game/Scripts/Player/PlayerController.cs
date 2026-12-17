@@ -128,6 +128,34 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    // ---------- Aturdido (grito del jefe) ----------
+    float stunTimer;
+    float nextStunStars;
+    public bool IsStunned => stunTimer > 0f;
+
+    /// Deja al jugador sin poder moverse ni atacar unos segundos, con estrellitas sobre la cabeza.
+    public void Stun(float seconds)
+    {
+        if (seconds <= 0f) return;
+        stunTimer = Mathf.Max(stunTimer, seconds);
+        moveInput = Vector2.zero;
+        nextStunStars = 0f;
+    }
+
+    void TickStun()
+    {
+        stunTimer -= Time.deltaTime;
+        moveInput = Vector2.zero;
+        if (Time.time >= nextStunStars)
+        {
+            nextStunStars = Time.time + 0.3f;
+            float top = visualRenderer != null ? visualRenderer.bounds.max.y : transform.position.y + 1f;
+            Vfx.Play(VfxKind.Stars, new Vector2(transform.position.x, top + 0.1f), Vector2.up, 0.45f);
+        }
+        if (juice != null) juice.SetOverlay(Mathf.Sin(Time.time * 30f) * 6f, 0f, Vector2.zero);
+        if (stunTimer <= 0f && juice != null) juice.ClearOverlay();
+    }
+
     public bool InputEnabled
     {
         get => inputEnabled;
@@ -161,6 +189,7 @@ public class PlayerController : MonoBehaviour
     {
         if (juice != null) juice.SetMove(inputEnabled && (IsDashing || IsMoving) ? 1f : 0f);
 
+        if (stunTimer > 0f) { TickStun(); return; }
         if (!inputEnabled) return;
         var kb = Keyboard.current;
         if (kb == null) return;

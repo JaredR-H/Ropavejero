@@ -57,6 +57,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 9
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -32
@@ -119,6 +127,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 3
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -16
@@ -181,6 +197,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 13
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -32
@@ -243,6 +267,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 5
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -305,6 +337,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 11
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -64
@@ -367,6 +407,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 4
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -16
@@ -429,6 +477,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 10
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -48
@@ -491,6 +547,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 6
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -32
@@ -553,6 +617,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 14
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: be0bba0a9b8ba0f4096c54a236fa9bb1, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: be0bba0a9b8ba0f4096c54a236fa9bb1, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: be0bba0a9b8ba0f4096c54a236fa9bb1, type: 3}
       propertyPath: m_LocalPosition.x
       value: -48
@@ -615,6 +687,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 2
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -16
@@ -677,6 +757,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 12
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -32
@@ -739,6 +827,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 8
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -801,6 +897,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 1
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: 8cfec4c83e9b62b4cbebf9963001b748, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: 8cfec4c83e9b62b4cbebf9963001b748, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: 8cfec4c83e9b62b4cbebf9963001b748, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -867,6 +971,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ROOM 7
       objectReference: {fileID: 0}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 631024819748216024, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 965997157340366743, guid: f965b4e6875f38e46b70669002c942ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -16

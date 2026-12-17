@@ -109,6 +109,8 @@ public enum MusicId
     Boss = 3,
     GameOver = 4,
     Win = 5,
+    Intro = 6,          // Introduccion de la historia
+    Credits = 7,        // Creditos finales
 }
 
 /// Sonidos de ambiente en bucle (goteo, viento, rumor de la mazmorra...).

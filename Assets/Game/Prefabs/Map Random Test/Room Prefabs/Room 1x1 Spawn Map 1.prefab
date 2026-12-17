@@ -155,6 +155,8 @@ MonoBehaviour:
   alwaysOpen: 1
   solidCollider: {fileID: 7321409701839182713}
   sr: {fileID: 8660928284520603621}
+  visualTarget: {fileID: 0}
+  dustScale: 1.2
   side: 3
   blockedVisual: {fileID: 0}
   lockedSprite: {fileID: -7030379745140415349, guid: ea79b75dbfbb64e4180dbe4437c267dd, type: 3}
@@ -285,9 +287,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5597633278868858489, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_Name
-      value: Room 1x1 Spawn
+      value: Room 1x1 Spawn Map 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:

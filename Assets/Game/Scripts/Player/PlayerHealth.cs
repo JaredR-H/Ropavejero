@@ -185,7 +185,7 @@ public class PlayerHealth : MonoBehaviour
         captured = false;
         invulnerableUntil = 0f;
         GrantInvulnerability(invulnerableSeconds);
-        RefillShields();
+        // Los escudos NO se recargan al revivir: solo al completar una sala (GameManager.OnRoomCompleted)
         ShowRenderers();
         if (visualRenderer != null) visualRenderer.color = baseColor;
         if (anim != null) anim.SetDead(false);

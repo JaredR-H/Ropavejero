@@ -21,8 +21,10 @@ public class SwingTrail : MonoBehaviour
     [SerializeField] Material material;
 
     SpriteRenderer weapon;
-    TrailRenderer trail;
+    TrailRenderer trail, core;
     Transform holder;
+    [Tooltip("Ancho de la linea blanca del centro respecto a la estela (si WeaponReadability la activa).")]
+    [SerializeField, Range(0.1f, 1f)] float coreWidth = 0.35f;
     static Material autoMaterial;
 
     static Gradient DefaultGradient()
@@ -63,6 +65,47 @@ public class SwingTrail : MonoBehaviour
         if (mat != null) trail.sharedMaterial = mat;
     }
 
+    /// Cambia el color de la estela, agrega una linea blanca brillante al centro y ajusta su orden de dibujo.
+    public void SetLook(Color? main, bool whiteCore, int newSortingOffset)
+    {
+        sortingOffset = newSortingOffset;
+        if (main.HasValue && trail != null)
+        {
+            Color c = main.Value;
+            var g = new Gradient();
+            g.SetKeys(
+                new[] { new GradientColorKey(Color.Lerp(c, Color.white, 0.35f), 0f), new GradientColorKey(c, 0.4f), new GradientColorKey(c, 1f) },
+                new[] { new GradientAlphaKey(0.95f, 0f), new GradientAlphaKey(0.55f, 0.45f), new GradientAlphaKey(0f, 1f) });
+            color = g;
+            trail.colorGradient = g;
+        }
+        if (whiteCore && core == null && trail != null)
+        {
+            var go = new GameObject("SwingTrailCore");
+            go.transform.SetParent(holder, false);
+            core = go.AddComponent<TrailRenderer>();
+            CopySettings(trail, core);
+            core.time = trailTime * 0.6f;
+            var w = new Gradient();
+            w.SetKeys(new[] { new GradientColorKey(Color.white, 0f), new GradientColorKey(Color.white, 1f) },
+                      new[] { new GradientAlphaKey(1f, 0f), new GradientAlphaKey(0f, 1f) });
+            core.colorGradient = w;
+        }
+    }
+
+    static void CopySettings(TrailRenderer from, TrailRenderer to)
+    {
+        to.emitting = false;
+        to.minVertexDistance = from.minVertexDistance;
+        to.numCapVertices = from.numCapVertices;
+        to.alignment = from.alignment;
+        to.textureMode = from.textureMode;
+        to.shadowCastingMode = from.shadowCastingMode;
+        to.receiveShadows = false;
+        to.widthCurve = from.widthCurve;
+        to.sharedMaterial = from.sharedMaterial;
+    }
+
     static Material AutoMaterial()
     {
         if (autoMaterial != null) return autoMaterial;
@@ -80,12 +123,14 @@ public class SwingTrail : MonoBehaviour
         Place();
         trail.Clear();
         trail.emitting = true;
+        if (core != null) { core.Clear(); core.emitting = true; }
     }
 
     /// Deja de dibujar; lo que ya se dibujo se desvanece solo.
     public void End()
     {
         if (trail != null) trail.emitting = false;
+        if (core != null) core.emitting = false;
     }
 
     /// Corta y borra la estela de inmediato (arma guardada, enemigo derrotado...).
@@ -94,6 +139,7 @@ public class SwingTrail : MonoBehaviour
         if (trail == null) return;
         trail.emitting = false;
         trail.Clear();
+        if (core != null) { core.emitting = false; core.Clear(); }
     }
 
     void LateUpdate() => Place();
@@ -114,6 +160,12 @@ public class SwingTrail : MonoBehaviour
 
         trail.sortingLayerID = weapon.sortingLayerID;
         trail.sortingOrder = weapon.sortingOrder + sortingOffset;
+        if (core != null)
+        {
+            core.widthMultiplier = trail.widthMultiplier * coreWidth;
+            core.sortingLayerID = trail.sortingLayerID;
+            core.sortingOrder = trail.sortingOrder + 1;
+        }
     }
 
     void OnDisable()
@@ -123,5 +175,6 @@ public class SwingTrail : MonoBehaviour
             trail.emitting = false;
             trail.Clear();
         }
+        if (core != null) { core.emitting = false; core.Clear(); }
     }
 }

@@ -4,9 +4,6 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// Ventanita de descripcion de un objeto: nombre (color de rareza), rareza, descripcion, mejoras con icono y precio.
-/// Se usa al acercarse a un objeto (tienda o suelo) y al pasar el mouse por un objeto del inventario.
-/// Pequena y al lado del objeto, para no tapar la pantalla. UNA en el Canvas del juego.
 public class ItemTooltip : MonoBehaviour
 {
     static ItemTooltip instance;
@@ -132,7 +129,11 @@ public class ItemTooltip : MonoBehaviour
                 var txt = row.GetComponentInChildren<TMP_Text>(true);
                 Sprite ic = db != null ? db.IconOf(m.stat) : null;
                 if (img != null) { img.sprite = ic; img.enabled = ic != null; img.preserveAspect = true; }
-                if (txt != null) txt.text = RarityInfo.Describe(m);
+                if (txt != null)
+                {
+                    txt.text = RarityInfo.Describe(m);
+                    txt.color = c;          // mejoras del color de la rareza
+                }
                 rows.Add(row);
             }
         }
@@ -140,7 +141,7 @@ public class ItemTooltip : MonoBehaviour
         if (priceRow != null) priceRow.SetActive(price > 0);
         if (priceText != null)
         {
-            priceText.text = price.ToString();
+            priceText.text = "$" + price;
             bool canPay = PlayerInventory.Instance == null || PlayerInventory.Instance.Coins >= price;
             priceText.color = canPay ? priceColor : priceDeniedColor;
         }

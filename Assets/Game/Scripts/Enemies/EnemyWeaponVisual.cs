@@ -30,6 +30,8 @@ public class EnemyWeaponVisual : MonoBehaviour
     [SerializeField] float returnTime = 0.25f;
     [Tooltip("Estela durante el golpe de la espada (se crea sola en el sprite del arma).")]
     [SerializeField] bool useTrail = true;
+    [Tooltip("Contorno, sombra, sin efecto de luz, estela naranja y parpadeo de aviso al cargar (WeaponReadability).")]
+    [SerializeField] bool improveReadability = true;
 
     Transform owner;
     PlayerHealth player;
@@ -39,6 +41,7 @@ public class EnemyWeaponVisual : MonoBehaviour
     bool initialized;
     Coroutine anim;
     SwingTrail trail;
+    WeaponReadability readability;
 
     static AnimationCurve DefaultStrikeCurve()
     {
@@ -55,6 +58,7 @@ public class EnemyWeaponVisual : MonoBehaviour
         owner = transform.parent != null ? transform.parent : transform;
         if (weaponJuice == null && weaponRenderer != null) weaponJuice = weaponRenderer.GetComponent<JuiceAnimator>();
         if (useTrail && weaponRenderer != null) trail = SwingTrail.For(weaponRenderer);
+        if (improveReadability && weaponRenderer != null) readability = WeaponReadability.For(weaponRenderer, true);
     }
 
     void Start()
@@ -110,12 +114,14 @@ public class EnemyWeaponVisual : MonoBehaviour
     public void Draw(float duration)
     {
         if (weaponJuice != null) weaponJuice.Play("BowDraw", Vector2.zero, duration);
+        if (readability != null) readability.Warn(duration);
     }
 
     /// Dispara: el arco se aplasta y rebota.
     public void Release()
     {
         if (weaponJuice != null) weaponJuice.Play("BowRelease");
+        if (readability != null) readability.StopWarn();
     }
 
     // ---------- Espada ----------
@@ -123,6 +129,7 @@ public class EnemyWeaponVisual : MonoBehaviour
     public void Charge(float duration)
     {
         Sfx.Play(SfxId.EnemyCharge, transform.position);
+        if (readability != null) readability.Warn(duration);
         StartAnim(ChargeRoutine(Mathf.Max(0.02f, duration)));
     }
 
@@ -130,6 +137,7 @@ public class EnemyWeaponVisual : MonoBehaviour
     public void Strike(float duration)
     {
         Sfx.Play(SfxId.EnemySwing, transform.position);
+        if (readability != null) readability.StopWarn();
         StartAnim(StrikeRoutine(Mathf.Max(0.02f, duration)));
     }
 
@@ -139,6 +147,7 @@ public class EnemyWeaponVisual : MonoBehaviour
         StopAnim();
         offsetAngle = 0f;
         if (trail != null) trail.Clear();
+        if (readability != null) readability.StopWarn();
     }
 
     /// Corta todo: arco y espada.

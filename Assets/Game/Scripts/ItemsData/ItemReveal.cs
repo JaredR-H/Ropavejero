@@ -5,13 +5,6 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
-/// Animacion al conseguir un objeto (tienda, cofre o suelo). El juego se pausa.
-///  - Raro, Epico, Legendario, Mitico: fondo oscuro, el objeto en el centro empieza NEGRO y se vuelve BLANCO
-///    con temblor y particulas blancas que vienen de afuera (absorbe); explota en particulas, aparece a color con pop,
-///    rayos del color de la rareza detras, nombre grande arriba, descripcion y mejoras abajo.
-///  - Comun y No comun: version corta (negro -> color con pop), se cierra sola.
-/// Clic (o tecla) salta la animacion; otro clic la cierra. Al cerrarse el objeto pasa al inventario.
-/// UNA en el Canvas del juego, encima de todo menos el ScreenFader.
 public class ItemReveal : MonoBehaviour
 {
     public static ItemReveal Instance { get; private set; }
@@ -44,6 +37,20 @@ public class ItemReveal : MonoBehaviour
     [SerializeField] float flyTime = 0.55f;
     [SerializeField] float iconSize = 260f;
     [SerializeField] float raysSize = 900f;
+
+    [Header("Color de los textos")]
+    [Tooltip("El nombre del objeto sale del color de su rareza.")]
+    [SerializeField] bool titleRarityColor = true;
+    [Tooltip("Las mejoras (+1 Ataque...) tambien salen del color de la rareza.")]
+    [SerializeField] bool statsRarityColor = true;
+    [Tooltip("La descripcion tambien (mas suave, mezclada con crema).")]
+    [SerializeField] bool descriptionRarityTint = false;
+
+    [Header("Oscuridad del fondo")]
+    [Tooltip("Raro, Epico, Legendario, Mitico y objetos principales.")]
+    [SerializeField, Range(0f, 1f)] float dimBig = 0.85f;
+    [Tooltip("Comun y No comun.")]
+    [SerializeField, Range(0f, 1f)] float dimSmall = 0.8f;
 
     struct Particle { public RectTransform rt; public Image img; public Vector2 pos, vel; public float life, maxLife, size; public bool inward; }
 
@@ -196,7 +203,7 @@ public class ItemReveal : MonoBehaviour
 
     void Prepare(ItemData item, Color rc, bool big)
     {
-        if (dim != null) dim.color = new Color(0f, 0f, 0f, big ? 0.85f : 0.55f);
+        if (dim != null) dim.color = new Color(0f, 0f, 0f, big ? dimBig : dimSmall);
         SetIcon(icon, item.icon);
         SetIcon(silhouette, item.icon);
         icon.enabled = !big;
@@ -287,12 +294,16 @@ public class ItemReveal : MonoBehaviour
         if (title != null)
         {
             title.text = item.displayName.Get().ToUpper();
+            title.color = titleRarityColor ? RarityInfo.ColorOf(item.rarity) : Color.white;
             title.alpha = 1f;
             StartCoroutine(PopScale(title.rectTransform, 0.3f, 1.4f));
         }
         if (description != null)
         {
             description.text = item.description.Get();
+            description.color = descriptionRarityTint
+                ? Color.Lerp(new Color32(0xF3, 0xE6, 0xD6, 0xFF), RarityInfo.ColorOf(item.rarity), 0.45f)
+                : (Color)new Color32(0xF3, 0xE6, 0xD6, 0xFF);
             description.alpha = 1f;
         }
         if (statRowTemplate != null && statsContainer != null && item.mods != null)
@@ -307,7 +318,11 @@ public class ItemReveal : MonoBehaviour
                 var txt = row.GetComponentInChildren<TMP_Text>(true);
                 Sprite ic = db != null ? db.IconOf(m.stat) : null;
                 if (img != null) { img.sprite = ic; img.enabled = ic != null; img.preserveAspect = true; }
-                if (txt != null) txt.text = RarityInfo.Describe(m);
+                if (txt != null)
+                {
+                    txt.text = RarityInfo.Describe(m);
+                    txt.color = statsRarityColor ? RarityInfo.ColorOf(item.rarity) : Color.white;
+                }
                 rows.Add(row);
                 StartCoroutine(DelayedPop((RectTransform)row.transform, 0.1f + i * 0.08f));
                 i++;

@@ -617,11 +617,16 @@ MonoBehaviour:
     volume: 0.7
     loop: 1
     loopStart: 0
-  - id: 5
+  - id: 7
     clip: {fileID: 8300000, guid: a5242128802e9ec4b9d2ae6442dc29ba, type: 3}
     volume: 0.7
     loop: 1
     loopStart: 16
+  - id: 6
+    clip: {fileID: 8300000, guid: 06199e96932f9b140ba15d003f190492, type: 3}
+    volume: 0.7
+    loop: 1
+    loopStart: 0
   ambience:
   - id: 1
     clip: {fileID: 8300000, guid: 8c9c9dcd1a4b8c2498cb9508759f1b27, type: 3}

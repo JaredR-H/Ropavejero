@@ -172,7 +172,7 @@ public static class ItemCreator
             if (isNew) weapon = ScriptableObject.CreateInstance<ItemData>();
             weapon.id = "arma";
             weapon.rarity = Rarity.Relic;
-            weapon.displayName = new LocalizedText("Bastón", "Staff", "Bastão");
+            weapon.displayName = new LocalizedText("Machete", "Machete", "Facão");
             weapon.description = new LocalizedText("Ahora puedes golpear. Mantén presionado para un golpe cargado.",
                                                    "Now you can hit. Hold to charge a stronger hit.",
                                                    "Agora você pode golpear. Segure para um golpe carregado.");

@@ -350,7 +350,7 @@ public class GameManager : MonoBehaviour
         }
         else
         {
-            ui.ShowMessage("Objeto " + ItemsCollected + "/" + totalItems, 2f);
+            ui.ShowMessage(Tr.F("Objeto {0}/{1}", ItemsCollected, totalItems), 2f);
         }
         RefreshHud();
     }
@@ -360,6 +360,8 @@ public class GameManager : MonoBehaviour
     {
         if (room != currentRoom) return;
         ui.ShowMessage("¡Sala completada!", 2f);
+        // Los escudos (Resistencia) solo se recargan al completar una sala
+        if (health != null) health.RefillShields();
     }
 
     /// Lo llama Collectible al ser recogido: el objeto aparece en la UI.
@@ -466,7 +468,6 @@ public class GameManager : MonoBehaviour
         if (next.Type == RoomType.Safe) lastSafeRoom = next;
         entryPosition = playerEnd;      // aqui reapareces si mueres en esta sala
         timeLeft = next.TimeLimit + RoomTimeBonus;
-        health.RefillShields();
         RefreshHud();
         BeginPlaying();
     }
@@ -706,8 +707,8 @@ public class GameManager : MonoBehaviour
         Deaths++;
         RefreshHud();
         ui.ShowMessage(bossRetriesLeft > 0
-            ? "¡El Ropavejero te atrapo! Te quedan " + bossRetriesLeft + " intentos"
-            : "¡El Ropavejero te atrapo! Este es tu ultimo intento", 3f);
+            ? Tr.F("¡El Ropavejero te atrapó! Te quedan {0} intentos", bossRetriesLeft)
+            : Tr.T("¡El Ropavejero te atrapó! Este es tu último intento"), 3f);
 
         Room boss = currentRoom;
         Room safe = lastSafeRoom;
@@ -732,13 +733,19 @@ public class GameManager : MonoBehaviour
     /// Lo llama el jefe cuando lo derrotan: fin del juego.
     public void OnBossDefeated() => WinGame();
 
+    [Header("Victoria")]
+    [Tooltip("Escena de creditos a la que se va al derrotar al jefe (vacio = la pantalla de victoria de antes).")]
+    [SerializeField] string creditsScene = "Credits";
+    [Tooltip("Segundos (reales) desde que muere el jefe hasta el fundido a los creditos.")]
+    [SerializeField] float creditsDelay = 2f;
+
     /// Lo llama la puerta del jefe cuando el jugador choca con ella y aun faltan objetos.
     public void OnGateBlocked()
     {
         if (Time.time < nextGateHint || State != GameState.Playing) return;
         nextGateHint = Time.time + gateHintCooldown;
         Sfx.Play(SfxId.GateBlocked, player.transform.position);
-        ui.ShowMessage("Te faltan recuerdos: " + ItemsCollected + "/" + totalItems, 2f);
+        ui.ShowMessage(Tr.F("Te faltan recuerdos: {0}/{1}", ItemsCollected, totalItems), 2f);
     }
 
     void WinGame()
@@ -749,7 +756,21 @@ public class GameManager : MonoBehaviour
         Sfx.Ambience(AmbienceId.None, 1.5f);
         PauseWorld(true);
         RefreshHud();
-        ui.ShowWin(Deaths, totalTime, ItemsCollected, totalItems);
+        if (!string.IsNullOrEmpty(creditsScene)) StartCoroutine(GoToCredits());
+        else ui.ShowWin(Deaths, totalTime, ItemsCollected, totalItems);
+    }
+
+    /// Victoria: espera un momento (para ver caer al jefe) y pasa a los creditos con fundido.
+    System.Collections.IEnumerator GoToCredits()
+    {
+        yield return new WaitForSecondsRealtime(creditsDelay);
+        ScreenFader f = Fader;
+        if (f != null) f.LoadScene(creditsScene);
+        else
+        {
+            Time.timeScale = 1f;
+            UnityEngine.SceneManagement.SceneManager.LoadScene(creditsScene);
+        }
     }
 
     /// Boton "Jugar de nuevo": recarga la escena, asi que MapLoader elige otro mapa al azar.

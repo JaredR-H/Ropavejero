@@ -1,6 +1,13 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
+/// Un objeto en el suelo (tienda o sala): flota con un aura de rayos del color de su rareza.
+/// Al acercarse, muestra su ventana de descripcion al lado. Al tocarlo:
+///  - gratis: se recoge (animacion de objeto);
+///  - con precio: al acercarse pregunta "¿Confirmar compra?" y se compra con E (o Y en el mando);
+///    si no alcanzan las monedas, tiembla y avisa.
+/// Lo puedes poner a mano (asignando Item) o lo crea la tienda (ShopRoom).
 public class ItemPickup : MonoBehaviour
 {
     [SerializeField] ItemData item;
@@ -24,12 +31,26 @@ public class ItemPickup : MonoBehaviour
     [SerializeField] bool showPriceLabel = true;
     [Tooltip("Altura del precio respecto al objeto.")]
     [SerializeField] float priceLabelY = -0.85f;
+    [SerializeField] Color priceColor = new Color32(0x2B, 0x1B, 0x2E, 0xFF);
+    [SerializeField] Color priceOutline = Color.white;
+    [SerializeField, Range(0f, 0.5f)] float priceOutlineWidth = 0.3f;
+
+    [Header("Confirmar compra")]
+    [Tooltip("Distancia a la que aparece '¿Confirmar compra?' y se puede comprar con E.")]
+    [SerializeField] float confirmDistance = 1.3f;
+    [Tooltip("Altura del aviso respecto al objeto.")]
+    [SerializeField] float promptY = 1.05f;
+    [SerializeField] Color promptColor = Color.white;
+    [SerializeField] Color promptOutline = new Color32(0x2B, 0x1B, 0x2E, 0xFF);
+    [SerializeField] Color promptKeyColor = new Color32(0xFF, 0xD5, 0x4A, 0xFF);
 
     public ItemData Item => item;
     public int Price => price;
 
     SpriteRenderer icon, rays, glow;
-    TextMeshPro priceLabel;
+    TextMeshPro priceLabel, prompt;
+    bool promptShown;
+    float promptPop;
     Transform player;
     bool taken;
     bool infoShown;
@@ -90,16 +111,69 @@ public class ItemPickup : MonoBehaviour
             go.transform.SetParent(transform, false);
             go.transform.localPosition = new Vector3(0f, priceLabelY, 0f);
             priceLabel = go.AddComponent<TextMeshPro>();
-            priceLabel.text = price.ToString();
+            GameFonts.Apply(priceLabel, true);
+            priceLabel.text = "$" + price;
             priceLabel.fontSize = 4.5f;
+            priceLabel.fontStyle = FontStyles.Bold;
             priceLabel.alignment = TextAlignmentOptions.Center;
-            priceLabel.color = new Color(1f, 0.85f, 0.3f);
-            priceLabel.outlineWidth = 0.25f;
-            priceLabel.outlineColor = new Color32(43, 27, 46, 255);
+            priceLabel.color = priceColor;
+            priceLabel.outlineWidth = priceOutlineWidth;          // contorno blanco: resalta sobre cualquier piso
+            priceLabel.outlineColor = priceOutline;
             priceLabel.sortingLayerID = SortingLayer.NameToID(sortingLayerName);
             priceLabel.sortingOrder = sortingOrder + 1;
             priceLabel.rectTransform.sizeDelta = new Vector2(3f, 1f);
         }
+
+        if (price > 0) BuildPrompt();
+    }
+
+    // "¿Confirmar compra?" + "Presiona E para comprar", encima del objeto
+    void BuildPrompt()
+    {
+        var go = new GameObject("Prompt");
+        go.transform.SetParent(transform, false);
+        go.transform.localPosition = new Vector3(0f, promptY, 0f);
+        prompt = go.AddComponent<TextMeshPro>();
+        GameFonts.Apply(prompt, false);
+        prompt.fontSize = 3.2f;
+        prompt.alignment = TextAlignmentOptions.Center;
+        prompt.color = promptColor;
+        prompt.outlineWidth = 0.25f;
+        prompt.outlineColor = promptOutline;
+        prompt.textWrappingMode = TextWrappingModes.NoWrap;
+        prompt.sortingLayerID = SortingLayer.NameToID(sortingLayerName);
+        prompt.sortingOrder = sortingOrder + 2;
+        prompt.rectTransform.sizeDelta = new Vector2(5f, 1.2f);
+        SetPromptText(false);
+        go.SetActive(false);
+    }
+
+    void SetPromptText(bool denied)
+    {
+        if (prompt == null) return;
+        string key = "<color=#" + ColorUtility.ToHtmlStringRGB(promptKeyColor) + ">E</color>";
+        if (denied)
+            prompt.text = "<color=#E8434B>" + Loc.Pick("¡No te alcanza!", "Not enough coins!", "Moedas insuficientes!") + "</color>";
+        else
+            prompt.text = Loc.Pick("¿Confirmar compra?", "Confirm purchase?", "Confirmar compra?") + "\n<size=70%>" +
+                          Loc.Pick("Presiona " + key + " para comprar", "Press " + key + " to buy", "Pressione " + key + " para comprar") + "</size>";
+    }
+
+    void ShowPrompt(bool show)
+    {
+        if (prompt == null || promptShown == show) return;
+        promptShown = show;
+        prompt.gameObject.SetActive(show);
+        promptPop = show ? 1f : 0f;
+        if (show) SetPromptText(Time.time < deniedUntil);
+    }
+
+    static bool BuyPressed()
+    {
+        var k = Keyboard.current;
+        if (k != null && k.eKey.wasPressedThisFrame) return true;
+        var g = Gamepad.current;
+        return g != null && g.buttonNorth.wasPressedThisFrame;
     }
 
     SpriteRenderer MakeRenderer(string label, Sprite sprite, int order, float size)
@@ -158,7 +232,25 @@ public class ItemPickup : MonoBehaviour
             }
         }
 
-        if (d < pickupDistance && near) TryTake();
+        if (price <= 0)
+        {
+            // Gratis: se recoge al tocarlo
+            if (d < pickupDistance && near) TryTake();
+            return;
+        }
+
+        // Con precio: pregunta y se compra con E
+        bool inRange = near && d < confirmDistance;
+        ShowPrompt(inRange);
+        if (prompt != null && promptShown)
+        {
+            if (Time.time >= deniedUntil && prompt.text.Contains("E434B")) SetPromptText(false);
+            promptPop = Mathf.MoveTowards(promptPop, 0f, Time.deltaTime * 4f);
+            float spring = Mathf.Sin(promptPop * Mathf.PI * 2.5f) * promptPop;
+            prompt.transform.localScale = Vector3.one * (1f + 0.25f * spring);
+            prompt.transform.localPosition = new Vector3(0f, promptY + Mathf.Sin(t * 3f) * 0.03f, 0f);
+        }
+        if (inRange && BuyPressed()) TryTake();
     }
 
     void TryTake()
@@ -175,6 +267,8 @@ public class ItemPickup : MonoBehaviour
                 shake = 1f;
                 Sfx.Play(SfxId.ShopDenied, transform.position);
                 if (ItemTooltip.Instance != null) ItemTooltip.Instance.FlashPrice();
+                SetPromptText(true);
+                promptPop = 1f;
                 return;
             }
             Sfx.Play(SfxId.ShopBuy, transform.position);
@@ -191,5 +285,6 @@ public class ItemPickup : MonoBehaviour
     {
         if (infoShown && ItemTooltip.Instance != null) ItemTooltip.Instance.Hide(transform);
         infoShown = false;
+        ShowPrompt(false);
     }
 }

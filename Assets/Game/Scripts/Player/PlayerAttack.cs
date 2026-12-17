@@ -166,8 +166,8 @@ public class PlayerAttack : MonoBehaviour
             return;
         }
 
-        // Sin control (muerte, transiciones) o en dash: se cancela la carga
-        if (!controller.InputEnabled || controller.IsDashing)
+        // Sin control (muerte, transiciones), en dash o aturdido: se cancela la carga
+        if (!controller.InputEnabled || controller.IsDashing || controller.IsStunned)
         {
             if (mode == Mode.Charging) CancelCharge();
             holding = false;

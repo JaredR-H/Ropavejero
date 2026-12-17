@@ -1,0 +1,225 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e091e430aa611c04d80aaa57d70131ac, type: 3}
+  m_Name: Translations
+  m_EditorClassIdentifier: Assembly-CSharp::Translations
+  entries:
+  - es: "\xA1Sala completada!"
+    en: Room cleared!
+    pt: "Sala conclu\xEDda!"
+  - es: "\xA1Tienes todos los objetos! Busca la salida"
+    en: You have all the items! Find the exit
+    pt: "Voc\xEA tem todos os objetos! Encontre a sa\xEDda"
+  - es: Objeto {0}/{1}
+    en: Item {0}/{1}
+    pt: Objeto {0}/{1}
+  - es: "\xA1El Ropavejero te atrap\xF3! Te quedan {0} intentos"
+    en: The Ropavejero caught you! {0} tries left
+    pt: O Ropavejero te pegou! Restam {0} tentativas
+  - es: "\xA1El Ropavejero te atrap\xF3! Este es tu \xFAltimo intento"
+    en: The Ropavejero caught you! This is your last try
+    pt: "O Ropavejero te pegou! Esta \xE9 sua \xFAltima tentativa"
+  - es: 'Te faltan recuerdos: {0}/{1}'
+    en: 'Memories missing: {0}/{1}'
+    pt: "Faltam mem\xF3rias: {0}/{1}"
+  - es: 'Muertes: {0}'
+    en: 'Deaths: {0}'
+    pt: 'Mortes: {0}'
+  - es: 'Objetos: {0}/{1}'
+    en: 'Items: {0}/{1}'
+    pt: 'Objetos: {0}/{1}'
+  - es: 'Muertes: {0}
+
+      Tiempo: {1}
+
+      Objetos: {2}/{3}'
+    en: 'Deaths: {0}
+
+      Time: {1}
+
+      Items: {2}/{3}'
+    pt: 'Mortes: {0}
+
+      Tempo: {1}
+
+      Objetos: {2}/{3}'
+  - es: "\xA1Se acab\xF3 el tiempo! Int\xE9ntalo otra vez."
+    en: Time's up! Try again.
+    pt: O tempo acabou! Tente de novo.
+  - es: "\xA1Est\xE1s listo! El castillo te espera..."
+    en: You're ready! The castle awaits...
+    pt: "Voc\xEA est\xE1 pronto! O castelo te espera..."
+  - es: "\xA1Bast\xF3n!"
+    en: Cane!
+    pt: Bengala!
+  - es: CLIC IZQUIERDO
+    en: LEFT CLICK
+    pt: CLIQUE ESQUERDO
+  - es: "MANT\xC9N CLIC IZQUIERDO"
+    en: HOLD LEFT CLICK
+    pt: SEGURE O CLIQUE ESQUERDO
+  - es: ESPACIO
+    en: SPACE
+    pt: "ESPA\xC7O"
+  - es: Pausa
+    en: Pause
+    pt: Pausa
+  - es: Continuar
+    en: Continue
+    pt: Continuar
+  - es: Reanudar
+    en: Resume
+    pt: Retomar
+  - es: Reiniciar
+    en: Restart
+    pt: Reiniciar
+  - es: Reintentar
+    en: Retry
+    pt: Tentar de novo
+  - es: Opciones
+    en: Options
+    pt: "Op\xE7\xF5es"
+  - es: Salir
+    en: Quit
+    pt: Sair
+  - es: Jugar
+    en: Play
+    pt: Jogar
+  - es: Nueva partida
+    en: New game
+    pt: Novo jogo
+  - es: "Cr\xE9ditos"
+    en: Credits
+    pt: "Cr\xE9ditos"
+  - es: "Men\xFA"
+    en: Menu
+    pt: Menu
+  - es: "Men\xFA principal"
+    en: Main menu
+    pt: Menu principal
+  - es: Volver
+    en: Back
+    pt: Voltar
+  - es: "Volver al men\xFA"
+    en: Back to menu
+    pt: Voltar ao menu
+  - es: Victoria
+    en: Victory
+    pt: "Vit\xF3ria"
+  - es: "\xA1Victoria!"
+    en: Victory!
+    pt: "Vit\xF3ria!"
+  - es: Fin del juego
+    en: Game over
+    pt: Fim de jogo
+  - es: Tiempo
+    en: Time
+    pt: Tempo
+  - es: Muertes
+    en: Deaths
+    pt: Mortes
+  - es: Objetos
+    en: Items
+    pt: Objetos
+  - es: Presiona cualquier tecla
+    en: Press any key
+    pt: Pressione qualquer tecla
+  - es: Presiona Enter
+    en: Press Enter
+    pt: Pressione Enter
+  - es: Saltar
+    en: Skip
+    pt: Pular
+  - es: "S\xED"
+    en: Yes
+    pt: Sim
+  - es: No
+    en: No
+    pt: "N\xE3o"
+  - es: SALIR
+    en: QUIT
+    pt: SAIR
+  - es: JUGAR
+    en: PLAY
+    pt: JOGAR
+  - es: OPCIONES
+    en: OPTIONS
+    pt: "OP\xC7\xD5ES"
+  - es: "PULSA CUALQUIER BOT\xD3N"
+    en: PRESS ANY BUTTON
+    pt: "PRESSIONE QUALQUER BOT\xC3O"
+  - es: Descripcion
+    en: Description
+    pt: "Descri\xE7\xE3o"
+  - es: RARO
+    en: RARE
+    pt: RARO
+  - es: NOMBRE
+    en: NAME
+    pt: NOME
+  - es: PAUSA
+    en: PAUSE
+    pt: PAUSA
+  - es: El Ropavejero
+    en: The Ropavejero
+    pt: O Ropavejero
+  - es: CONTINUAR
+    en: CONTINUE
+    pt: CONTINUAR
+  - es: ESCAPASTE
+    en: YOU ESCAPED
+    pt: "VOC\xCA ESCAPOU"
+  - es: Clic para continuar
+    en: Click to continue
+    pt: Clique para continuar
+  - es: REINICIAR
+    en: RESTART
+    pt: REINICIAR
+  - es: +1 Ataque
+    en: +1 Attack
+    pt: +1 Ataque
+  - es: Nombre
+    en: Name
+    pt: Nome
+  - es: "MANT\xC9N CLICK IZQUIERDO"
+    en: HOLD LEFT CLICK
+    pt: SEGURE O CLIQUE ESQUERDO
+  - es: ENTER
+    en: ENTER
+    pt: ENTER
+  - es: WASD
+    en: WASD
+    pt: WASD
+  - es: CLICK IZQUIERDO
+    en: LEFT CLICK
+    pt: CLIQUE ESQUERDO
+  - es: Pop
+    en: 
+    pt: 
+  - es: "Cuidado! Un golpe y reiniciar\xE1s"
+    en: Careful! One hit and you start over
+    pt: "Cuidado! Um golpe e voc\xEA recome\xE7a"
+  - es: "Sal antes que acabe el tiempo o \xE9l vendr\xE1 por ti..."
+    en: Get out before time runs out, or he'll come for you...
+    pt: "Saia antes que o tempo acabe, ou ele vir\xE1 te buscar..."
+  - es: Repite la secuencia...
+    en: Repeat the sequence...
+    pt: "Repita a sequ\xEAncia..."
+  - es: "Para continuar... de izquierda a derecha los colores deber\xE1s ordenar"
+    en: To go on... from left to right, the colors you must arrange
+    pt: "Para continuar... da esquerda para a direita, as cores dever\xE1s ordenar"
+  - es: Esquiva
+    en: Dodge
+    pt: Desvie
+  - es: Ataca
+    en: Attack
+    pt: Ataque

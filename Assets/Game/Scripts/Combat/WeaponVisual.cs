@@ -37,6 +37,8 @@ public class WeaponVisual : MonoBehaviour
 
     [Header("Estela del swing")]
     [SerializeField] bool useTrail = true;
+    [Tooltip("Contorno, sombra, sin efecto de luz y estela turquesa con centro blanco (WeaponReadability).")]
+    [SerializeField] bool improveReadability = true;
 
     [Header("Aparecer / desaparecer")]
     [Tooltip("Segundos que tarda el arma en aparecer o guardarse.")]
@@ -109,6 +111,7 @@ public class WeaponVisual : MonoBehaviour
         if (aim == null) aim = GetComponentInParent<PlayerAim>();
         if (weaponRenderer != null) baseWeaponScale = weaponRenderer.transform.localScale;
         if (useTrail && weaponRenderer != null) trail = SwingTrail.For(weaponRenderer);
+        if (improveReadability && weaponRenderer != null) WeaponReadability.For(weaponRenderer, false);
     }
 
     void LateUpdate()

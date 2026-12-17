@@ -105,6 +105,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -207,6 +215,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -293,6 +309,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -339,17 +363,33 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1534141066808807942, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: sealedSides.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1534141066808807942, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: respawnPoints.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1534141066808807942, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: 'sealedSides.Array.data[0]'
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1534141066808807942, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: 'sealedSides.Array.data[1]'
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 3403283545773039146, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4666296306747156392, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 16
+      value: -32
       objectReference: {fileID: 0}
     - target: {fileID: 4666296306747156392, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.16
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4666296306747156392, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_LocalPosition.z
@@ -383,6 +423,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -477,6 +525,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -567,6 +623,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -661,6 +725,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -751,6 +823,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -837,6 +917,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -927,6 +1015,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -1033,6 +1129,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -1119,6 +1223,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -1209,6 +1321,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -1307,6 +1427,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 3170ab603a6225d4db9257ef325c73eb, type: 2}
+    - target: {fileID: 5000177791373868263, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: bcb4fa4b83319684dbf8d3bf5f93c546, type: 2}
     - target: {fileID: 5076392143332085717, guid: c50022fde3f04c749ac3841a0ea1f1ac, type: 3}
       propertyPath: m_IsActive
       value: 0

@@ -32,7 +32,7 @@ public class WeaponPickup : MonoBehaviour, IRoomObjective
     [SerializeField] float holdTime = 1.1f;
     [SerializeField] float spinSpeed = 540f;
     [Tooltip("Texto corto que aparece mientras flota (vacio = nada).")]
-    [SerializeField] string pickupText = "¡Bastón!";
+    [SerializeField] string pickupText = "¡Machete!";
 
     public bool IsDone { get; private set; }
 

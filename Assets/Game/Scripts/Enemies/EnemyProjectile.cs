@@ -1,7 +1,5 @@
 using UnityEngine;
 
-/// Proyectil de un enemigo a distancia. Prefab: Rigidbody2D + CircleCollider2D con Is Trigger + este script + sprite.
-/// Mata al jugador al tocarlo y desaparece al chocar con las paredes.
 [RequireComponent(typeof(Rigidbody2D))]
 public class EnemyProjectile : MonoBehaviour
 {

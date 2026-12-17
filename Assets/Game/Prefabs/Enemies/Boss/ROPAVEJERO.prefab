@@ -81,7 +81,7 @@ SpriteRenderer:
   m_SortingLayerID: -595846255
   m_SortingLayer: 3
   m_SortingOrder: 1
-  m_Sprite: {fileID: 1154277693706872300, guid: dd98c4db4274bfd44a1be07fa895d45b, type: 3}
+  m_Sprite: {fileID: -5275163017190521279, guid: 56909dc983d613b49a90822ad9ad2270, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -148,7 +148,69 @@ Transform:
   m_GameObject: {fileID: 2753205044306603178}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 1.48, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7489174331526832006}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7505834371732654789
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5366294412594807406}
+  m_Layer: 0
+  m_Name: Eyes
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5366294412594807406
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7505834371732654789}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.342, y: 1.687, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7489174331526832006}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8307468315985733388
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3414247096619436704}
+  m_Layer: 0
+  m_Name: Head
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3414247096619436704
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8307468315985733388}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.401, y: 1.982, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -191,6 +253,8 @@ Transform:
   - {fileID: 7135422683517174224}
   - {fileID: 5076925791746668153}
   - {fileID: 8307425811069116460}
+  - {fileID: 5366294412594807406}
+  - {fileID: 3414247096619436704}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &7801667259665108390
@@ -254,8 +318,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.054157197, y: -0.6769662}
-  m_Size: {x: 1.6192502, y: 2.0289888}
+  m_Offset: {x: -0.054157197, y: -0.073320925}
+  m_Size: {x: 1.9209232, y: 1.9209232}
   m_Direction: 0
 --- !u!114 &8186101781397495002
 MonoBehaviour:
@@ -280,6 +344,8 @@ MonoBehaviour:
   hitFeelBoost: 1.3
   defeatHideDelay: 0.1
   hitVfxScale: 1
+  hitSound: 42
+  defeatSound: 43
   defeatPoofScale: 1.5
   hitFlashTime: 0.1
   obstacleMask:
@@ -298,6 +364,7 @@ MonoBehaviour:
   flasher: {fileID: 5189856942246231321}
   juice: {fileID: 5466344715795022820}
   faceMoveDirection: 1
+  artFacesLeft: 1
   defeatEffect: {fileID: 0}
   bossName: El Ropavejero
   introDelay: 1.2
@@ -319,14 +386,21 @@ MonoBehaviour:
   meleeHits: {x: 1, y: 3}
   meleeCharge: 0.5
   meleeComboCharge: 0.4
-  meleeLength: 3
-  meleeWidth: 1.6
-  meleeStartOffset: 0.3
-  meleeStrikeTime: 0.16
-  meleeLunge: 5
+  slamReach: 1.7
+  slamRadius: 1.4
+  slamYOffset: 0
+  slamHold: 0.4
   meleeBetween: 0.25
   meleeShake: 0.4
-  projectilePrefab: {fileID: 8315820204307181585, guid: 1c4b91cf6558ce64fb4b57fe9b4cd2c3, type: 3}
+  slamRocks: 9
+  slamShockwaveRadius: 3.5
+  slamGlow: 1
+  slamGlowColor: {r: 1, g: 0.62, b: 0.2, a: 1}
+  slamEmbers: 14
+  craterSize: 1
+  crackHold: 1.5
+  crackFade: 1.5
+  projectilePrefab: {fileID: 5520918428925048975, guid: 52555c3cf07adb446a7ca8d79767a0a7, type: 3}
   muzzle: {fileID: 5076925791746668153}
   rays: 10
   volleys: {x: 1, y: 3}
@@ -346,7 +420,6 @@ MonoBehaviour:
   summonRadius: {x: 2.5, y: 5}
   summonMinDistanceFromPlayer: 2.5
   summonCooldown: 8
-  summonSprite: {fileID: 0}
   sack: {fileID: 5108217196831475486, guid: fd4b63ebe0c711f448a0985569741313, type: 3}
   sackHand: {fileID: 8307425811069116460}
   sackRadius: 1.6
@@ -356,8 +429,116 @@ MonoBehaviour:
   sackLandShake: 0.45
   stunTime: 1.5
   vulnerableDamageMultiplier: 1.5
-  throwSprite: {fileID: 0}
-  stunnedSprite: {fileID: 0}
+  damageTaken: 1
+  rageDamageTaken: 0.65
+  maxDamagePerHit: 2
+  maxDamagePerVulnerableHit: 3
+  breatheAmount: 0.045
+  breatheTime: 1.3
+  stunnedBreatheBoost: 1.6
+  eyes: {fileID: 5366294412594807406}
+  eyeColor: {r: 1, g: 0.12, b: 0.1, a: 1}
+  eyeGlowSize: 0.9
+  eyeFlashSize: 2.4
+  eyeFallback: {x: -0.342, y: 1.687}
+  rageComboSummonChance: 0.7
+  rageAimedChance: 0.5
+  aimedShots: {x: 4, y: 6}
+  aimedCharge: 0.28
+  aimedRelease: 0.16
+  aimedSpread: 6
+  rageRangedChargeMultiplier: 0.65
+  rageSackRepeatChance: 0.5
+  fakeStunTime: {x: 0.5, y: 0.9}
+  rageExtraSlams: 1
+  rageScale: 1.15
+  rageMoveSpeedMultiplier: 1.7
+  rageStepTimeMultiplier: 0.55
+  rageStepSquashMultiplier: 0.75
+  auraBackFrames: []
+  auraFrontFrames: []
+  auraFps: 12
+  auraOnlyWhileRoaring: 1
+  auraFadeOut: 0.6
+  rageHeadSmoke: 0
+  auraBackAlpha: 0.55
+  auraFrontAlpha: 0.4
+  auraFrameOffset: {x: 0, y: 0}
+  auraFrameScale: 1
+  auraLayerGlow: 1
+  auraGlowAlpha: 0.22
+  auraGlowScale: 1.06
+  auraGlowColor: {r: 1, g: 0.6, b: 0.3, a: 1}
+  auraGlowMaterial: {fileID: 0}
+  auraEmbers: 1
+  emberRate: 16
+  emberAreaWidth: 2.6
+  emberRiseSpeed: {x: 1.2, y: 2.4}
+  emberLife: {x: 1, y: 1.6}
+  emberSize: 0.09
+  emberGlowSize: 0.4
+  emberColor: {r: 1, g: 0.85, b: 0.5, a: 1}
+  emberGlowColor: {r: 1, g: 0.45, b: 0.15, a: 0.45}
+  auraMaterial: {fileID: 0}
+  flameSprites: []
+  flameParticles: 1
+  groundRing: 1
+  groundRingColor: {r: 1, g: 0.35, b: 0.1, a: 0.7}
+  groundRingSize: 3.2
+  idleSprite: {fileID: -5275163017190521279, guid: 56909dc983d613b49a90822ad9ad2270, type: 3}
+  stepSprite: {fileID: -5275163017190521279, guid: 56909dc983d613b49a90822ad9ad2270, type: 3}
+  stepDoneSprite: {fileID: -5275163017190521279, guid: 56909dc983d613b49a90822ad9ad2270, type: 3}
+  meleeChargeSprite: {fileID: 1747674402752545238, guid: 0c880aafbd0edb649919b78f7b195151, type: 3}
+  meleeInBetweenSprite: {fileID: 1747674402752545238, guid: 0c880aafbd0edb649919b78f7b195151, type: 3}
+  meleeStrikeSprite: {fileID: -6197852200500795293, guid: 752a3eb7ef330f04eb302384ddacafaf, type: 3}
+  rangedChargeSprite: {fileID: 6729496350331208201, guid: 40aba0fa4723bff47a11430c481f4141, type: 3}
+  rangedInBetweenSprite: {fileID: 6729496350331208201, guid: 40aba0fa4723bff47a11430c481f4141, type: 3}
+  rangedReleaseSprite: {fileID: -1847203469376832046, guid: 08fd27f210d57ed42ae8515ee2403690, type: 3}
+  sackChargeSprite: {fileID: -9110536099621901235, guid: 75ef8e83ea1325c45af71243d8debd32, type: 3}
+  sackThrowSprite: {fileID: -5384550004009106317, guid: 6da2e2baafdd09f44afd663a73a097a7, type: 3}
+  stunnedSprite: {fileID: -5275163017190521279, guid: 56909dc983d613b49a90822ad9ad2270, type: 3}
+  roarSprite: {fileID: 1237290896969526417, guid: 82c730b3ec59ce144990c5676485ff0a, type: 3}
+  inBetweenTime: 0.08
+  stepTime: 0.95
+  stepMoveFraction: 0.55
+  stepStretch: 0.1
+  stepSquash: 0.24
+  stepShake: 0.06
+  stepDust: 0.8
+  footSpread: 0.6
+  roarTime: 1.1
+  roarShake: 0.55
+  shockwaves: 2
+  shockwaveRadius: 7
+  shockwaveTime: 0.6
+  shockwaveColor: {r: 1, g: 1, b: 1, a: 0.75}
+  roarClouds: 8
+  cloudSpeed: 6
+  cloudSize: 1
+  cloudColor: {r: 0.86, g: 0.8, b: 0.78, a: 0.85}
+  roarRocks: 10
+  roarDebris: 8
+  roarStunTime: 0.7
+  roarStunRadius: 0
+  roarPush: 4
+  rageColor: {r: 1, g: 0.2, b: 0.15, a: 1}
+  rageAuraSize: 5
+  flameRate: 45
+  flameSize: 0.7
+  flameSpeed: 2.6
+  flameStart: {r: 1, g: 0.9, b: 0.45, a: 0.95}
+  flameMid: {r: 1, g: 0.35, b: 0.1, a: 0.8}
+  flameEnd: {r: 0.55, g: 0.02, b: 0.05, a: 0}
+  flameFront: 0.25
+  enragedTint: {r: 1, g: 0.86, b: 0.86, a: 1}
+  headSmokeEvery: 0.14
+  headSmokeColor: {r: 0.7, g: 0.62, b: 0.62, a: 0.35}
+  head: {fileID: 0}
+  crackSprite: {fileID: 0}
+  rockSprites: []
+  cloudSprite: {fileID: 0}
+  shockwaveSprite: {fileID: 0}
+  groundOrderOffset: -5
   playIntro: 1
   introZoom: 0.6
   introRoarDelay: 0.6
@@ -376,6 +557,7 @@ MonoBehaviour:
   blinkSpeed: {x: 3, y: 20}
   explosionScale: 2.6
   bossPoofScale: 3.5
+  summonPoofScale: 1.5
   explosionShake: 1
   afterExplosion: 0.9
 --- !u!114 &600807032781291102
@@ -409,8 +591,8 @@ MonoBehaviour:
   target: {fileID: 3030855217435421359}
   juice: {fileID: 5466344715795022820}
   front:
-    idle: {fileID: 1154277693706872300, guid: dd98c4db4274bfd44a1be07fa895d45b, type: 3}
-    step: {fileID: 1154277693706872300, guid: dd98c4db4274bfd44a1be07fa895d45b, type: 3}
+    idle: {fileID: -5275163017190521279, guid: 56909dc983d613b49a90822ad9ad2270, type: 3}
+    step: {fileID: -5275163017190521279, guid: 56909dc983d613b49a90822ad9ad2270, type: 3}
     dash: {fileID: 0}
   back:
     idle: {fileID: 0}
@@ -426,6 +608,8 @@ MonoBehaviour:
   hopIntensity: 0.5
   hopDuration: 0
   keepLoopSquash: 0
+  stepSound: 20
+  stepVolume: 0.6
   respectOtherSprites: 1
 --- !u!1 &8973241979480663198
 GameObject:
@@ -452,7 +636,7 @@ Transform:
   m_GameObject: {fileID: 8973241979480663198}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0.89, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
