@@ -40,6 +40,46 @@ MonoBehaviour:
     maxVoices: 4
     reverb: 1
     slices: []
+  - id: 3
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 4
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 5
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 6
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 7
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
   - id: 10
     clips:
     - {fileID: 8300000, guid: d38c4eaa395eb8248acb118aa6fcd1ba, type: 3}
@@ -350,6 +390,14 @@ MonoBehaviour:
     maxVoices: 4
     reverb: 1
     slices: []
+  - id: 70
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
   - id: 80
     clips:
     - {fileID: 8300000, guid: 614cd18199fd78648b28c49d83c22d30, type: 3}
@@ -426,7 +474,7 @@ MonoBehaviour:
   - id: 100
     clips:
     - {fileID: 8300000, guid: 46888cae03524f947a55d03ae0c226e4, type: 3}
-    volume: 0.8
+    volume: 1
     pitch: {x: 0.6, y: 0.6}
     cooldown: 0.03
     maxVoices: 1
@@ -562,14 +610,41 @@ MonoBehaviour:
     reverb: 1
     slices:
     - {x: 1.7, y: 2}
-  - id: 120
+  - id: 115
     clips:
-    - {fileID: 8300000, guid: 67b8f0c0201bb4243a239aa3423a88e0, type: 3}
+    - {fileID: 8300000, guid: 06b071d9919d33344927a6f470268f3f, type: 3}
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 2
+    reverb: 1
+    slices: []
+  - id: 116
+    clips:
+    - {fileID: 8300000, guid: b27c2724d4a22f941882ef664f6bc10b, type: 3}
+    volume: 0.8
+    pitch: {x: 1, y: 1}
+    cooldown: 0.03
+    maxVoices: 1
+    reverb: 1
+    slices: []
+  - id: 117
+    clips:
+    - {fileID: 8300000, guid: ec3bf6c29bb0cd14f86e3d6ded5ed7e6, type: 3}
     volume: 0.8
     pitch: {x: 0.95, y: 1.05}
     cooldown: 0.03
     maxVoices: 4
     reverb: 1
+    slices: []
+  - id: 120
+    clips:
+    - {fileID: 8300000, guid: 67b8f0c0201bb4243a239aa3423a88e0, type: 3}
+    volume: 0.8
+    pitch: {x: 1, y: 1}
+    cooldown: 0.03
+    maxVoices: 1
+    reverb: 0
     slices: []
   - id: 121
     clips: []
@@ -596,6 +671,86 @@ MonoBehaviour:
     maxVoices: 4
     reverb: 1
     slices: []
+  - id: 130
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 131
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 132
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 133
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 134
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 135
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 136
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 137
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 138
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
+  - id: 139
+    clips: []
+    volume: 0.8
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.03
+    maxVoices: 4
+    reverb: 1
+    slices: []
   music:
   - id: 1
     clip: {fileID: 8300000, guid: a5242128802e9ec4b9d2ae6442dc29ba, type: 3}
@@ -608,7 +763,7 @@ MonoBehaviour:
     loop: 1
     loopStart: 0
   - id: 3
-    clip: {fileID: 0}
+    clip: {fileID: 8300000, guid: 1d93aafe4dc7c974aa2073b1604fd584, type: 3}
     volume: 0.7
     loop: 1
     loopStart: 0
@@ -624,6 +779,11 @@ MonoBehaviour:
     loopStart: 16
   - id: 6
     clip: {fileID: 8300000, guid: 06199e96932f9b140ba15d003f190492, type: 3}
+    volume: 0.7
+    loop: 1
+    loopStart: 0
+  - id: 5
+    clip: {fileID: 0}
     volume: 0.7
     loop: 1
     loopStart: 0

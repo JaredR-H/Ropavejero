@@ -1,6 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+/// Opciones de pantalla y graficos: se guardan en PlayerPrefs y se aplican solas al abrir el juego.
+/// (Volumen: AudioManager. Idioma: Loc.)
 public static class GameSettings
 {
     const string KeyW = "set_res_w", KeyH = "set_res_h", KeyFull = "set_full", KeyQuality = "set_quality", KeyVsync = "set_vsync";
@@ -89,6 +91,7 @@ public static class GameSettings
         QualitySettings.vSyncCount = vsync ? 1 : 0;              // el nivel de calidad lo cambia: se respeta lo elegido
         PlayerPrefs.SetInt(KeyQuality, QualitySettings.GetQualityLevel());
         PlayerPrefs.Save();
+        GraphicsTier.Notify();                                   // luces, sombras, motas y post-procesado se ajustan
     }
 
     /// Nombre de cada nivel de calidad en el idioma actual (Muy bajo / Bajo / Medio / Alto...).

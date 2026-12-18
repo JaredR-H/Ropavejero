@@ -551,7 +551,9 @@ public class GameManager : MonoBehaviour
         if (!force && (State == GameState.GameOver || State == GameState.Win)) return;
 
         bool boss = room.IsBossRoom && am.HasMusic(MusicId.Boss);
-        am.PlayMusic(boss ? MusicId.Boss : MusicId.Gameplay, roomMusicFade);
+        // La cancion del jefe arranca justo al entrar (la intro cinematica va sincronizada con ella)
+        if (boss) am.PlayMusic(MusicId.Boss, BossController.MusicStartOffset > 0f ? 0.4f : 0.05f, BossController.MusicStartOffset);
+        else am.PlayMusic(MusicId.Gameplay, roomMusicFade);
 
         bool bossAmb = room.IsBossRoom && am.HasAmbience(AmbienceId.BossRoom);
         am.PlayAmbience(bossAmb ? AmbienceId.BossRoom : AmbienceId.Dungeon, 2f);
@@ -731,7 +733,10 @@ public class GameManager : MonoBehaviour
     }
 
     /// Lo llama el jefe cuando lo derrotan: fin del juego.
-    public void OnBossDefeated() => WinGame();
+    public void OnBossDefeated() => WinGame(true);
+
+    /// true si al ganar se va a la escena de creditos (en vez de la pantalla de victoria).
+    public bool GoesToCredits => !string.IsNullOrEmpty(creditsScene);
 
     [Header("Victoria")]
     [Tooltip("Escena de creditos a la que se va al derrotar al jefe (vacio = la pantalla de victoria de antes).")]
@@ -748,7 +753,10 @@ public class GameManager : MonoBehaviour
         ui.ShowMessage(Tr.F("Te faltan recuerdos: {0}/{1}", ItemsCollected, totalItems), 2f);
     }
 
-    void WinGame()
+    void WinGame() => WinGame(false);
+
+    /// screenAlreadyBlack: la pantalla ya esta en negro (fundido del jefe) -> se cargan los creditos de una vez.
+    void WinGame(bool screenAlreadyBlack)
     {
         if (gameFeel != null) gameFeel.Release();
         State = GameState.Win;
@@ -756,7 +764,16 @@ public class GameManager : MonoBehaviour
         Sfx.Ambience(AmbienceId.None, 1.5f);
         PauseWorld(true);
         RefreshHud();
-        if (!string.IsNullOrEmpty(creditsScene)) StartCoroutine(GoToCredits());
+        if (!string.IsNullOrEmpty(creditsScene))
+        {
+            if (screenAlreadyBlack)
+            {
+                Sfx.StopMusic(0.6f);
+                Time.timeScale = 1f;
+                UnityEngine.SceneManagement.SceneManager.LoadScene(creditsScene);
+            }
+            else StartCoroutine(GoToCredits());
+        }
         else ui.ShowWin(Deaths, totalTime, ItemsCollected, totalItems);
     }
 

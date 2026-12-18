@@ -34,6 +34,16 @@ public class AreaEnemy : Enemy
     [Tooltip("Sprite normal. Vacio = el que ya tiene el SpriteRenderer al empezar.")]
     [SerializeField] Sprite idleSprite;
 
+    [Header("Fuego y explosion (VFX)")]
+    [Tooltip("Luz del fuego mientras arde la mecha (sube hasta este brillo).")]
+    [SerializeField] float fireLightIntensity = 3.2f;
+    [SerializeField] Color fireColor = new Color(1f, 0.5f, 0.15f);
+    [Tooltip("Cuanto sube la luz global en la explosion (poquito).")]
+    [SerializeField] float globalFlash = 0.22f;
+    [SerializeField] int explosionRocks = 10;
+    [Tooltip("Mancha negra de quemado en el suelo.")]
+    [SerializeField] bool scorchMark = true;
+
     State state = State.Chasing;
 
     // Este enemigo mata con la explosion, no por contacto.
@@ -84,6 +94,9 @@ public class AreaEnemy : Enemy
         if (sr != null && chargingSprite != null) sr.sprite = chargingSprite;
         Sfx.Play(SfxId.FuseHiss, transform.position);
         if (juice != null) juice.Play("Charge", Vector2.zero, fuseTime, chargeIntensity);   // dura lo que la mecha
+        // Se prende en fuego: luz real que crece con la mecha (hace sombras a lo que este cerca)
+        HitFx.ChargeLight(transform, Vector2.up * 0.2f, fireColor, fireLightIntensity, explosionRadius * 1.6f, fuseTime,
+                          () => state == State.Fuse && !defeated, 0.35f);
         StartCoroutine(FuseRoutine());
     }
 
@@ -122,6 +135,9 @@ public class AreaEnemy : Enemy
         else
             Vfx.Play(VfxKind.Explosion, center, Vector2.zero, explosionRadius / 2.2f);   // explosion por defecto del VfxManager
         if (GameFeel.Instance != null) GameFeel.Instance.Explosion(explosionShake, explosionHitStop);
+        int layer = sr != null ? sr.sortingLayerID : 0;
+        int order = sr != null ? sr.sortingOrder : 0;
+        ImpactFx.Explosion(center, explosionRadius, fireColor, layer, order, globalFlash, explosionRocks, scorchMark);
 
         foreach (var col in Physics2D.OverlapCircleAll(center, explosionRadius))
             HazardUtil.TryKillPlayer(col, center, false);

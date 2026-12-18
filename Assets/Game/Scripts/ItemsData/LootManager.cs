@@ -50,7 +50,11 @@ public class LootManager : MonoBehaviour
     [SerializeField, Range(0f, 1f)] float chestJackpotChance = 0.06f;
     [SerializeField] Vector2Int chestJackpot = new Vector2Int(60, 120);
 
-    void Awake() => Instance = this;
+    void Awake()
+    {
+        Instance = this;
+        HitFxManager.Get();          // prepara desde el inicio la luz que usan las monedas
+    }
     void OnEnable() => Enemy.AnyDefeated += OnEnemyDefeated;
     void OnDisable() => Enemy.AnyDefeated -= OnEnemyDefeated;
     void OnDestroy()

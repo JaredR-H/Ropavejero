@@ -11,7 +11,7 @@ PrefabInstance:
     - target: {fileID: -2283861565882978443, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: ef34257149dca1448bf8a2bccb34c01e, type: 3}
+      objectReference: {fileID: -2197672003421536830, guid: 709975dfc65539d46ba177092a8d36ef, type: 3}
     - target: {fileID: -2283861565882978443, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_SortingOrder
       value: 1
@@ -19,10 +19,62 @@ PrefabInstance:
     - target: {fileID: -2283861565882978443, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+      objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 1388931928387282024, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1388931928387282024, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_Color.g
+      value: 0.39999998
+      objectReference: {fileID: 0}
+    - target: {fileID: 1388931928387282024, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_Color.r
+      value: 0.80942154
+      objectReference: {fileID: 0}
+    - target: {fileID: 1388931928387282024, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_PointLightInnerAngle
+      value: 360
+      objectReference: {fileID: 0}
+    - target: {fileID: 1388931928387282024, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0.11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1388931928387282024, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 1.14
+      objectReference: {fileID: 0}
+    - target: {fileID: 1388931928387282024, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_LocalBounds.m_Center.y
+      value: -0.00000011920929
+      objectReference: {fileID: 0}
+    - target: {fileID: 1388931928387282024, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.x
+      value: 0.9985302
+      objectReference: {fileID: 0}
+    - target: {fileID: 1388931928387282024, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.y
+      value: 0.99853027
+      objectReference: {fileID: 0}
+    - target: {fileID: 2509496617507871126, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: artFacesLeft
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2509496617507871126, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: destroyOnLayers.m_Bits
       value: 64
+      objectReference: {fileID: 0}
+    - target: {fileID: 2789018784781906227, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 3.51
+      objectReference: {fileID: 0}
+    - target: {fileID: 2789018784781906227, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3970373764928268905, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4886895228008864873, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_Name
@@ -30,11 +82,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5384944784573587738, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_LocalScale.x
-      value: -0.255762
+      value: -0.2
       objectReference: {fileID: 0}
     - target: {fileID: 5384944784573587738, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.28807202
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 5384944784573587738, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_LocalPosition.x
@@ -58,11 +110,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5384944784573587738, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5384944784573587738, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5384944784573587738, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -70,11 +122,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5384944784573587738, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -180
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5384944784573587738, guid: 26e229e5b26fe2d489f86b31bd94ec71, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 180
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

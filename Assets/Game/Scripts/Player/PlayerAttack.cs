@@ -63,12 +63,23 @@ public class PlayerAttack : MonoBehaviour
     [Tooltip("Inclinacion hacia atras del cuerpo con la carga maxima (grados).")]
     [SerializeField] float leanBackAngle = 16f;
     [Tooltip("Vibracion del cuerpo con la carga (unidades) que crece con la carga.")]
-    [SerializeField] float shakeAmplitude = 0.05f;
+    [SerializeField] float shakeAmplitude = 0.07f;
     [SerializeField] float shakeRotation = 3f;
     [SerializeField] float shakeFrequency = 40f;
     [Tooltip("Parpadeo en blanco al llegar al maximo: tiempo (0 a 1) en X, cuanto blanco en Y (un ciclo).")]
     [SerializeField] AnimationCurve maxBlinkCurve = DefaultBlinkCurve();
     [SerializeField] float maxBlinkPeriod = 0.3f;
+
+    [Header("Ataque cargado: efectos (VFX)")]
+    [Tooltip("Brillo progresivo del arma mientras carga.")]
+    [SerializeField] bool weaponGlow = true;
+    [Tooltip("Pulsos de aire alrededor del jugador mientras carga: segundos entre pulsos al empezar y con la carga completa.")]
+    [SerializeField] Vector2 whooshInterval = new Vector2(0.34f, 0.13f);
+    [Tooltip("Vibracion que se mantiene con la carga completa (fraccion de la vibracion maxima).")]
+    [SerializeField, Range(0f, 1f)] float maxChargeShake = 0.55f;
+
+    ChargeGlow chargeGlow;
+    float whooshTimer;
 
     PlayerController controller;
     PlayerAnimator playerAnimator;
@@ -302,6 +313,19 @@ public class PlayerAttack : MonoBehaviour
         ApplyChargeVisuals(atMax);
         if (weapon != null) weapon.SetCharge(charge);
 
+        // Brillo del arma + pulsos de aire ("whoosh whoosh")
+        if (weaponGlow && weapon != null)
+        {
+            if (chargeGlow == null) chargeGlow = ChargeGlow.For(weapon.Renderer);
+            if (chargeGlow != null) chargeGlow.Set(charge, atMax);
+        }
+        whooshTimer -= Time.deltaTime;
+        if (whooshTimer <= 0f)
+        {
+            whooshTimer = Mathf.Lerp(whooshInterval.x, whooshInterval.y, charge);
+            HitFx.ChargeWhoosh(transform.position, charge);
+        }
+
         if (!held)
         {
             if (charge >= minChargeToRelease) routine = StartCoroutine(ChargedSwingRoutine(charge));
@@ -326,11 +350,12 @@ public class PlayerAttack : MonoBehaviour
 
             Vector2 shake = Vector2.zero;
             float rotJitter = 0f;
-            if (!atMax)
             {
+                // Vibra cada vez mas fuerte; con la carga completa sigue temblando (agarrando potencia)
+                float amount = atMax ? maxChargeShake : charge;
                 float t = Time.unscaledTime * shakeFrequency;
-                shake = new Vector2(Mathf.PerlinNoise(11f, t) - 0.5f, Mathf.PerlinNoise(37f, t) - 0.5f) * 2f * shakeAmplitude * charge;
-                rotJitter = (Mathf.PerlinNoise(73f, t) - 0.5f) * 2f * shakeRotation * charge;
+                shake = new Vector2(Mathf.PerlinNoise(11f, t) - 0.5f, Mathf.PerlinNoise(37f, t) - 0.5f) * 2f * shakeAmplitude * amount;
+                rotJitter = (Mathf.PerlinNoise(73f, t) - 0.5f) * 2f * shakeRotation * amount;
             }
             bodyJuice.SetOverlay(lean + rotJitter, -0.06f * charge, shake);
         }
@@ -347,6 +372,8 @@ public class PlayerAttack : MonoBehaviour
         if (bodyJuice != null) bodyJuice.ClearOverlay();
         if (bodyFlasher != null) bodyFlasher.SetFlashAmount(0f);
         if (weapon != null) weapon.SetCharge(0f);
+        if (chargeGlow != null) chargeGlow.Set(0f, false);
+        whooshTimer = 0f;
     }
 
     void CancelCharge()
@@ -379,6 +406,7 @@ public class PlayerAttack : MonoBehaviour
 
         if (weapon != null) weapon.SwingCharged(chargedWindUp + chargedActiveTime, weaponScale);
         AnyChargedAttack?.Invoke();
+        HitFx.ChargeWhoosh(transform.position, 1.4f);          // rafaga al soltar
         StartCoroutine(SoundAfter(SfxId.ChargedSwing, chargedWindUp));
 
         yield return new WaitForSeconds(chargedWindUp);

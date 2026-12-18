@@ -4,7 +4,13 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-[DefaultExecutionOrder(1000)]
+/// Mini cinematicas con barras negras y zoom. Dos usos:
+///  - Sala COMPLETADA: golpe -> barras -> zoom a la puerta mas cercana (o la unica salida) -> se ve como se abre ->
+///    la camara se abre y se abren las demas -> las trampas desaparecen con un puff -> se sigue jugando.
+///  - Enfoque (por ejemplo, la reja de un GatedPuzzle): barras -> zoom a la reja -> se abre -> se sigue jugando.
+/// La camara nunca se sale de la sala. Si no hay una en la escena, todo pasa al instante como antes.
+/// Va en la escena Game (un objeto vacio). La camara y las barras se buscan / crean solas.
+[DefaultExecutionOrder(1000)]   // despues de GameFeel: durante la cinematica la camara la mueve este script
 public class RoomCompleteCinematic : MonoBehaviour
 {
     public static RoomCompleteCinematic Instance { get; private set; }
@@ -129,6 +135,8 @@ public class RoomCompleteCinematic : MonoBehaviour
     /// Termina el enfoque: la camara vuelve a la sala, salen las barras y (si resumeGame) el jugador recupera el control.
     public Coroutine EndFocus(bool resumeGame = true)
     {
+        followTarget = null;
+        if (moveRoutine != null) { StopCoroutine(moveRoutine); moveRoutine = null; }
         if (!running) return null;
         if (holdRoutine != null) StopCoroutine(holdRoutine);
         holdRoutine = null;
@@ -146,7 +154,37 @@ public class RoomCompleteCinematic : MonoBehaviour
     public Coroutine MoveFocus(Vector3 point, float zoom, float time)
     {
         if (!running || !driveCamera || clampRoom == null || live) return null;
-        return StartCoroutine(MoveFocusRoutine(point, zoom, time));
+        followTarget = null;
+        if (moveRoutine != null) StopCoroutine(moveRoutine);
+        moveRoutine = StartCoroutine(MoveFocusRoutine(point, zoom, time));
+        return moveRoutine;
+    }
+
+    // ---------- Seguir algo con el enfoque puesto (por ejemplo, al jefe mientras cae y camina) ----------
+    System.Func<Vector3> followTarget;
+    float followZoom = 1f, followSharpness = 5f;
+    Coroutine moveRoutine;
+
+    /// Con el enfoque puesto, la camara sigue suavemente a 'target' con este zoom hasta MoveFocus, StopFollow o EndFocus.
+    public void FollowFocus(System.Func<Vector3> target, float zoom, float sharpness = 5f)
+    {
+        if (moveRoutine != null) { StopCoroutine(moveRoutine); moveRoutine = null; }
+        followTarget = target;
+        followZoom = zoom;
+        followSharpness = sharpness;
+    }
+
+    public void StopFollow() => followTarget = null;
+
+    void UpdateFollow()
+    {
+        float k = 1f - Mathf.Exp(-followSharpness * Time.unscaledDeltaTime);
+        float targetSize = baseSize * followZoom;
+        Vector3 roomPos = RoomCamPos(clampRoom);
+        Vector3 p = followTarget();
+        Vector3 wanted = Vector3.Lerp(roomPos, new Vector3(p.x, p.y, roomPos.z), focusAmount);
+        camPos = Vector3.Lerp(camPos, CameraBounds.Clamp(wanted, targetSize, cam.aspect, clampRoom), k);
+        camSize = Mathf.Lerp(camSize, targetSize, k);
     }
 
     IEnumerator MoveFocusRoutine(Vector3 point, float zoom, float time)
@@ -405,6 +443,7 @@ public class RoomCompleteCinematic : MonoBehaviour
 
     void Finish(GameManager gm)
     {
+        followTarget = null;
         driveCamera = false;
         clampRoom = null;
         if (cam != null) cam.orthographicSize = baseSize;
@@ -493,6 +532,7 @@ public class RoomCompleteCinematic : MonoBehaviour
         if (!driveCamera) return;
         if (live) UpdateLive();
         if (!driveCamera) return;
+        if (followTarget != null && running && clampRoom != null && !live) UpdateFollow();
 
         // GameFeel ya puso la camara en su base + shake: se conserva el shake encima de nuestra posicion
         Vector3 shakeOffset = Vector3.zero;

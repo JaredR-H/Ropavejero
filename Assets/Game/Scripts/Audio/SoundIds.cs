@@ -80,6 +80,9 @@ public enum SfxId
     BossExplosion = 112,
     BossStep = 113,
     Telegraph = 114,
+    BossCeilingHit = 115,       // golpe en el techo (intro: pum... pum... PUM)
+    BossCeilingBreak = 116,     // derrumbe del techo
+    BossLand = 117,             // el jefe cae al suelo
 
     // Partida
     TimerTick = 120,

@@ -116,6 +116,39 @@ public class MeleeEnemy : Enemy
         return d.sqrMagnitude > 0.0001f ? d.normalized : aimDir;
     }
 
+    [Header("Aviso del golpe (VFX)")]
+    [SerializeField] Color warnColor = new Color(1f, 0.2f, 0.15f);
+    [SerializeField] float warnSize = 0.7f;
+    [Tooltip("El arma brilla en rojo mientras carga (sin luz real, para no saturar).")]
+    [SerializeField] bool swordGlow = true;
+    ChargeGlow glow;
+
+    System.Collections.IEnumerator SwordGlowRoutine(float duration)
+    {
+        if (sword == null || sword.Renderer == null) yield break;
+        if (glow == null)
+        {
+            glow = ChargeGlow.For(sword.Renderer);
+            glow.SetColors(new Color(1f, 0.35f, 0.25f), new Color(1f, 0.12f, 0.08f));
+        }
+        float t = 0f;
+        while (state == State.Charging && !defeated)
+        {
+            if (GameIsPlaying) t += Time.deltaTime;
+            float k = Mathf.Clamp01(t / Mathf.Max(0.05f, duration));
+            glow.Set(k, k > 0.75f);
+            yield return null;
+        }
+        glow.Set(0f, false);
+    }
+
+    Vector2 HeadPosition()
+    {
+        if (sr == null) return rb.position + Vector2.up * 0.6f;
+        Bounds b = sr.bounds;
+        return new Vector2(b.center.x, Mathf.Lerp(b.center.y, b.max.y, 0.55f));
+    }
+
     void BeginCharge()
     {
         state = State.Charging;
@@ -125,6 +158,9 @@ public class MeleeEnemy : Enemy
 
         if (juice != null) juice.Play("LeanBack", aimDir, chargeTime, chargeIntensity);
         if (sword != null) sword.Charge(chargeTime);
+
+        HitFx.Warn(HeadPosition(), warnColor, warnSize);                  // destello rojo: se viene el golpe
+        if (swordGlow) StartCoroutine(SwordGlowRoutine(chargeTime));
     }
 
     void BeginStrike()

@@ -154,6 +154,9 @@ public class WeaponVisual : MonoBehaviour
     /// Cuanto esta cargado el ataque (0 a 1): echa la espada hacia atras.
     public void SetCharge(float amount) => chargeAmount = Mathf.Clamp01(amount);
 
+    /// SpriteRenderer del arma (para efectos como el brillo de carga).
+    public SpriteRenderer Renderer => weaponRenderer;
+
     /// Golpe pesado: se echa atras durante 'windUp', golpea durante 'activeTime' (con estela), se pasa de largo,
     /// se asienta y vuelve. Usa los mismos tiempos que el hitbox del PlayerAttack. Alterna el sentido en cada golpe.
     public void Swing(float windUp, float activeTime)

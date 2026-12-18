@@ -3,6 +3,7 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Rendering.Universal;
 
 /// Boton de un puzzle. Se activa golpeandolo con la espada, pisandolo, o las dos cosas.
 /// Los puzzles (SingleButtonPuzzle, OrderedButtonsPuzzle, SequencePuzzle, TimedButtonsPuzzle, GatedPuzzle) lo controlan:
@@ -45,6 +46,22 @@ public class PuzzleButton : MonoBehaviour, IHittable
     [Tooltip("Opcional: texto sobre el boton (por ejemplo, el numero de orden).")]
     [SerializeField] TMP_Text label;
 
+    [Header("Luz (glow)")]
+    [Tooltip("Light 2D del boton (hijo 'Luz boton'). La agrega Ropavejero > Iluminacion > 4.")]
+    [SerializeField] Light2D glowLight;
+    [Tooltip("Color de la luz (normalmente el color del boton).")]
+    [SerializeField] Color glowColor = new Color(1f, 0.9f, 0.6f);
+    [Tooltip("Intensidad en reposo (casi apagado).")]
+    [SerializeField] float glowIdle = 0.12f;
+    [Tooltip("Intensidad cuando el puzzle lo ilumina (mostrando la secuencia). Late fuerte.")]
+    [SerializeField] float glowLit = 3f;
+    [Tooltip("Intensidad cuando esta presionado (se queda encendido para saber cual ya se presiono).")]
+    [SerializeField] float glowPressed = 1.7f;
+    [SerializeField] float glowWrong = 2.6f;
+    [SerializeField] Color glowWrongColor = new Color(1f, 0.2f, 0.15f);
+    [Tooltip("Velocidad con la que la luz cambia de estado.")]
+    [SerializeField] float glowSpeed = 14f;
+
     [Header("Eventos")]
     [SerializeField] UnityEvent onPressed;
 
@@ -62,9 +79,16 @@ public class PuzzleButton : MonoBehaviour, IHittable
     public bool IsPressed => pressed;
     public bool Interactable => interactable;
 
+    float glowTarget;
+    Color glowTargetColor;
+    float glowCurrent;
+    float glowPop;
+
     void Awake()
     {
         if (sr == null) sr = GetComponentInChildren<SpriteRenderer>();
+        if (glowLight == null) glowLight = GetComponentInChildren<Light2D>(true);
+        glowTargetColor = glowColor;
 
         juice = GetComponent<JuiceAnimator>();
         if (juice == null) juice = gameObject.AddComponent<JuiceAnimator>();
@@ -100,6 +124,7 @@ public class PuzzleButton : MonoBehaviour, IHittable
     {
         pressed = true;
         nextPressTime = Time.time + pressCooldown;
+        glowPop = 1f;                                   // fogonazo de luz al presionarlo
         Apply();
         if (juice != null) juice.Play("Pop");
         // Golpe en CADA pulsacion: shake con empujon hacia el boton + hitstop corto
@@ -154,6 +179,7 @@ public class PuzzleButton : MonoBehaviour, IHittable
     public void Light(bool on)
     {
         lit = on;
+        if (on) glowPop = 1f;
         Apply();
         if (on && juice != null) juice.Play("Pop");
     }
@@ -199,6 +225,21 @@ public class PuzzleButton : MonoBehaviour, IHittable
         Apply();
     }
 
+    void Update()
+    {
+        if (glowLight == null) return;
+        float dt = Time.unscaledDeltaTime;
+        glowPop = Mathf.MoveTowards(glowPop, 0f, dt * 2.5f);
+        float target = glowTarget;
+        if (lit) target *= 0.85f + 0.15f * Mathf.Sin(Time.unscaledTime * 9f);      // late mientras muestra la secuencia
+        target += glowPop * glowLit * 0.6f;
+        glowCurrent = Mathf.Lerp(glowCurrent, target, 1f - Mathf.Exp(-glowSpeed * dt));
+        glowLight.intensity = glowCurrent;
+        glowLight.color = Color.Lerp(glowLight.color, glowTargetColor, 1f - Mathf.Exp(-glowSpeed * dt));
+        bool on = glowCurrent > 0.01f;
+        if (glowLight.enabled != on) glowLight.enabled = on;
+    }
+
     void Apply()
     {
         if (sr == null) return;
@@ -208,6 +249,13 @@ public class PuzzleButton : MonoBehaviour, IHittable
             Sprite s = pressed && pressedSprite != null ? pressedSprite : idleSprite;
             if (s != null) sr.sprite = s;
         }
+
+        // Luz: estado -> intensidad y color objetivo (Update la lleva suave)
+        if (wrong) { glowTarget = glowWrong; glowTargetColor = glowWrongColor; }
+        else if (lit) { glowTarget = glowLit; glowTargetColor = glowColor; }
+        else if (pressed) { glowTarget = glowPressed; glowTargetColor = glowColor; }
+        else if (!interactable) { glowTarget = 0f; glowTargetColor = glowColor; }
+        else { glowTarget = glowIdle; glowTargetColor = glowColor; }
 
         Color c;
         if (wrong) c = wrongColor;

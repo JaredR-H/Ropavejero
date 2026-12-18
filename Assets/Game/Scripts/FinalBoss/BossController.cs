@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.Serialization;
 
 public class BossController : Enemy, IRoomObjective
@@ -428,6 +429,41 @@ public class BossController : Enemy, IRoomObjective
     float eyeChin = -1f;
     readonly Dictionary<Sprite, Vector2?> eyeCache = new Dictionary<Sprite, Vector2?>();
     readonly List<Enemy> minions = new List<Enemy>();
+    [Header("VFX con brillo (rayos rojos, luz global)")]
+    [SerializeField] Color boltColor = new Color(1f, 0.18f, 0.12f);
+    [Tooltip("Subida de la luz global al gritar.")]
+    [SerializeField] float roarGlobalFlash = 0.3f;
+    [Tooltip("Subida de la luz global al explotar (derrota).")]
+    [SerializeField] float defeatGlobalFlash = 0.5f;
+    [SerializeField] int defeatRocks = 18;
+    [Tooltip("Temblor extra de camara en la explosion final.")]
+    [SerializeField] float defeatExtraShake = 0.8f;
+
+    void ChargeBolts(Vector2 target, float duration)
+    {
+        HitFx.Crackle(() => FocusPoint, 1.6f, boltColor, duration, 18f, () => !defeated);
+        HitFx.Crackle(() => target, Mathf.Max(0.8f, slamRadius * 0.8f), boltColor, duration, 7f, () => !defeated);
+        HitFx.ChargeLight(transform, Vector2.up * 1f, boltColor, 2.4f, 4.5f, duration, () => !defeated, 0.45f);
+    }
+
+    // Impacto del golpe: rayo que cae sobre el area roja + rayos que se extienden por el suelo
+    void SlamBolts(Vector2 center, float radius)
+    {
+        HitFx.Strike(center, boltColor, 1.5f, true);
+        HitFx.BoltBurst(center, radius, boltColor, 7, 0.3f, 0.07f);
+        LightingDirector.Pulse(1f, 0.2f, 0.3f);
+    }
+
+    // Golpes en ondas: un rayo por cada area roja, uno tras otro (pum pum pum)
+    IEnumerator StrikeSpots(List<Vector2> spots)
+    {
+        for (int i = 0; i < spots.Count && !defeated; i++)
+        {
+            HitFx.Strike(spots[i], boltColor, 1f, i % 3 == 0);
+            yield return WaitReal(0.035f);
+        }
+    }
+
     readonly List<TelegraphHandle> telegraphs = new List<TelegraphHandle>();
 
     public bool IsDone => defeated;
@@ -438,7 +474,11 @@ public class BossController : Enemy, IRoomObjective
     // ---------- Ciclo de vida ----------
     protected override void Awake()
     {
+        shortStartStatic = shortIntroMusicStart;
         base.Awake();
+        homePos = transform.position;
+        visualOffsetX = sr != null ? sr.bounds.center.x - transform.position.x : 0f;
+        PrepareIntroHidden();
         room = GetComponentInParent<Room>();
         if (sr != null)
         {
@@ -477,7 +517,11 @@ public class BossController : Enemy, IRoomObjective
         // Entrada: enfoque al jefe, rugido y despues la pelea (el cerebro espera mientras dura la cinematica)
         var cinematic = RoomCompleteCinematic.Instance;
         introDone = false;
-        if (playIntro && cinematic != null && cinematic.BeginFocus(FocusPoint, introZoom, 0f, 0f))
+        bool full = cinematicIntro && !(fullIntroOnlyFirstTime && fullIntroSeen);
+        if (playIntro && cinematicIntro && cinematic != null && room != null &&
+            cinematic.BeginFocus(full ? room.CameraPosition : FocusPoint, full ? 1f : introZoom, 0f, 0f))
+            StartCoroutine(CinematicIntro(cinematic, full));
+        else if (playIntro && cinematic != null && cinematic.BeginFocus(FocusPoint, introZoom, 0f, 0f))
             StartCoroutine(IntroRoutine(cinematic));
         else
             StartCoroutine(ShowBarThenFight());
@@ -501,6 +545,421 @@ public class BossController : Enemy, IRoomObjective
         ShowBar();
         yield return WaitReal(barFadeIn);
         introDone = true;
+    }
+
+    // ======================= Intro cinematica sincronizada con la musica =======================
+    [Header("Intro cinematica (sincronizada con la musica del jefe)")]
+    [Tooltip("Cae del techo: golpes, derrumbe, caida en silueta, pasos, grito. Los tiempos son segundos de la cancion.")]
+    [SerializeField] bool cinematicIntro = true;
+    [Tooltip("La intro larga solo la primera vez de la partida; al reintentar: grito corto y la musica arranca cerca del final.")]
+    [SerializeField] bool fullIntroOnlyFirstTime = true;
+    [Tooltip("Segundo de la cancion desde el que suena al reintentar (intro corta).")]
+    [SerializeField] float shortIntroMusicStart = 20.6f;
+    [Tooltip("Sprite cayendo (vacio = el actual).")]
+    [SerializeField] Sprite fallSprite;
+    [Tooltip("Sprite al tocar el suelo.")]
+    [SerializeField] Sprite landSprite;
+    [Tooltip("Sprites de los pasos de la intro (se alternan). Vacio = los pasos normales.")]
+    [SerializeField] Sprite[] introStepSprites;
+    [Tooltip("Golpes en el techo (pum... pum... PUM). El ultimo rompe el techo.")]
+    [SerializeField] float[] ceilingHits = { 4f, 8f, 13.4f };
+    [SerializeField] float collapseDuration = 3.2f;
+    [SerializeField] int collapseRocks = 50;
+    [SerializeField] float collapseShake = 0.22f;
+    [SerializeField] float fallStart = 16.9f;
+    [SerializeField] float fallTime = 0.5f;
+    [Tooltip("Desde que altura cae (unidades sobre el suelo).")]
+    [SerializeField] float fallHeight = 9f;
+    [Tooltip("Donde cae respecto a su posicion final (cae a la derecha y camina hasta el centro).")]
+    [SerializeField] Vector2 landOffset = new Vector2(2.4f, 0f);
+    [Tooltip("Stretch al caer (+) y squash al tocar el suelo (-).")]
+    [SerializeField] float fallStretch = 0.3f;
+    [SerializeField] float landSquash = -0.5f;
+    [SerializeField] float landShake = 0.65f;
+    [Tooltip("Pasos en los 'tic' de la cancion (cada 0.74 s desde 18.51).")]
+    [SerializeField] float firstStep = 18.51f;
+    [SerializeField] float stepInterval = 0.74f;
+    [SerializeField] int stepCount = 4;
+    [Tooltip("Silueta negra -> color, entre estos segundos.")]
+    [SerializeField] Vector2 revealWindow = new Vector2(18.3f, 21.2f);
+    [Tooltip("Zoom al jefe (ya en el centro, listo para gritar).")]
+    [SerializeField] float focusTime = 21.25f;
+    [SerializeField] float introRoarAt = 21.85f;
+    [Tooltip("Explosion de instrumentos = empieza la pelea (flash blanco de la luz global).")]
+    [SerializeField] float battleStart = 23.23f;
+    [SerializeField] float battleFlash = 1.4f;
+    [SerializeField] float battleFlashRise = 0.3f;
+    [SerializeField] float battleFlashFade = 1.4f;
+
+    [Header("Foco del techo (se queda toda la pelea)")]
+    [Tooltip("Luz del techo (cono hacia abajo). Vacio = se crea sola.")]
+    [SerializeField] Light2D ceilingSpot;
+    [Tooltip("Circulo de luz en el suelo. Vacio = se crea solo.")]
+    [SerializeField] Light2D floorPool;
+    [SerializeField] Color spotColor = new Color(1f, 0.93f, 0.8f);
+    [SerializeField] float spotIntensity = 1.6f;
+    [SerializeField] float poolIntensity = 1.1f;
+    [SerializeField] float poolRadius = 3.4f;
+    [SerializeField] float spotAngle = 70f;
+    [Tooltip("Donde queda el foco respecto a la posicion del jefe en la escena (por defecto: donde cae, un poco a la derecha). " +
+             "Solo para el foco que se crea solo; si asignas tus propias luces, se quedan donde las pongas.")]
+    [SerializeField] Vector2 spotOffset = new Vector2(2.4f, 0f);
+    [Tooltip("Al terminar de caminar, el foco se corre hasta el jefe.")]
+    [SerializeField] bool spotFollowsBoss = false;
+
+    [Header("Intro: camara, rocas y humo")]
+    [Tooltip("Zoom al jugador en el primer golpe del techo.")]
+    [SerializeField] float playerZoom = 0.72f;
+    [Tooltip("Zoom a donde va a caer el jefe (segundo golpe).")]
+    [SerializeField] float waitZoom = 0.78f;
+    [SerializeField] float collapseZoom = 0.85f;
+    [Tooltip("Zoom siguiendo al jefe mientras cae y camina.")]
+    [SerializeField] float followZoom = 0.68f;
+    [Tooltip("Tamano del jefe al caer (crece hasta 1 mientras camina: viene desde atras del humo).")]
+    [SerializeField] float introStartScale = 0.72f;
+    [Tooltip("Rocas en el primer y en el ultimo golpe del techo (van subiendo).")]
+    [SerializeField] Vector2Int hitRocks = new Vector2Int(8, 26);
+    [SerializeField] float smokeEvery = 0.05f;
+    [SerializeField] Vector2 smokeArea = new Vector2(2.2f, 1.4f);
+    [SerializeField] Vector2 smokeSize = new Vector2(2.4f, 4.2f);
+    [SerializeField] Vector2 smokeLife = new Vector2(3.5f, 5.5f);
+    [SerializeField, Range(0f, 1f)] float smokeAlpha = 0.55f;
+    [Tooltip("Segundos que sigue saliendo humo despues de la caida.")]
+    [SerializeField] float smokeAfterFall = 1.2f;
+
+    Vector2 homePos;
+    float visualOffsetX;
+    bool spotsAuto;
+
+    static bool fullIntroSeen;
+    static float shortStartStatic = 20.6f;
+    float introClockStart;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void ResetIntroFlag()
+    {
+        fullIntroSeen = false;
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded -= OnAnySceneLoaded;
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded += OnAnySceneLoaded;
+    }
+
+    static void OnAnySceneLoaded(UnityEngine.SceneManagement.Scene s, UnityEngine.SceneManagement.LoadSceneMode m) => fullIntroSeen = false;
+
+    /// Segundo de la cancion del jefe en el que debe arrancar al entrar a su sala (0 = desde el inicio).
+    public static float MusicStartOffset => fullIntroSeen ? shortStartStatic : 0f;
+
+    // Reloj = posicion de la cancion (si suena la del jefe); si no, tiempo real desde que empezo la intro
+    float IntroClock(float offset)
+    {
+        var am = AudioManager.Instance;
+        if (am != null && am.CurrentMusic == MusicId.Boss && am.IsMusicPlaying) return am.MusicTime;
+        return offset + Time.unscaledTime - introClockStart;
+    }
+
+    IEnumerator WaitClock(float t, float offset)
+    {
+        while (IntroClock(offset) < t) yield return null;
+    }
+
+    void SetBossPosition(Vector2 p)
+    {
+        rb.position = p;
+        transform.position = new Vector3(p.x, p.y, transform.position.z);
+    }
+
+    IEnumerator CinematicIntro(RoomCompleteCinematic cinematic, bool full)
+    {
+        introClockStart = Time.unscaledTime;
+        float offset = full ? 0f : shortIntroMusicStart;
+        Vector2 home = homePos;
+        Vector2 land = home + landOffset;
+        if (sr != null) sr.color = full ? Color.black : Color.white;
+
+        if (full)
+        {
+            fullIntroSeen = true;
+            SetBossPosition(land + Vector2.up * fallHeight);           // escondido arriba, fuera de la vista
+            EnsureSpotLights(home, false);
+
+            // pum... pum... PUM! (cada vez mas piedras) y la camara: jugador -> donde va a caer
+            for (int i = 0; i < ceilingHits.Length; i++)
+            {
+                yield return WaitClock(ceilingHits[i], offset);
+                bool last = i == ceilingHits.Length - 1;
+                float k = ceilingHits.Length > 1 ? i / (float)(ceilingHits.Length - 1) : 1f;
+                Sfx.Play(last ? SfxId.BossCeilingBreak : SfxId.BossCeilingHit, home + Vector2.up * 3f, Mathf.Lerp(0.55f, 1f, k));
+                if (GameFeel.Instance != null) GameFeel.Instance.AddShake(Mathf.Lerp(0.18f, 0.5f, k), Vector2.down);
+                int rocks = Mathf.RoundToInt(Mathf.Lerp(hitRocks.x, hitRocks.y, k));
+                for (int r = 0; r < rocks; r++)
+                    SpawnRock(ClampToRoom(land + Random.insideUnitCircle * Mathf.Lerp(2.5f, 4.5f, Random.value), 0.8f),
+                              Random.insideUnitCircle * 0.3f, Random.Range(6f, 10f), 0f, sr.sortingOrder + 3,
+                              Random.Range(0f, 0.45f), Random.value < 0.2f ? Random.Range(0.9f, 1.4f) : Random.Range(0.35f, 0.8f));
+
+                if (i == 0) cinematic.MoveFocus(PlayerCenter, playerZoom, 0.8f);                  // primero: al jugador
+                else if (!last) cinematic.MoveFocus(land + Vector2.up * 1.2f, waitZoom, 1.2f);    // luego: donde saldra
+                else
+                {
+                    cinematic.MoveFocus(land + Vector2.up * 1f, collapseZoom, 0.5f);
+                    StartCoroutine(CeilingCollapse(home, land, offset));
+                }
+            }
+
+            // Cae en silueta negra (mas pequeno: viene desde atras del humo) y la camara lo sigue
+            yield return WaitClock(fallStart, offset);
+            if (juice != null) juice.SnapScale(introStartScale);
+            SetPose(fallSprite != null ? fallSprite : IdleSprite);
+            FaceDirection(Vector2.left);
+            poseTarget = fallStretch;
+            cinematic.FollowFocus(() => FocusPoint, followZoom, 6f);
+            float t = 0f;
+            Vector2 top = land + Vector2.up * fallHeight;
+            while (t < fallTime)
+            {
+                t += Time.unscaledDeltaTime;
+                float e = Mathf.Clamp01(t / fallTime);
+                SetBossPosition(Vector2.LerpUnclamped(top, land, e * e));     // acelera al caer
+                yield return null;
+            }
+            SetBossPosition(land);
+            SetPose(landSprite != null ? landSprite : IdleSprite);
+            poseTarget = 0f;
+            Punch(landSquash);
+            Sfx.Play(SfxId.BossLand, land);
+            if (GameFeel.Instance != null) GameFeel.Instance.AddShake(landShake, Vector2.down);
+            Vfx.Play(VfxKind.Dust, land + Vector2.right * footSpread, Vector2.up, 2f);
+            Vfx.Play(VfxKind.Dust, land - Vector2.right * footSpread, Vector2.up, 2f);
+            SpawnCrater(land);
+            SpawnRocks(land, 10, 2f, 5f);
+            StartCoroutine(Shockwave(land, slamShockwaveRadius, 0.4f));
+            LightingDirector.Pulse(0.8f, 0.1f, 0.4f);
+
+            // Pasos pesados con eco hasta el centro: crece y se revela el color
+            StartCoroutine(RevealColor(offset));
+            float walkStart = firstStep - stepInterval * 0.55f;
+            float walkEnd = firstStep + (stepCount - 1) * stepInterval;
+            for (int i = 0; i < stepCount; i++)
+            {
+                float stepAt = firstStep + i * stepInterval;
+                yield return WaitClock(stepAt - stepInterval * 0.55f, offset);       // levanta el pie
+                SetPose(introStepSprites != null && introStepSprites.Length > 0 ? introStepSprites[i % introStepSprites.Length] : stepSprite);
+                poseTarget = 0.1f;
+                Vector2 from = Vector2.Lerp(land, home, i / (float)stepCount);
+                Vector2 to = Vector2.Lerp(land, home, (i + 1) / (float)stepCount);
+                while (IntroClock(offset) < stepAt)
+                {
+                    float c = IntroClock(offset);
+                    float k = Mathf.InverseLerp(stepAt - stepInterval * 0.55f, stepAt, c);
+                    SetBossPosition(Vector2.Lerp(from, to, Mathf.SmoothStep(0f, 1f, k)));
+                    if (juice != null) juice.SnapScale(Mathf.Lerp(introStartScale, 1f, Mathf.InverseLerp(walkStart, walkEnd, c)));
+                    yield return null;
+                }
+                SetBossPosition(to);
+                SetPose(stepDoneSprite != null ? stepDoneSprite : IdleSprite);      // pisa
+                poseTarget = 0f;
+                Punch(-0.18f);
+                Vfx.Play(VfxKind.Dust, to + Vector2.right * footSpread, Vector2.up, stepDust * 1.3f);
+                Vfx.Play(VfxKind.Dust, to - Vector2.right * footSpread, Vector2.up, stepDust * 1.3f);
+                if (GameFeel.Instance != null) GameFeel.Instance.AddShake(Mathf.Max(0.12f, stepShake * 2f), Vector2.down);
+                StartCoroutine(EchoStep(to));
+            }
+            SetBossPosition(home);
+            if (juice != null) juice.SnapScale(1f);
+            SetPose(null);
+            StartCoroutine(AlignSpotToBoss(0.5f));
+        }
+        else
+        {
+            SetBossPosition(home);
+            if (juice != null) juice.SnapScale(1f);
+            EnsureSpotLights(home, true);
+            StartCoroutine(AlignSpotToBoss(0.01f));
+        }
+
+        // Ya en el centro: zoom de cerca y grito
+        if (full)
+        {
+            yield return WaitClock(focusTime, offset);
+            cinematic.FollowFocus(() => FocusPoint, introZoom, 4f);
+        }
+        yield return WaitClock(introRoarAt, offset);
+        if (sr != null) sr.color = Color.white;
+        FaceDirection(AimDir());
+        StartRoar(false, introRoarShake);
+
+        // Explosion de instrumentos: flash blanco progresivo de la luz global y empieza la pelea
+        yield return WaitClock(battleStart - battleFlashRise, offset);
+        LightingDirector.FlashGlobal(battleFlash, battleFlashFade, Color.white, battleFlashRise);
+        yield return WaitClock(battleStart, offset);
+        LightingDirector.Pulse(1.8f, 0.4f, 0.8f);
+        if (GameFeel.Instance != null) GameFeel.Instance.AddShake(0.5f);
+        EndRoar();
+        yield return cinematic.EndFocus(true);
+        yield return ShowBarThenFight();
+    }
+
+    // Esconde al jefe antes de la intro larga (para que no se vea en su sitio antes de caer)
+    void PrepareIntroHidden()
+    {
+        if (!playIntro || !cinematicIntro || (fullIntroOnlyFirstTime && fullIntroSeen) || rb == null) return;
+        SetBossPosition(homePos + landOffset + Vector2.up * fallHeight);
+        if (sr != null) sr.color = Color.black;
+    }
+
+    // El foco del techo se centra en el dibujo del jefe (su pivote no esta en el centro del sprite)
+    IEnumerator AlignSpotToBoss(float time)
+    {
+        if (sr == null || !spotFollowsBoss || !spotsAuto) yield break;
+        Vector3 spotFrom = ceilingSpot != null ? ceilingSpot.transform.position : Vector3.zero;
+        Vector3 poolFrom = floorPool != null ? floorPool.transform.position : Vector3.zero;
+        float t = 0f;
+        while (t < time)
+        {
+            t += Time.unscaledDeltaTime;
+            float k = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(t / time));
+            float x = sr.bounds.center.x;
+            if (ceilingSpot != null) ceilingSpot.transform.position = new Vector3(Mathf.Lerp(spotFrom.x, x, k), spotFrom.y, spotFrom.z);
+            if (floorPool != null) floorPool.transform.position = new Vector3(Mathf.Lerp(poolFrom.x, x, k), poolFrom.y, poolFrom.z);
+            yield return null;
+        }
+        float fx = sr.bounds.center.x;
+        if (ceilingSpot != null) ceilingSpot.transform.position = new Vector3(fx, spotFrom.y, spotFrom.z);
+        if (floorPool != null) floorPool.transform.position = new Vector3(fx, poolFrom.y, poolFrom.z);
+    }
+
+    IEnumerator RevealColor(float offset)
+    {
+        while (IntroClock(offset) < revealWindow.y && !defeated)
+        {
+            float k = Mathf.InverseLerp(revealWindow.x, revealWindow.y, IntroClock(offset));
+            if (sr != null) sr.color = Color.Lerp(Color.black, Color.white, k * k);
+            yield return null;
+        }
+        if (sr != null) sr.color = Color.white;
+    }
+
+    IEnumerator EchoStep(Vector2 p)
+    {
+        Sfx.Play(SfxId.BossStep, p, 1f, 0.9f);
+        yield return WaitReal(0.17f);
+        Sfx.Play(SfxId.BossStep, p, 0.42f, 0.86f);
+        yield return WaitReal(0.19f);
+        Sfx.Play(SfxId.BossStep, p, 0.18f, 0.82f);
+    }
+
+    // Derrumbe: el foco se enciende, humo DENSO donde va a caer y lluvia de rocas de varios tamanos con temblor
+    IEnumerator CeilingCollapse(Vector2 home, Vector2 land, float offset)
+    {
+        EnsureSpotLights(home, false);
+        StartCoroutine(SpotOn(0.6f));
+        LightingDirector.Pulse(0.9f, 0.15f, 0.6f);
+        float t = 0f, nextRock = 0f, nextSmoke = 0f, nextShake = 0f;
+        int rocks = 0;
+        Sprite puff = cloudSprite != null ? cloudSprite : BossFxSprites.Puff;
+        float pw = Mathf.Max(0.01f, puff.bounds.size.x);
+        Vector2 smokeCenter = land + Vector2.up * 1.1f;
+        float smokeUntil = fallStart + smokeAfterFall;                  // el humo sigue un poco despues de la caida
+        while (t < collapseDuration || IntroClock(offset) < smokeUntil)
+        {
+            float dt = Time.unscaledDeltaTime;
+            t += dt;
+            bool collapsing = t < collapseDuration;
+            if (collapsing)
+            {
+                float k = t / collapseDuration;
+                nextRock -= dt;
+                if (nextRock <= 0f && rocks < collapseRocks)
+                {
+                    nextRock = collapseDuration / Mathf.Max(1, collapseRocks) * Random.Range(0.4f, 1.6f);
+                    rocks++;
+                    Vector2 g = ClampToRoom(land + Random.insideUnitCircle * Mathf.Lerp(1.2f, 3.8f, Random.value), 0.8f);
+                    SpawnRock(g, Random.insideUnitCircle * 0.4f, Random.Range(6f, 10f), 0f, sr.sortingOrder + 3, 0f,
+                              Random.value < 0.25f ? Random.Range(1.2f, 1.9f) : Random.Range(0.4f, 1f));
+                }
+                nextShake -= dt;
+                if (nextShake <= 0f && GameFeel.Instance != null)
+                {
+                    nextShake = 0.14f;
+                    GameFeel.Instance.AddShake(collapseShake * (1f - k * 0.6f), Vector2.down);
+                }
+            }
+
+            // Humo denso: muchas nubes grandes y semitransparentes encima del jefe (se ve su silueta a traves)
+            nextSmoke -= dt;
+            if (nextSmoke <= 0f)
+            {
+                nextSmoke = collapsing ? smokeEvery : smokeEvery * 2.2f;
+                for (int n = 0; n < 2; n++)
+                {
+                    Vector2 p = smokeCenter + new Vector2(Random.Range(-smokeArea.x, smokeArea.x), Random.Range(-smokeArea.y, smokeArea.y));
+                    float size = Random.Range(smokeSize.x, smokeSize.y);
+                    FxBit.Spawn(puff, p, sr.sortingLayerID, sr.sortingOrder + 8, litMaterial)
+                         .Move(new Vector2(Random.Range(-0.35f, 0.35f), Random.Range(-0.25f, 0.2f)), 0.5f)
+                         .Scale(size * 0.7f / pw, size / pw).Tint(new Color(0.62f, 0.58f, 0.6f, smokeAlpha))
+                         .Spin(Random.Range(-12f, 12f)).Fade(0.45f).Life(Random.Range(smokeLife.x, smokeLife.y));
+                }
+            }
+            yield return null;
+        }
+    }
+
+    // Foco del techo: un cono de luz hacia abajo + un circulo en el suelo. Se quedan toda la pelea.
+    void EnsureSpotLights(Vector2 home, bool on)
+    {
+        Transform parent = transform.parent;
+        home += spotOffset;
+        home.x += visualOffsetX;                                          // centrado en el dibujo del jefe
+        Vector2 top = room != null ? new Vector2(home.x, room.CameraPosition.y + room.ViewSize.y * 0.5f - 0.2f) : home + Vector2.up * 4.5f;
+        if (ceilingSpot == null)
+        {
+            spotsAuto = true;
+            ceilingSpot = HitFxManager.NewLight(parent, spotColor, Vector2.Distance(top, home) * 1.6f, 0f);
+            if (ceilingSpot != null)
+            {
+                ceilingSpot.name = "Foco del techo";
+                ceilingSpot.transform.position = top;
+                ceilingSpot.transform.rotation = Quaternion.Euler(0f, 0f, 180f);      // apunta hacia abajo
+                ceilingSpot.pointLightOuterAngle = spotAngle;
+                ceilingSpot.pointLightInnerAngle = spotAngle * 0.5f;
+            }
+        }
+        if (floorPool == null)
+        {
+            floorPool = HitFxManager.NewLight(parent, spotColor, poolRadius, 0f);
+            if (floorPool != null)
+            {
+                floorPool.name = "Foco del techo (suelo)";
+                floorPool.transform.position = home;
+                floorPool.gameObject.AddComponent<ShadowLightSource>();     // sombras que salen desde el centro
+            }
+        }
+        if (on)
+        {
+            if (ceilingSpot != null) { ceilingSpot.enabled = true; ceilingSpot.intensity = spotIntensity; }
+            if (floorPool != null) { floorPool.enabled = true; floorPool.intensity = poolIntensity; }
+        }
+        else
+        {
+            if (ceilingSpot != null && ceilingSpot.intensity <= 0f) ceilingSpot.enabled = false;
+            if (floorPool != null && floorPool.intensity <= 0f) floorPool.enabled = false;
+        }
+    }
+
+    IEnumerator SpotOn(float time)
+    {
+        if (ceilingSpot != null) ceilingSpot.enabled = true;
+        if (floorPool != null) floorPool.enabled = true;
+        float t = 0f;
+        while (t < time)
+        {
+            t += Time.unscaledDeltaTime;
+            float k = Mathf.Clamp01(t / time);
+            float flick = Random.value < 0.25f ? Random.Range(0.3f, 1f) : 1f;      // parpadea al encenderse
+            if (ceilingSpot != null) ceilingSpot.intensity = spotIntensity * k * flick;
+            if (floorPool != null) floorPool.intensity = poolIntensity * k * flick;
+            yield return null;
+        }
+        if (ceilingSpot != null) ceilingSpot.intensity = spotIntensity;
+        if (floorPool != null) floorPool.intensity = poolIntensity;
     }
 
     IEnumerator IntroRoutine(RoomCompleteCinematic cinematic)
@@ -542,6 +1001,9 @@ public class BossController : Enemy, IRoomObjective
         if (sack != null) sack.HideNow();
         RestoreSprite();
         if (BossHealthBar.Instance != null) BossHealthBar.Instance.Hide();
+        if (sr != null) sr.color = Color.white;
+        if (juice != null) juice.SnapScale(1f);
+        PrepareIntroHidden();
     }
 
     // ---------- Movimiento ----------
@@ -740,6 +1202,7 @@ public class BossController : Enemy, IRoomObjective
             EyeChin();
             Track(Telegraph.Circle(center, slamRadius, charge + 0.05f));
             RaiseWindup();
+            ChargeBolts(center, charge);
             yield return WaitActive(charge);
 
             if (meleeInBetweenSprite != null)
@@ -759,6 +1222,7 @@ public class BossController : Enemy, IRoomObjective
             StartCoroutine(Shockwave(center, slamShockwaveRadius, 0.4f));
             if (slamGlow) SpawnImpactGlow(center);
             SpawnRocks(center, slamRocks, 2f, 5f);
+            SlamBolts(center, slamRadius * 1.7f);
             Vfx.Play(VfxKind.Dust, center, Vector2.up, 1.6f);
             Sfx.Play(SfxId.BossSwing, center);
             if (GameFeel.Instance != null) GameFeel.Instance.AddShake(meleeShake, Vector2.down);
@@ -780,6 +1244,7 @@ public class BossController : Enemy, IRoomObjective
         SetPose(meleeChargeSprite);
         poseTarget = 0.14f;
         RaiseWindup();
+        ChargeBolts(rb.position, meleeCharge * Pace * 0.8f);
         yield return WaitActive(meleeCharge * Pace * 0.8f);
 
         int waves = Random.Range(waveCount.x, Mathf.Max(waveCount.x, waveCount.y) + 1);
@@ -828,6 +1293,8 @@ public class BossController : Enemy, IRoomObjective
             Vfx.Play(VfxKind.Dust, p, Vector2.up, 1.1f);
             SpawnRocks(p, 2, 1.5f, 3f);
         }
+        StartCoroutine(StrikeSpots(spots));
+        LightingDirector.Pulse(0.6f, 0.12f, 0.25f);
         StartCoroutine(Shockwave(center + Vector2.up * 0.2f, radius + waveAreaRadius, 0.35f));
         Sfx.Play(SfxId.BossSwing, center, 0.9f, 0.9f + wave * 0.08f);
         if (GameFeel.Instance != null) GameFeel.Instance.AddShake(meleeShake * 0.6f, Vector2.down);
@@ -1118,6 +1585,8 @@ public class BossController : Enemy, IRoomObjective
         Punch(0.22f);
         Sfx.Play(SfxId.BossRoar, rb.position);
         if (GameFeel.Instance != null) GameFeel.Instance.AddShake(shake);
+        LightingDirector.FlashGlobal(roarGlobalFlash, 0.7f);
+        LightingDirector.Pulse(0.8f, 0.15f, 0.5f);
 
         Vector2 c = rb.position;
         StartCoroutine(Shockwaves(c + Vector2.up * 0.3f));
@@ -1475,13 +1944,13 @@ public class BossController : Enemy, IRoomObjective
         }
     }
 
-    void SpawnRock(Vector2 ground, Vector2 vel, float height, float up, int order, float delay = 0f)
+    void SpawnRock(Vector2 ground, Vector2 vel, float height, float up, int order, float delay = 0f, float sizeMul = 1f)
     {
         Sprite[] set = rockSprites != null && rockSprites.Length > 0 ? rockSprites : BossFxSprites.Rocks;
         Sprite rock = set[Random.Range(0, set.Length)];
         if (rock == null) return;
         float w = Mathf.Max(0.01f, rock.bounds.size.x);
-        float size = Random.Range(0.22f, 0.42f) / w;
+        float size = Random.Range(0.22f, 0.42f) * sizeMul / w;
         var b = FxBit.Spawn(rock, ground, sr.sortingLayerID, order, litMaterial)
                      .Move(vel, 1.5f).Arc(height, up, 28f, 1).Spin(Random.Range(-540f, 540f))
                      .Scale(size, size).Fade(0.75f).Life(Random.Range(1.3f, 1.8f));
@@ -1646,6 +2115,8 @@ public class BossController : Enemy, IRoomObjective
         if (GameFeel.Instance != null) GameFeel.Instance.EnemyHit(direction, feelMultiplier * hitFeelBoost);
         Vfx.Play(VfxKind.HitEnemy, body != null ? (Vector2)body.bounds.center : rb.position, direction,
                  hitVfxScale * (feelMultiplier > 1f ? 1.6f : 1.2f));
+        HitFx.EnemyHit(body != null ? (Vector2)body.bounds.center : rb.position, direction, feelMultiplier > 1f, true,
+                       body != null ? Mathf.Clamp(Mathf.Max(body.bounds.size.x, body.bounds.size.y) * 0.75f, 1.6f, 3.5f) : 2.2f);
         if (BossHealthBar.Instance != null) BossHealthBar.Instance.SetValue((float)Mathf.Max(0, health) / maxHealth);
         Sfx.Play(SfxId.BossHit, rb.position, 1f, vulnerable ? 0.9f : 1f);
 
@@ -1832,6 +2303,13 @@ public class BossController : Enemy, IRoomObjective
         if (flasher != null) flasher.SetFlashAmount(0f);
         Vfx.Play(VfxKind.Explosion, FocusPoint, Vector2.zero, explosionScale);
         Sfx.Play(SfxId.BossExplosion, FocusPoint);
+        LightingDirector.FlashGlobal(defeatGlobalFlash, 0.9f);
+        LightingDirector.Pulse(2f, 0.4f, 0.6f);
+        HitFx.LightBurst(FocusPoint, new Color(1f, 0.55f, 0.35f), 6f, 9f, 0.7f, true);
+        HitFx.Flash(FocusPoint, new Color(1f, 0.5f, 0.3f), 1.6f);
+        HitFx.BoltBurst(FocusPoint, 4f, boltColor, 14, 0.4f, 0.14f);
+        SpawnRocks(FocusPoint, defeatRocks, 3f, 8f);
+        if (GameFeel.Instance != null) GameFeel.Instance.AddShake(defeatExtraShake);
         if (bossPoofScale > 0f) Vfx.Play(VfxKind.Poof, FocusPoint, Vector2.up, bossPoofScale);
         if (GameFeel.Instance != null) GameFeel.Instance.AddShake(explosionShake);
         if (sr != null) sr.enabled = false;               // el jefe desaparece en la explosion
@@ -1850,7 +2328,9 @@ public class BossController : Enemy, IRoomObjective
         };
 
         ScreenFader fader = ScreenFader.Instance;
-        if (fader != null && !fader.IsBusy) fader.FadeOutThen(onBlack, true);
+        // Si despues vienen los creditos, la pantalla se queda en negro (no se vuelve a aclarar)
+        bool toCredits = gm != null && gm.GoesToCredits;
+        if (fader != null && !fader.IsBusy) fader.FadeOutThen(onBlack, !toCredits);
         else onBlack();
     }
 

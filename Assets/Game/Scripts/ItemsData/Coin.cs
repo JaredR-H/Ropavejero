@@ -56,11 +56,24 @@ public class Coin : MonoBehaviour
         trail.sortingOrder = lm.SortingOrder - 1;
         if (trailMaterial == null)
         {
-            var sh = Shader.Find("Universal Render Pipeline/2D/Sprite-Unlit-Default");
+            // Estela con brillo HDR (aditiva): con el Bloom se ve como una cola de luz
+            var sh = Shader.Find("Ropavejero/HitGlow");
+            if (sh == null) sh = Shader.Find("Universal Render Pipeline/2D/Sprite-Unlit-Default");
             if (sh == null) sh = Shader.Find("Sprites/Default");
-            if (sh != null) trailMaterial = new Material(sh);
+            if (sh != null)
+            {
+                trailMaterial = new Material(sh) { name = "Coin Trail Glow" };
+                trailMaterial.SetFloat("_Intensity", 2.6f);
+            }
         }
         if (trailMaterial != null) trail.sharedMaterial = trailMaterial;
+        trail.widthMultiplier *= 1.5f;
+        trail.time = 0.3f;
+
+        // La moneda no se apaga en la oscuridad: material sin luz + su propia Light 2D del color de su estela
+        if (ItemVisuals.Unlit != null) sr.sharedMaterial = ItemVisuals.Unlit;
+        var light = HitFxManager.NewLight(transform, tc, 1.1f, 0.9f);
+        if (light != null) light.transform.localPosition = Vector3.zero;
 
         // Vuelo en parabola hacia un punto al azar, dentro de la sala
         start = transform.position;

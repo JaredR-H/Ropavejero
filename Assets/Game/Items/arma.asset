@@ -21,7 +21,7 @@ MonoBehaviour:
     es: "Ahora puedes golpear. Mant\xE9n presionado para un golpe cargado."
     en: Now you can hit. Hold to charge a stronger hit.
     pt: "Agora voc\xEA pode golpear. Segure para um golpe carregado."
-  icon: {fileID: 3551553146553305300, guid: 619e7c569dabd3c40bf46c25aec967a0, type: 3}
+  icon: {fileID: -6519876188386981353, guid: a61681ec769b0d449ad0a3b33a81250e, type: 3}
   rarity: 6
   mods: []
   inShop: 0

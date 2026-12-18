@@ -86,6 +86,19 @@ public class RangedEnemy : Enemy
     [Tooltip("Nubecita donde sale el pajaro de la cabeza (0 = nada).")]
     [SerializeField] float birdPuffScale = 0.5f;
 
+    [Header("Aviso del disparo (VFX)")]
+    [Tooltip("Franja roja en el suelo hacia donde va a disparar.")]
+    [SerializeField] bool groundTelegraph = true;
+    [SerializeField] float telegraphLength = 8f;
+    [SerializeField] float telegraphWidth = 0.5f;
+    [Tooltip("Dispara en la direccion que marco la franja (justo para el jugador: si la ve, la puede esquivar).")]
+    [SerializeField] bool lockAimToTelegraph = true;
+    [SerializeField] Color warnColor = new Color(1f, 0.2f, 0.15f);
+    [SerializeField] float warnSize = 0.8f;
+
+    Vector2 lockedAim;
+    TelegraphHandle aimTelegraph;
+
     State state = State.Moving;
     JuiceAnimator birdJuice;
     int rechargeIndex;
@@ -146,6 +159,7 @@ public class RangedEnemy : Enemy
 
     protected override void OnReset()
     {
+        HideAimTelegraph();
         state = State.Moving;
         HideBird();
         SetBody(idleSprite);
@@ -161,6 +175,7 @@ public class RangedEnemy : Enemy
         // Un golpe interrumpe el disparo.
         if (state == State.Aiming)
         {
+            HideAimTelegraph();
             if (flasher != null) flasher.Cancel();
             if (juice != null) juice.Stop("Charge");
             if (bow != null) bow.Cancel();
@@ -332,10 +347,25 @@ public class RangedEnemy : Enemy
         }
         if (bow != null) bow.Draw(aimTime);
         if (blinkWhileAiming && flasher != null) flasher.Blink(aimTime, blinkInterval);
+
+        // Aviso: destello rojo + franja roja en el suelo en la direccion del disparo
+        Vector2 o = Origin;
+        lockedAim = PlayerCenter - o;
+        if (lockedAim.sqrMagnitude < 0.0001f) lockedAim = Vector2.right;
+        lockedAim.Normalize();
+        HitFx.Warn(o, warnColor, warnSize);
+        if (groundTelegraph) aimTelegraph = Telegraph.Rect(o, lockedAim, telegraphLength, telegraphWidth, aimTime);
+    }
+
+    void HideAimTelegraph()
+    {
+        if (aimTelegraph != null) aimTelegraph.Hide();
+        aimTelegraph = null;
     }
 
     void Shoot()
     {
+        HideAimTelegraph();
         Sfx.Play(SfxId.BirdShoot, transform.position);
         if (flasher != null) flasher.Cancel();
         if (juice != null && !usesSprites) juice.Play("Release");
@@ -344,7 +374,7 @@ public class RangedEnemy : Enemy
         if (projectilePrefab != null && PlayerAlive)
         {
             Vector2 origin = Origin;
-            Vector2 dir = PlayerCenter - origin;
+            Vector2 dir = lockAimToTelegraph ? lockedAim : PlayerCenter - origin;
             if (dir.sqrMagnitude < 0.0001f) dir = Vector2.right;
             dir.Normalize();
 
@@ -469,6 +499,7 @@ public class RangedEnemy : Enemy
 
     protected override void Defeat(Vector2 direction)
     {
+        HideAimTelegraph();
         HideBird();
         base.Defeat(direction);
     }

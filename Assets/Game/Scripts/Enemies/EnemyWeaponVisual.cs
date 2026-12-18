@@ -111,6 +111,9 @@ public class EnemyWeaponVisual : MonoBehaviour
 
     // ---------- Arco ----------
     /// El arquero empieza a apuntar: el arco se tensa durante 'duration' segundos.
+    /// SpriteRenderer del arma (para efectos como el brillo rojo de carga).
+    public SpriteRenderer Renderer => weaponRenderer;
+
     public void Draw(float duration)
     {
         if (weaponJuice != null) weaponJuice.Play("BowDraw", Vector2.zero, duration);

@@ -166,8 +166,33 @@ public abstract class Enemy : MonoBehaviour, IHittable, IResettable
 
     protected virtual void OnDisable() => active.Remove(this);
 
+    [Header("Luz propia (si el prefab no trae una)")]
+    [Tooltip("Crea una luz de aura al jugar si el enemigo no tiene ninguna (LightAura).")]
+    [SerializeField] bool autoLight = true;
+    [SerializeField] Color autoLightColor = new Color(1f, 0.45f, 0.35f);
+    [SerializeField] float autoLightIntensity = 0.65f;
+    [Tooltip("Radio de la luz (0 = segun el tamano del sprite).")]
+    [SerializeField] float autoLightRadius = 0f;
+    bool lightChecked;
+
+    void EnsureLight()
+    {
+        if (lightChecked || !autoLight) { lightChecked = true; return; }
+        if (GetComponentInChildren<LightAura>(true) != null) { lightChecked = true; return; }
+        SpriteRenderer follow = sr != null ? sr : GetComponentInChildren<SpriteRenderer>();
+        float h = follow != null ? Mathf.Max(follow.bounds.size.x, follow.bounds.size.y) : 1f;
+        float radius = autoLightRadius > 0f ? autoLightRadius : Mathf.Max(1.2f, h * 1.9f);
+        var l = HitFxManager.NewLight(transform, autoLightColor, radius, autoLightIntensity);
+        if (l == null) return;                                // la plantilla de luz aun no esta lista: se reintenta
+        lightChecked = true;
+        l.name = "Luz aura";
+        if (follow != null) l.transform.position = follow.bounds.center;
+        l.gameObject.AddComponent<LightAura>().Setup(LightAura.Kind.Enemy, follow);
+    }
+
     protected virtual void Update()
     {
+        if (!lightChecked) EnsureLight();
         if (defeated || !GameIsPlaying) return;
 
         float dt = Time.deltaTime;
@@ -338,6 +363,8 @@ public abstract class Enemy : MonoBehaviour, IHittable, IResettable
         if (GameFeel.Instance != null) GameFeel.Instance.EnemyHit(direction, feelMultiplier * hitFeelBoost);
         Vfx.Play(VfxKind.HitEnemy, body != null ? (Vector2)body.bounds.center : rb.position, direction,
                  hitVfxScale * (feelMultiplier > 1f ? 1.4f : 1f));
+        HitFx.EnemyHit(body != null ? (Vector2)body.bounds.center : rb.position, direction, feelMultiplier > 1f, false,
+                       body != null ? Mathf.Max(body.bounds.size.x, body.bounds.size.y) * 0.9f * hitVfxScale : hitVfxScale);
         if (health > 0) Sfx.Play(hitSound, rb.position, 1f, feelMultiplier > 1f ? 0.9f : 1f);
 
         OnDamaged();
