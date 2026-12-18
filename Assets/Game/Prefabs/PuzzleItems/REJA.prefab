@@ -84,7 +84,7 @@ SpriteRenderer:
   m_SortingLayerID: -595846255
   m_SortingLayer: 3
   m_SortingOrder: 1
-  m_Sprite: {fileID: 21300000, guid: 8d63fce7a6b23bd4aafea644d253a311, type: 3}
+  m_Sprite: {fileID: 21300000, guid: cce264bea074ebf4392439ff9dbc59d1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -110,7 +110,7 @@ MonoBehaviour:
   blocker: {fileID: 1067332559316245309}
   sr: {fileID: 6227568989276256587}
   startsOpen: 0
-  closedSprite: {fileID: 21300000, guid: 8d63fce7a6b23bd4aafea644d253a311, type: 3}
+  closedSprite: {fileID: 21300000, guid: cce264bea074ebf4392439ff9dbc59d1, type: 3}
   openSprite: {fileID: 0}
 --- !u!61 &1067332559316245309
 BoxCollider2D:
@@ -146,17 +146,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.022221804, y: -0.24274409}
+  m_Offset: {x: -0.024475731, y: -0.24274409}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4, y: 6}
+    oldSize: {x: 4.4057145, y: 6}
     newSize: {x: 1.56, y: 3.94}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4.264519, y: 3.454512}
+  m_Size: {x: 4.6970634, y: 3.454512}
   m_EdgeRadius: 0
 --- !u!114 &-2396453742102524287
 MonoBehaviour:
@@ -172,7 +172,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoomGate
   blockers: []
   sr: {fileID: 6227568989276256587}
-  closedSprite: {fileID: 21300000, guid: 8d63fce7a6b23bd4aafea644d253a311, type: 3}
+  closedSprite: {fileID: 21300000, guid: cce264bea074ebf4392439ff9dbc59d1, type: 3}
   openSprite: {fileID: 0}
   openOnRoomCompleted: 0
   openShot: DoorUnlock
@@ -228,8 +228,8 @@ MonoBehaviour:
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
-      m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 1.949997, y: 2.649994, z: 0}
+      m_Center: {x: 0.0042800903, y: -1.071434, z: 0}
+      m_Extent: {x: 2.1057053, y: 1.8785629, z: 0}
     m_EdgeProcessing: 1
     m_TrimEdge: 0.05
     m_FlipX: 0

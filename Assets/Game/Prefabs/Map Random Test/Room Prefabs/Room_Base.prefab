@@ -990,7 +990,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1467,8 +1467,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -2086,7 +2086,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2830,8 +2830,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -3292,7 +3292,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3662,8 +3662,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -4235,8 +4235,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -4339,8 +4339,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -4558,8 +4558,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -6632,8 +6632,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -7017,8 +7017,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -7872,8 +7872,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -8726,8 +8726,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -8920,8 +8920,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -9114,8 +9114,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -9400,8 +9400,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -9907,8 +9907,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -11543,8 +11543,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -13346,8 +13346,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -13938,8 +13938,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -14042,8 +14042,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -14887,8 +14887,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -15489,8 +15489,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -16212,8 +16212,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -18028,8 +18028,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -18223,8 +18223,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -18996,8 +18996,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -19100,8 +19100,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -20330,8 +20330,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -21544,8 +21544,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -22386,7 +22386,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -23211,8 +23211,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -23325,7 +23325,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -23972,8 +23972,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -25176,8 +25176,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.12239999
@@ -25774,7 +25774,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -25945,8 +25945,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.12239999
@@ -26338,8 +26338,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -27043,8 +27043,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -27237,8 +27237,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -27531,7 +27531,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -27611,8 +27611,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -28702,7 +28702,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -29311,8 +29311,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -29611,8 +29611,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -29895,8 +29895,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -30077,8 +30077,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -30541,7 +30541,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -32065,8 +32065,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -32349,8 +32349,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -32832,8 +32832,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -34713,8 +34713,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -34997,8 +34997,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -35111,7 +35111,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -35346,8 +35346,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -36220,8 +36220,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -36324,8 +36324,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -36609,8 +36609,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -36803,8 +36803,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -37323,8 +37323,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -37670,8 +37670,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -37774,8 +37774,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -37878,8 +37878,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -39697,7 +39697,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -40160,8 +40160,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -40890,8 +40890,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -41575,8 +41575,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -42697,8 +42697,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -42801,8 +42801,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -43661,8 +43661,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -43977,8 +43977,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -44509,8 +44509,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -44794,8 +44794,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -45157,8 +45157,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -45339,8 +45339,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -46804,8 +46804,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -46986,8 +46986,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -48770,8 +48770,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -49585,8 +49585,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -49689,8 +49689,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -50363,8 +50363,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -51674,8 +51674,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -51845,8 +51845,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -52297,8 +52297,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -52540,8 +52540,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -53374,8 +53374,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -53478,8 +53478,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -54575,8 +54575,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -55094,8 +55094,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -55598,8 +55598,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -57250,8 +57250,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -57574,8 +57574,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -59482,8 +59482,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -59586,8 +59586,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -61033,8 +61033,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -61228,8 +61228,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -61812,8 +61812,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.12239999
@@ -63004,8 +63004,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -63501,8 +63501,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -63649,8 +63649,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -64309,8 +64309,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -64831,8 +64831,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -64966,8 +64966,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -65329,8 +65329,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -66150,8 +66150,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -68188,8 +68188,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -68562,8 +68562,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -68666,8 +68666,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -68892,8 +68892,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -69176,8 +69176,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -69443,8 +69443,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -69783,8 +69783,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -71093,8 +71093,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -72497,8 +72497,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.12239999
@@ -74424,8 +74424,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -74618,8 +74618,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -74812,8 +74812,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -75042,8 +75042,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -75364,8 +75364,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -75468,8 +75468,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -75704,7 +75704,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -75784,8 +75784,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -76424,8 +76424,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -77189,7 +77189,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -77347,8 +77347,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -77721,8 +77721,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -77825,8 +77825,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -78098,8 +78098,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -78292,8 +78292,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -78406,7 +78406,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -78945,8 +78945,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -79591,7 +79591,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -80413,8 +80413,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -80876,7 +80876,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -81716,8 +81716,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -82181,8 +82181,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -82375,8 +82375,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -83145,8 +83145,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -84293,7 +84293,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -85171,8 +85171,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -85572,8 +85572,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -86266,8 +86266,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -86460,8 +86460,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -87632,8 +87632,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -88006,8 +88006,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -88110,8 +88110,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -89401,8 +89401,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -89595,8 +89595,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -89880,8 +89880,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -90564,8 +90564,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -90668,8 +90668,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -92691,8 +92691,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -92994,8 +92994,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -93252,8 +93252,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -94770,8 +94770,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -95427,8 +95427,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -96081,8 +96081,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -96285,7 +96285,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -96684,8 +96684,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -97409,8 +97409,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -97513,8 +97513,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -98234,7 +98234,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -99615,8 +99615,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -99955,8 +99955,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -100705,8 +100705,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -101467,8 +101467,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -101571,8 +101571,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -102434,8 +102434,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -102918,8 +102918,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -103691,8 +103691,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -105769,7 +105769,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -105939,8 +105939,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -106224,8 +106224,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -107051,8 +107051,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -107464,8 +107464,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -108206,8 +108206,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.216
@@ -108554,7 +108554,7 @@ SpriteRenderer:
   m_SortingLayerID: 1245354079
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
+  m_Sprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
   m_Color: {r: 0.46274513, g: 0.3254902, b: 0.36078432, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -108642,11 +108642,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -108702,7 +108702,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -108743,11 +108743,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -108803,7 +108803,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -109328,11 +109328,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -2381909340392218158, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 8719707043113425061, guid: 51ed23e87df146c4ea6519e21686525c, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -109388,7 +109388,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -109874,11 +109874,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -109934,7 +109934,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -110250,7 +110250,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_ShadowMesh.m_InitialTrim
-      value: 0.04
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_PreviousShadowCastingSource
@@ -111163,7 +111163,7 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressCooldown
       value: 0.7
@@ -111171,7 +111171,7 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -2381909340392218158, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 8719707043113425061, guid: 51ed23e87df146c4ea6519e21686525c, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -111227,7 +111227,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -112058,11 +112058,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
     - target: {fileID: 2040624497674647104, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 6195944701763404407, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -6613100453203595297, guid: 09739ebfb3737af40be2bc5dbb8f6822, type: 3}
     - target: {fileID: 4018551322476602440, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.5
@@ -112638,11 +112638,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     - target: {fileID: 2040624497674647104, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -2381909340392218158, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 8719707043113425061, guid: 51ed23e87df146c4ea6519e21686525c, type: 3}
     - target: {fileID: 4018551322476602440, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -112710,7 +112710,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -113187,11 +113187,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -113247,7 +113247,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -113351,6 +113351,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3218763071900180264}
     m_Modifications:
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_Priority
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_HasRenderer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousTrimEdge
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousEdgeProcessing
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_ShadowMesh.m_InitialTrim
+      value: 0.04
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousShadowCastingSource
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousShadowShape2DSource
+      value: 
+      objectReference: {fileID: 5426890643586806840}
     - target: {fileID: 1067332559316245309, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_Size.y
       value: 3.9762886
@@ -113432,6 +113460,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fc1bb791cd4e0474dacc1cc01460c3bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoomGate
+--- !u!212 &5426890643586806840 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 6227568989276256587, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+  m_PrefabInstance: {fileID: 2106828422703304051}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2113931592339447000
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -113814,6 +113847,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chest
       objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Center.y
+      value: -0.00000011920929
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.x
+      value: 0.9985302
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.y
+      value: 0.99853027
+      objectReference: {fileID: 0}
     - target: {fileID: 4327054844896329551, guid: 5e74499638da7c04c81db864db781a39, type: 3}
       propertyPath: appearDelay
       value: 0.2
@@ -114031,7 +114076,7 @@ PrefabInstance:
     - target: {fileID: 4384872890067540372, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 4903647320358651998, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Name
       value: PALANCA
@@ -114043,11 +114088,11 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 7030218687645974255, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -114669,11 +114714,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -7752543883522589242, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -5562445276949312642, guid: 64d52f1e0b90d774a93cb1417d5db328, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -114729,7 +114774,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -114766,11 +114811,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -2381909340392218158, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 8719707043113425061, guid: 51ed23e87df146c4ea6519e21686525c, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -114826,7 +114871,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -115261,11 +115306,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -115321,7 +115366,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -117541,7 +117586,7 @@ PrefabInstance:
     - target: {fileID: 4384872890067540372, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 4903647320358651998, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Name
       value: BUTTON
@@ -117553,11 +117598,11 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedColor.b
       value: 1
@@ -118376,7 +118421,7 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressCooldown
       value: 0.7
@@ -118384,7 +118429,7 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -7752543883522589242, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -5562445276949312642, guid: 64d52f1e0b90d774a93cb1417d5db328, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -118440,7 +118485,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -118625,11 +118670,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
     - target: {fileID: 2040624497674647104, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 6195944701763404407, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -6613100453203595297, guid: 09739ebfb3737af40be2bc5dbb8f6822, type: 3}
     - target: {fileID: 4018551322476602440, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -118697,7 +118742,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -119474,11 +119519,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -2381909340392218158, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 8719707043113425061, guid: 51ed23e87df146c4ea6519e21686525c, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -119534,7 +119579,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -119813,7 +119858,7 @@ PrefabInstance:
     - target: {fileID: 4384872890067540372, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 4903647320358651998, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Name
       value: BUTTON
@@ -119825,11 +119870,11 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedColor.b
       value: 1
@@ -120397,7 +120442,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_ShadowMesh.m_InitialTrim
-      value: 0.04
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_PreviousShadowCastingSource
@@ -120574,6 +120619,18 @@ PrefabInstance:
     - target: {fileID: 308512110790560836, guid: 5e74499638da7c04c81db864db781a39, type: 3}
       propertyPath: m_Name
       value: Chest
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Center.y
+      value: -0.00000011920929
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.x
+      value: 0.9985302
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.y
+      value: 0.99853027
       objectReference: {fileID: 0}
     - target: {fileID: 4327054844896329551, guid: 5e74499638da7c04c81db864db781a39, type: 3}
       propertyPath: appearDelay
@@ -120801,6 +120858,34 @@ PrefabInstance:
       propertyPath: openOnRoomCompleted
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_Priority
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_HasRenderer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousTrimEdge
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousEdgeProcessing
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_ShadowMesh.m_InitialTrim
+      value: 0.04
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousShadowCastingSource
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousShadowShape2DSource
+      value: 
+      objectReference: {fileID: 1619334449599802246}
     - target: {fileID: 1067332559316245309, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_Size.y
       value: 4.157686
@@ -120858,6 +120943,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+--- !u!212 &1619334449599802246 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 6227568989276256587, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+  m_PrefabInstance: {fileID: 4617822504977584845}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &6520228716270680926 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1903136305011960211, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
@@ -121462,11 +121552,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 2040624497674647104, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 4018551322476602440, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -121534,7 +121624,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -121929,7 +122019,7 @@ PrefabInstance:
     - target: {fileID: 4384872890067540372, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 4903647320358651998, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Name
       value: PALANCA
@@ -121941,11 +122031,11 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -7752543883522589242, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -5562445276949312642, guid: 64d52f1e0b90d774a93cb1417d5db328, type: 3}
     - target: {fileID: 7030218687645974255, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -122392,7 +122482,7 @@ PrefabInstance:
     - target: {fileID: 4384872890067540372, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 4903647320358651998, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Name
       value: PALANCA
@@ -122404,7 +122494,7 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: litColor.b
       value: 0.4339623
@@ -122432,7 +122522,7 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 7030218687645974255, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -122723,11 +122813,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -7752543883522589242, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -5562445276949312642, guid: 64d52f1e0b90d774a93cb1417d5db328, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -122783,7 +122873,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -122824,7 +122914,7 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: litColor.b
       value: 0.4339623
@@ -122852,7 +122942,7 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 6195944701763404407, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -6613100453203595297, guid: 09739ebfb3737af40be2bc5dbb8f6822, type: 3}
     - target: {fileID: 7030218687645974255, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -123015,6 +123105,18 @@ PrefabInstance:
     - target: {fileID: 308512110790560836, guid: 5e74499638da7c04c81db864db781a39, type: 3}
       propertyPath: m_Name
       value: Chest
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Center.y
+      value: -0.00000011920929
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.x
+      value: 0.9985302
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.y
+      value: 0.99853027
       objectReference: {fileID: 0}
     - target: {fileID: 4327054844896329551, guid: 5e74499638da7c04c81db864db781a39, type: 3}
       propertyPath: appearDelay
@@ -123318,7 +123420,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_ShadowMesh.m_InitialTrim
-      value: 0.04
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_PreviousShadowCastingSource
@@ -123496,6 +123598,34 @@ PrefabInstance:
       propertyPath: openOnRoomCompleted
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_Priority
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_HasRenderer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousTrimEdge
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousEdgeProcessing
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_ShadowMesh.m_InitialTrim
+      value: 0.04
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousShadowCastingSource
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousShadowShape2DSource
+      value: 
+      objectReference: {fileID: 2064979634652197280}
     - target: {fileID: 1067332559316245309, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_Size.y
       value: 2.8337228
@@ -123561,6 +123691,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+--- !u!212 &2064979634652197280 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 6227568989276256587, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+  m_PrefabInstance: {fileID: 5387586125576571115}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &5813515361470095736 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1903136305011960211, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
@@ -123581,11 +123716,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 6195944701763404407, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -6613100453203595297, guid: 09739ebfb3737af40be2bc5dbb8f6822, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -123908,7 +124043,7 @@ PrefabInstance:
     - target: {fileID: 4384872890067540372, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
     - target: {fileID: 4903647320358651998, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Name
       value: PALANCA
@@ -123920,11 +124055,11 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 6195944701763404407, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -6613100453203595297, guid: 09739ebfb3737af40be2bc5dbb8f6822, type: 3}
     - target: {fileID: 5962443703513137871, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
       value: 3.53
@@ -124196,11 +124331,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 2040624497674647104, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -7752543883522589242, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -5562445276949312642, guid: 64d52f1e0b90d774a93cb1417d5db328, type: 3}
     - target: {fileID: 4018551322476602440, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -124268,7 +124403,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: c4136e30ef5cb0b4ea733f495555a347, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -124301,6 +124436,18 @@ PrefabInstance:
     - target: {fileID: 308512110790560836, guid: 5e74499638da7c04c81db864db781a39, type: 3}
       propertyPath: m_Name
       value: Chest
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Center.y
+      value: -0.00000011920929
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.x
+      value: 0.9985302
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.y
+      value: 0.99853027
       objectReference: {fileID: 0}
     - target: {fileID: 4327054844896329551, guid: 5e74499638da7c04c81db864db781a39, type: 3}
       propertyPath: appearDelay
@@ -124386,7 +124533,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_ShadowMesh.m_InitialTrim
-      value: 0.04
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_PreviousShadowCastingSource
@@ -124793,11 +124940,11 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 6195944701763404407, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -6613100453203595297, guid: 09739ebfb3737af40be2bc5dbb8f6822, type: 3}
     - target: {fileID: 7030218687645974255, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -125405,6 +125552,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chest
       objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Center.y
+      value: -0.00000011920929
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.x
+      value: 0.9985302
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.y
+      value: 0.99853027
+      objectReference: {fileID: 0}
     - target: {fileID: 4327054844896329551, guid: 5e74499638da7c04c81db864db781a39, type: 3}
       propertyPath: appearDelay
       value: 0.2
@@ -125552,7 +125711,7 @@ PrefabInstance:
     - target: {fileID: 4384872890067540372, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
     - target: {fileID: 4903647320358651998, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Name
       value: PALANCA
@@ -125564,11 +125723,11 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 6195944701763404407, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -6613100453203595297, guid: 09739ebfb3737af40be2bc5dbb8f6822, type: 3}
     - target: {fileID: 5962443703513137871, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
       value: 3.53
@@ -125833,11 +125992,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -2381909340392218158, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 8719707043113425061, guid: 51ed23e87df146c4ea6519e21686525c, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -125893,7 +126052,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -127747,6 +127906,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chest
       objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Center.y
+      value: -0.00000011920929
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.x
+      value: 0.9985302
+      objectReference: {fileID: 0}
+    - target: {fileID: 4060433721152059192, guid: 5e74499638da7c04c81db864db781a39, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.y
+      value: 0.99853027
+      objectReference: {fileID: 0}
     - target: {fileID: 4327054844896329551, guid: 5e74499638da7c04c81db864db781a39, type: 3}
       propertyPath: appearDelay
       value: 0.2
@@ -129179,6 +129350,34 @@ PrefabInstance:
       propertyPath: openOnRoomCompleted
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_Priority
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_HasRenderer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousTrimEdge
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousEdgeProcessing
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_ShadowMesh.m_InitialTrim
+      value: 0.04
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousShadowCastingSource
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousShadowShape2DSource
+      value: 
+      objectReference: {fileID: 3941617740141570296}
     - target: {fileID: 1067332559316245309, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_Size.y
       value: 4.0132217
@@ -129244,6 +129443,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+--- !u!212 &3941617740141570296 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 6227568989276256587, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+  m_PrefabInstance: {fileID: 6980497454408438195}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8842528772196120608 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1903136305011960211, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
@@ -129338,7 +129542,7 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressCooldown
       value: 0.7
@@ -129346,7 +129550,7 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -129402,7 +129606,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -129513,11 +129717,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -2381909340392218158, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 8719707043113425061, guid: 51ed23e87df146c4ea6519e21686525c, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -129573,7 +129777,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -480254276019886394, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 3215821292913458722, guid: cb69a67f46e934e4d9de99863c08127c, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -130530,7 +130734,7 @@ PrefabInstance:
     - target: {fileID: 4384872890067540372, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 4903647320358651998, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Name
       value: BUTTON
@@ -130542,11 +130746,11 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: 1008705478319212569, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -8373371129274429216, guid: 4bff2088d58e87248bed4e988c9cfe91, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: 3649682668872729836, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 4412576477673203283, guid: 518856f1cdc37cd45b95cf8d362d7c62, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedColor.b
       value: 1
@@ -130956,6 +131160,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3218763071900180264}
     m_Modifications:
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_Priority
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_HasRenderer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousTrimEdge
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousEdgeProcessing
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_ShadowMesh.m_InitialTrim
+      value: 0.04
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousShadowCastingSource
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 98269954107257862, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+      propertyPath: m_PreviousShadowShape2DSource
+      value: 
+      objectReference: {fileID: 4606437166855430883}
     - target: {fileID: 1067332559316245309, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
       propertyPath: m_Size.y
       value: 3.9762886
@@ -131032,6 +131264,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fc1bb791cd4e0474dacc1cc01460c3bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoomGate
+--- !u!212 &4606437166855430883 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 6227568989276256587, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
+  m_PrefabInstance: {fileID: 7602532686004984744}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8352157851488924219 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1903136305011960211, guid: d1459a92ca60f4a48ac160cd0f47b154, type: 3}
@@ -132643,6 +132880,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8305924743237277637, guid: 123959843d5a5f9448b6c10a888842c6, type: 3}
+      propertyPath: m_LocalBounds.m_Center.y
+      value: -0.00000011920929
+      objectReference: {fileID: 0}
+    - target: {fileID: 8305924743237277637, guid: 123959843d5a5f9448b6c10a888842c6, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.x
+      value: 0.9985302
+      objectReference: {fileID: 0}
+    - target: {fileID: 8305924743237277637, guid: 123959843d5a5f9448b6c10a888842c6, type: 3}
+      propertyPath: m_LocalBounds.m_Extent.y
+      value: 0.99853027
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -132909,11 +133158,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -7752543883522589242, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -5562445276949312642, guid: 64d52f1e0b90d774a93cb1417d5db328, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -132969,7 +133218,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -133006,11 +133255,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -7752543883522589242, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -5562445276949312642, guid: 64d52f1e0b90d774a93cb1417d5db328, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -133066,7 +133315,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -133481,11 +133730,11 @@ PrefabInstance:
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 2040624497674647104, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -7752543883522589242, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -5562445276949312642, guid: 64d52f1e0b90d774a93cb1417d5db328, type: 3}
     - target: {fileID: 4018551322476602440, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21
@@ -133541,7 +133790,7 @@ PrefabInstance:
     - target: {fileID: 7678262627430089523, guid: 4528113f31a8a1f4a908d18bf76a02d6, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -134639,7 +134888,7 @@ PrefabInstance:
     - target: {fileID: 4384872890067540372, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 4903647320358651998, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_Name
       value: PALANCA
@@ -134651,7 +134900,7 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: idleSprite
       value: 
-      objectReference: {fileID: -9124727645642988533, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: 7793459221415708136, guid: 9b565b4e399ee744bb8c12004ed21901, type: 3}
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: litColor.b
       value: 0.4339623
@@ -134679,7 +134928,7 @@ PrefabInstance:
     - target: {fileID: 5333766845995216103, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: pressedSprite
       value: 
-      objectReference: {fileID: -7752543883522589242, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+      objectReference: {fileID: -5562445276949312642, guid: 64d52f1e0b90d774a93cb1417d5db328, type: 3}
     - target: {fileID: 7030218687645974255, guid: 4d7404163d845014fbe6ba6d9c2ba3cb, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21

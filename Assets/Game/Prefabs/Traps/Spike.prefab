@@ -83,7 +83,7 @@ SpriteRenderer:
   m_SortingLayerID: -961945979
   m_SortingLayer: 2
   m_SortingOrder: 2
-  m_Sprite: {fileID: 6432547573521612359, guid: e842beec52e52c24ea42c27bf6823d11, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c2a534fcc03d2aa47b95bc3e81bcc2e7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -114,9 +114,9 @@ MonoBehaviour:
   animator: {fileID: 0}
   stateParameter: State
   sr: {fileID: 6470362957338736296}
-  safeSprite: {fileID: -5362660372063126557, guid: 1a51db2275c74c240b6b7b4e8bce67c8, type: 3}
-  warningSprite: {fileID: 3725386686963686480, guid: 883b36b043c82744b912dde243fbe42d, type: 3}
-  activeSprite: {fileID: 407829602535165785, guid: 6b0f5f345c1e441428bc79b38c4260c5, type: 3}
+  safeSprite: {fileID: 21300000, guid: c2a534fcc03d2aa47b95bc3e81bcc2e7, type: 3}
+  warningSprite: {fileID: 21300000, guid: 4834ba6b8b2ba424799b4effb66343e3, type: 3}
+  activeSprite: {fileID: 21300000, guid: cde5772ba423f5a4cb1833d8cf8ffb49, type: 3}
 --- !u!61 &5493758228568100633
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -155,13 +155,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.93454546, y: 0.93636364}
+    oldSize: {x: 0.6875584, y: 0.93636364}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.6, y: 0.5}
+  m_Size: {x: 0.44142857, y: 0.5}
   m_EdgeRadius: 0
 --- !u!114 &1567314445347361187
 MonoBehaviour:
@@ -176,7 +176,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpriteOutline
   color: {r: 0.16862746, g: 0.105882354, b: 0.18039216, a: 1}
-  width: 0.045
+  width: 0.01
   orderOffset: -1
 --- !u!114 &1374943707803327480
 MonoBehaviour:

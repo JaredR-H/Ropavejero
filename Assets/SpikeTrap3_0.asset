@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: SpikeTrap3_0
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: 407829602535165785, guid: 6b0f5f345c1e441428bc79b38c4260c5, type: 3}
+  m_Sprite: {fileID: 21300000, guid: cde5772ba423f5a4cb1833d8cf8ffb49, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1

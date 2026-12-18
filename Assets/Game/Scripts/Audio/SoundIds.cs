@@ -1,5 +1,4 @@
-/// Todos los sonidos del juego. Los numeros son fijos: si agregas uno nuevo, ponle un numero que no exista
-/// (asi no se desordenan los que ya asignaste en el SoundLibrary).
+
 public enum SfxId
 {
     None = -1,
@@ -63,6 +62,7 @@ public enum SfxId
     FloorFall = 85,
     BreakObject = 86,
     TrapsOff = 87,
+    TrapWarn = 88,          // "chin": una trampa esta por disparar
 
     // Jefe
     BossRoar = 100,

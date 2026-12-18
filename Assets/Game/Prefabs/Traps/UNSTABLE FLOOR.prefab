@@ -12,8 +12,6 @@ GameObject:
   - component: {fileID: 5888510144572746133}
   - component: {fileID: 102868935276576609}
   - component: {fileID: 8735580973258087535}
-  - component: {fileID: 1187528584007390399}
-  - component: {fileID: 6824860555463510014}
   m_Layer: 0
   m_Name: UNSTABLE FLOOR
   m_TagString: Untagged
@@ -83,15 +81,15 @@ SpriteRenderer:
   m_SortingLayerID: -961945979
   m_SortingLayer: 2
   m_SortingOrder: 2
-  m_Sprite: {fileID: 9162054236204495740, guid: 388d0834f79dbc241a1e7a17c7434d44, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 0.7735849, g: 0.7735849, b: 0.7735849, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 6, y: 6}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!114 &102868935276576609
@@ -109,9 +107,9 @@ MonoBehaviour:
   sr: {fileID: 5888510144572746133}
   crackTime: 0.6
   recoverTime: 0
-  stableSprite: {fileID: 199249360466117110, guid: e561210f5f3bb9340a4dd15677cd5f35, type: 3}
-  crackingSprite: {fileID: 9162054236204495740, guid: 388d0834f79dbc241a1e7a17c7434d44, type: 3}
-  fallenSprite: {fileID: -739016207901125425, guid: a0ade31c85a22e84bb318d9b197fa4a7, type: 3}
+  stableSprite: {fileID: 0}
+  crackingSprite: {fileID: 1987105461845370227, guid: d0e7b10f7f7b5e84eb27c28a71fc79bd, type: 3}
+  fallenSprite: {fileID: -8618354906365419104, guid: aee0c8fecdca14c4c927f3898cbbe945, type: 3}
 --- !u!61 &8735580973258087535
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -150,7 +148,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 6, y: 6}
+    oldSize: {x: 6.040886, y: 6}
     newSize: {x: 6, y: 6}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -158,39 +156,3 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 4, y: 4}
   m_EdgeRadius: 0
---- !u!114 &1187528584007390399
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1790821726926602186}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dec2e982d9db4ef45adab5ed1e6d0bea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutline
-  color: {r: 0.16862746, g: 0.105882354, b: 0.18039216, a: 1}
-  width: 0.045
-  orderOffset: -1
---- !u!114 &6824860555463510014
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1790821726926602186}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e77ee071459bfc54e9d8449976aef6fb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DynamicShadow
-  color: {r: 0.05, g: 0.02, b: 0.08, a: 1}
-  maxAlpha: 0.5
-  length: {x: 0.45, y: 1.1}
-  orderOffset: -6
-  feetOffset: {x: 0, y: 0}
-  flat: 1
-  flatOffset: 0.18
-  range: 1.8
-  smoothing: 10

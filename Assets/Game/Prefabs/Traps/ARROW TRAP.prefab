@@ -90,6 +90,28 @@ MonoBehaviour:
   fireDustScale: 0.6
   idleSprite: {fileID: 21300000, guid: ef34257149dca1448bf8a2bccb34c01e, type: 3}
   telegraphSprite: {fileID: 0}
+  frontSprite: {fileID: -4977707570230730246, guid: 097d06c397941584bb7768857de004bb, type: 3}
+  frontTelegraph: {fileID: 0}
+  backSprite: {fileID: 1398360151527623715, guid: 61ebc4efbab091d4895b1de218d945e2, type: 3}
+  backTelegraph: {fileID: 0}
+  sideSprite: {fileID: -3475776549754186878, guid: 826889b87e2dedc439ce3961685275c3, type: 3}
+  sideTelegraph: {fileID: 0}
+  sideArtFacesLeft: 0
+  eyeWarning: 1
+  eyeColor: {r: 1, g: 0.15, b: 0.1, a: 1}
+  eyeGlowSize: 0.35
+  eyeLight: 1.6
+  frontEyes:
+  - {x: 0.38, y: 0.41}
+  - {x: 0.63, y: 0.41}
+  sideEyes:
+  - {x: 0.41, y: 0.38}
+  - {x: 0.41, y: 0.63}
+  backEyes:
+  - {x: 0.38, y: 0.41}
+  - {x: 0.63, y: 0.41}
+  warnSound: 1
+  warnSfx: 88
 --- !u!212 &5228723460000275878
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -115,7 +137,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10308, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -137,8 +159,8 @@ SpriteRenderer:
   m_SortingLayerID: -595846255
   m_SortingLayer: 3
   m_SortingOrder: 1
-  m_Sprite: {fileID: 7482667652216324306, guid: dcb4cb6afe74e8c4398fbdde2cb6b612, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_Sprite: {fileID: -3475776549754186878, guid: 826889b87e2dedc439ce3961685275c3, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -161,7 +183,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpriteOutline
   color: {r: 0.16862746, g: 0.105882354, b: 0.18039216, a: 1}
-  width: 0.045
+  width: 0.01
   orderOffset: -1
 --- !u!114 &5882206877670703772
 MonoBehaviour:

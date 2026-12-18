@@ -11,6 +11,9 @@ GameObject:
   - component: {fileID: 5223811147635079283}
   - component: {fileID: 8039919985784391280}
   - component: {fileID: 781681113391200220}
+  - component: {fileID: 4662295463301620789}
+  - component: {fileID: 1948964496568209796}
+  - component: {fileID: 6752795594574166377}
   m_Layer: 6
   m_Name: ROCK
   m_TagString: Untagged
@@ -80,7 +83,7 @@ SpriteRenderer:
   m_SortingLayerID: -595846255
   m_SortingLayer: 3
   m_SortingOrder: 1
-  m_Sprite: {fileID: 1887494081247492234, guid: 4f7620dd9edb5104f9aa1f35db442be2, type: 3}
+  m_Sprite: {fileID: -6490038221178000038, guid: fd6175f0516c6c34d856496371a7704a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -129,11 +132,64 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.45, y: 0.5}
+    oldSize: {x: 0.36695278, y: 0.5}
     newSize: {x: 0.45, y: 0.5}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.45, y: 0.33426014}
+  m_Size: {x: 0.36695278, y: 0.33426014}
   m_EdgeRadius: 0
+--- !u!114 &4662295463301620789
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1685922700029582933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ccb4513a070bdb4aac487f8c9b48467, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RandomSprite
+  variants:
+  - {fileID: -6490038221178000038, guid: fd6175f0516c6c34d856496371a7704a, type: 3}
+  randomFlipX: 0
+  adjustCollider: 1
+  colliderSprite: {fileID: -6490038221178000038, guid: fd6175f0516c6c34d856496371a7704a, type: 3}
+--- !u!114 &1948964496568209796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1685922700029582933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dec2e982d9db4ef45adab5ed1e6d0bea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteOutline
+  color: {r: 0.16862746, g: 0.105882354, b: 0.18039216, a: 1}
+  width: 0.045
+  orderOffset: -1
+--- !u!114 &6752795594574166377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1685922700029582933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e77ee071459bfc54e9d8449976aef6fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DynamicShadow
+  color: {r: 0.05, g: 0.02, b: 0.08, a: 1}
+  maxAlpha: 0.5
+  length: {x: 0.45, y: 1.1}
+  orderOffset: -6
+  feetOffset: {x: 0, y: 0}
+  flat: 0
+  flatOffset: 0.18
+  range: 1.8
+  smoothing: 10

@@ -168,7 +168,7 @@ SpriteRenderer:
   m_SortingLayerID: -961945979
   m_SortingLayer: 2
   m_SortingOrder: 3
-  m_Sprite: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+  m_Sprite: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -217,13 +217,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.53, y: 2.7}
+    oldSize: {x: 2.9571428, y: 2.7}
     newSize: {x: 3.4, y: 4.04}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 3.4, y: 2.9003413}
+  m_Size: {x: 2.8482397, y: 2.9003413}
   m_EdgeRadius: 0
 --- !u!114 &5333766845995216103
 MonoBehaviour:
@@ -245,8 +245,8 @@ MonoBehaviour:
   pressDustScale: 0.6
   pressStarsScale: 1
   sr: {fileID: 4384872890067540372}
-  idleSprite: {fileID: -8191739510646017925, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
-  pressedSprite: {fileID: 6195944701763404407, guid: 9bd20edcd5773214caf367b568a89a58, type: 3}
+  idleSprite: {fileID: 919777145014045806, guid: ae58d1892e603d44eb124262b9d88f4a, type: 3}
+  pressedSprite: {fileID: -6613100453203595297, guid: 09739ebfb3737af40be2bc5dbb8f6822, type: 3}
   idleColor: {r: 1, g: 1, b: 1, a: 1}
   litColor: {r: 1, g: 1, b: 1, a: 1}
   pressedColor: {r: 1, g: 1, b: 1, a: 1}
